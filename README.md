@@ -30,6 +30,7 @@ Front-end only — no back-end, database, login or payment work.
 | Restaurant Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/ |
 | Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ |
 | Bakery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
+| Barber Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ |
 
 All demos are practice concepts, not client work.
 
@@ -42,10 +43,10 @@ Fiverr:
 - Simple portfolio page — from $15 — https://www.fiverr.com/sajidmahmud24k/create-a-simple-portfolio-page-with-html-css
 
 Contra:
-- HTML/CSS Fix — $15 — https://contra.com/s/BrAUslAO-htmlcss-layout-and-mobile-responsive-fix
-- Landing Page — $20 — https://contra.com/s/cmegAmgE-responsive-landing-page-with-html-css-and-java-script
-- Small Edits — $10 — https://contra.com/s/OkRBqokP-small-htmlcss-website-edits
-- Portfolio Page — $15 — https://contra.com/s/AO6b6r7N-responsive-portfolio-page-with-html-css-and-java-script
+- HTML/CSS Fix — $15 — https://contra.com/sajid_mahmoud_tm3mitts/work
+- Landing Page — $20 — https://contra.com/sajid_mahmoud_tm3mitts/work
+- Small Edits — $10 — https://contra.com/sajid_mahmoud_tm3mitts/work
+- Portfolio Page — $15 — https://contra.com/sajid_mahmoud_tm3mitts/work
 
 ## Skills
 
