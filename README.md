@@ -44,6 +44,11 @@ Front-end only — no back-end, database, login or payment work.
 | Eid Greeting Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/ |
 | New Year Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/ |
 | Product Launch Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/ |
+| Clinic / Doctor Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/clinic/ |
+| Pharmacy Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/pharmacy/ |
+| Grocery Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/ |
+| Book Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/ |
+| Flower Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/ |
 
 All demos are practice concepts, not client work.
 
