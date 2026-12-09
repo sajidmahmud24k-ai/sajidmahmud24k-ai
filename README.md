@@ -31,6 +31,7 @@ Front-end only — no back-end, database, login or payment work.
 | Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ |
 | Bakery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
 | Barber Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ |
+| Gym & Fitness Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/ |
 
 All demos are practice concepts, not client work.
 
