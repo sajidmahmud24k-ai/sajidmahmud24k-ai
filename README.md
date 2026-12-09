@@ -32,6 +32,8 @@ Front-end only — no back-end, database, login or payment work.
 | Bakery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
 | Barber Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ |
 | Gym & Fitness Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/ |
+| Coffee Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/ |
+| Tailor Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tailor/ |
 
 All demos are practice concepts, not client work.
 
