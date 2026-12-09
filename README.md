@@ -2,7 +2,13 @@
 
 **Beginner Front-End Developer — Responsive HTML, CSS & JavaScript**
 
+> Practice concepts, not client work.
+
 I build simple, clean and responsive website pages. I fix small HTML/CSS layout and mobile problems, and I am learning more every day.
+
+🌱 Currently learning JavaScript — I started learning web design little by little in March 2025 and keep practising with small pages.
+
+I usually reply within a few hours (GMT+6, Dhaka time). Everything in my demos is my own practice work.
 
 ## What I do
 
@@ -21,8 +27,25 @@ Front-end only — no back-end, database, login or payment work.
 | Fresh Food Shop Website — Practice Concept | https://sajidmahmud24k-ai.github.io/proteinhub/ |
 | Personal Portfolio Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/portfolio/ |
 | Before / After Fix Demo | https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/ |
+| Restaurant Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/ |
+| Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ |
+| Bakery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
 
 All demos are practice concepts, not client work.
+
+## Services & prices
+
+Fiverr:
+- HTML/CSS layout & responsive fixes — from $15 — https://www.fiverr.com/sajidmahmud24k/fix-html-css-layout-and-responsive-design-issues
+- Simple responsive landing page — from $20 — https://www.fiverr.com/sajidmahmud24k/create-a-simple-responsive-landing-page-with-html-css
+- Small HTML/CSS website tasks & section design — from $10 — https://www.fiverr.com/sajidmahmud24k/do-small-html-css-website-tasks-and-section-design
+- Simple portfolio page — from $15 — https://www.fiverr.com/sajidmahmud24k/create-a-simple-portfolio-page-with-html-css
+
+Contra:
+- HTML/CSS Fix — $15 — https://contra.com/sajid_mahmoud_tm3mitts/work
+- Landing Page — $20 — https://contra.com/sajid_mahmoud_tm3mitts/work
+- Small Edits — $10 — https://contra.com/sajid_mahmoud_tm3mitts/work
+- Portfolio Page — $15 — https://contra.com/sajid_mahmoud_tm3mitts/work
 
 ## Skills
 
