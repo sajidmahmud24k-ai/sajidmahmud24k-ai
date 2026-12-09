@@ -39,6 +39,11 @@ Front-end only — no back-end, database, login or payment work.
 | Photography Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography/ |
 | Freelancer Portfolio Demo v2 — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/freelancer-v2/ |
 | Student Portfolio Demo — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/student/ |
+| Event Invitation Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-invitation/ |
+| Wedding Invitation Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/wedding-invitation/ |
+| Eid Greeting Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/ |
+| New Year Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/ |
+| Product Launch Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/ |
 
 All demos are practice concepts, not client work.
 
