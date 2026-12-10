@@ -49,6 +49,11 @@ Front-end only — no back-end, database, login or payment work.
 | Grocery Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/ |
 | Book Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/ |
 | Flower Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/ |
+| Electronics Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/electronics/ |
+| Fashion Boutique Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/fashion-boutique/ |
+| Travel Agency Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/travel-agency/ |
+| Hotel / Guest House Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/hotel/ |
+| Real Estate Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/real-estate/ |
 
 All demos are practice concepts, not client work.
 
