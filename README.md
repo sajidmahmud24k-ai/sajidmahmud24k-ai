@@ -59,6 +59,11 @@ Front-end only — no back-end, database, login or payment work.
 | Juice Bar Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/juice-bar/ |
 | Tea Stall Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tea-stall/ |
 | Mosque & Madrasa Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/mosque-madrasa/ |
+| School Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/school/ |
+| NGO Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/ngo/ |
+| Blog Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog/ |
+| News Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/news/ |
+| Recipe Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ |
 
 All demos are practice concepts, not client work.
 
