@@ -84,6 +84,18 @@ Front-end only — no back-end, database, login or payment work.
 | Search Results Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-results/ |
 | Product Detail Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-detail/ |
 | Blog Post Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog-post/ |
+| Event Ticket Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-ticket/ |
+| Course Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/course/ |
+| Webinar Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/webinar/ |
+| App Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/app-landing/ |
+| SaaS Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/saas/ |
+| Charity Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/charity/ |
+| Pet Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/pet-shop/ |
+| Plant Nursery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/plant-nursery/ |
+| Stationery Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/stationery/ |
+| Gift Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/ |
+| Sports Club Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/ |
+| Music Band Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/ |
 
 All demos are practice concepts, not client work.
 
