@@ -111,6 +111,21 @@ Front-end only — no back-end, database, login or payment work.
 | Photography Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography-service/ |
 | Videography Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/videography-service/ |
 | Event Management Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-management/ |
+| Interior Design Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/interior-design/ |
+| Architecture Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/architecture/ |
+| Law Firm Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/law-firm/ |
+| Accounting Firm Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/accounting-firm/ |
+| Consultancy Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/consultancy/ |
+| Digital Marketing Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/digital-marketing/ |
+| SEO Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/seo-service/ |
+| Social Media Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/social-media-service/ |
+| Content Writing Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/content-writing/ |
+| Translation Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/translation-service/ |
+| CV Writing Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/cv-writing-service/ |
+| Data Entry Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/data-entry-service/ |
+| Virtual Assistant Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/virtual-assistant/ |
+| Online Shop Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/online-shop/ |
+| Single Product Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/single-product/ |
 
 All demos are practice concepts, not client work.
 
