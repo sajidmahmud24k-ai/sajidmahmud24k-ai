@@ -96,6 +96,21 @@ Front-end only — no back-end, database, login or payment work.
 | Gift Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/ |
 | Sports Club Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/ |
 | Music Band Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/ |
+| Dance Academy Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/dance-academy/ |
+| Driving School Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/driving-school/ |
+| Computer Training Centre Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/computer-training/ |
+| Language Learning Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/language-learning/ |
+| Yoga Studio Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/yoga-studio/ |
+| Salon / Beauty Parlour Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/salon/ |
+| Cleaning Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/cleaning-service/ |
+| Plumbing Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/plumbing-service/ |
+| Electrician Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/electrician-service/ |
+| Moving Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/moving-service/ |
+| Laundry Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/laundry-service/ |
+| Catering Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/catering-service/ |
+| Photography Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography-service/ |
+| Videography Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/videography-service/ |
+| Event Management Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-management/ |
 
 All demos are practice concepts, not client work.
 
