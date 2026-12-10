@@ -126,6 +126,21 @@ Front-end only — no back-end, database, login or payment work.
 | Virtual Assistant Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/virtual-assistant/ |
 | Online Shop Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/online-shop/ |
 | Single Product Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/single-product/ |
+| Waitlist Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/waitlist/ |
+| Maintenance Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/maintenance/ |
+| Age Verification Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/age-verification/ |
+| Cookie Notice Bar — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/cookie-notice/ |
+| Dark / Light Mode Toggle — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-light-toggle/ |
+| Sticky Header — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-header/ |
+| Mobile Menu — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-menu/ |
+| Image Slider — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/image-slider/ |
+| Tabs — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tabs/ |
+| Accordion FAQ — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/accordion-faq/ |
+| Countdown Timer — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/countdown-timer/ |
+| Form Validation — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/form-validation/ |
+| Search Filter — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-filter/ |
+| Sort — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sort/ |
+| Load More — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/load-more/ |
 
 All demos are practice concepts, not client work.
 
