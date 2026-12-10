@@ -64,6 +64,14 @@ Front-end only — no back-end, database, login or payment work.
 | Blog Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog/ |
 | News Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/news/ |
 | Recipe Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ |
+| Resume / CV Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/ |
+| Business Card Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/ |
+| Link-in-Bio Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/ |
+| Pricing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/ |
+| FAQ Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/faq/ |
+| Contact Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/contact/ |
+| About Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/about/ |
+| Services Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/services/ |
 
 All demos are practice concepts, not client work.
 
