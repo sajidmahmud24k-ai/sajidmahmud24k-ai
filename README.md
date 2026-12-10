@@ -54,6 +54,11 @@ Front-end only — no back-end, database, login or payment work.
 | Travel Agency Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/travel-agency/ |
 | Hotel / Guest House Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/hotel/ |
 | Real Estate Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/real-estate/ |
+| Car Rental Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/car-rental/ |
+| Food Delivery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/food-delivery/ |
+| Juice Bar Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/juice-bar/ |
+| Tea Stall Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tea-stall/ |
+| Mosque & Madrasa Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/mosque-madrasa/ |
 
 All demos are practice concepts, not client work.
 
