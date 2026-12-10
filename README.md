@@ -141,6 +141,26 @@ Front-end only — no back-end, database, login or payment work.
 | Search Filter — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-filter/ |
 | Sort — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sort/ |
 | Load More — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/load-more/ |
+| Back to Top Button — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/back-to-top/ |
+| Scroll Progress Bar — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/scroll-progress/ |
+| Sticky Sidebar — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-sidebar/ |
+| Responsive Table — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-table/ |
+| Responsive Grid — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-grid/ |
+| Print-Friendly Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/print-friendly/ |
+| Email Template — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/email-template/ |
+| Newsletter Signup — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/newsletter-signup/ |
+| Popup Modal — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/popup-modal/ |
+| Toast Notification — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/toast-notification/ |
+| Tooltip — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tooltip/ |
+| Hover Card — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/hover-card/ |
+| Animated Button — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/animated-button/ |
+| Gradient Hero — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gradient-hero/ |
+| Glassmorphism Card — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/glassmorphism-card/ |
+| Neumorphism Card — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/neumorphism-card/ |
+| Minimal Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/minimal-portfolio/ |
+| Bold Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/bold-portfolio/ |
+| Dark Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-portfolio/ |
+| Light Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/light-portfolio/ |
 
 All demos are practice concepts, not client work.
 
