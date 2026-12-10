@@ -72,6 +72,18 @@ Front-end only — no back-end, database, login or payment work.
 | Contact Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/contact/ |
 | About Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/about/ |
 | Services Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/services/ |
+| Gallery Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gallery/ |
+| Testimonial Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/testimonial/ |
+| 404 Error Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/error-404/ |
+| Thank-You Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/thank-you/ |
+| Login Page Design — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/login/ |
+| Signup Page Design — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/signup/ |
+| Checkout Page Design — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/checkout/ |
+| Cart Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/cart/ |
+| Wishlist Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/wishlist/ |
+| Search Results Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-results/ |
+| Product Detail Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-detail/ |
+| Blog Post Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog-post/ |
 
 All demos are practice concepts, not client work.
 
