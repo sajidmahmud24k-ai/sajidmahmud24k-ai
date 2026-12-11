@@ -23,144 +23,144 @@ Front-end only — no back-end, database, login or payment work.
 
 | Demo | Link |
 |---|---|
-| Food Shop Website — Practice Concept | https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/ |
-| Fresh Food Shop Website — Practice Concept | https://sajidmahmud24k-ai.github.io/proteinhub/ |
-| Personal Portfolio Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/portfolio/ |
-| Before / After Fix Demo | https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/ |
-| Restaurant Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/ |
-| Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ |
-| Bakery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
-| Barber Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ |
-| Gym & Fitness Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/ |
-| Coffee Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/ |
-| Tailor Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tailor/ |
-| Mobile Repair Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-repair/ |
-| Tutoring Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tutoring/ |
-| Photography Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography/ |
-| Freelancer Portfolio Demo v2 — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/freelancer-v2/ |
-| Student Portfolio Demo — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/student/ |
-| Event Invitation Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-invitation/ |
-| Wedding Invitation Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/wedding-invitation/ |
-| Eid Greeting Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/ |
-| New Year Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/ |
-| Product Launch Coming Soon Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/ |
-| Clinic / Doctor Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/clinic/ |
-| Pharmacy Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/pharmacy/ |
-| Grocery Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/ |
-| Book Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/ |
-| Flower Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/ |
-| Electronics Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/electronics/ |
-| Fashion Boutique Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/fashion-boutique/ |
-| Travel Agency Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/travel-agency/ |
-| Hotel / Guest House Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/hotel/ |
-| Real Estate Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/real-estate/ |
-| Car Rental Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/car-rental/ |
-| Food Delivery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/food-delivery/ |
-| Juice Bar Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/juice-bar/ |
-| Tea Stall Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tea-stall/ |
-| Mosque & Madrasa Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/mosque-madrasa/ |
-| School Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/school/ |
-| NGO Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/ngo/ |
-| Blog Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog/ |
-| News Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/news/ |
-| Recipe Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ |
-| Resume / CV Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/ |
-| Business Card Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/ |
-| Link-in-Bio Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/ |
-| Pricing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/ |
-| FAQ Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/faq/ |
-| Contact Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/contact/ |
-| About Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/about/ |
-| Services Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/services/ |
-| Gallery Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gallery/ |
-| Testimonial Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/testimonial/ |
-| 404 Error Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/error-404/ |
-| Thank-You Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/thank-you/ |
-| Login Page Design — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/login/ |
-| Signup Page Design — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/signup/ |
-| Checkout Page Design — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/checkout/ |
-| Cart Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/cart/ |
-| Wishlist Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/wishlist/ |
-| Search Results Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-results/ |
-| Product Detail Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-detail/ |
-| Blog Post Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog-post/ |
-| Event Ticket Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-ticket/ |
-| Course Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/course/ |
-| Webinar Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/webinar/ |
-| App Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/app-landing/ |
-| SaaS Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/saas/ |
-| Charity Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/charity/ |
-| Pet Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/pet-shop/ |
-| Plant Nursery Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/plant-nursery/ |
-| Stationery Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/stationery/ |
-| Gift Shop Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/ |
-| Sports Club Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/ |
-| Music Band Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/ |
-| Dance Academy Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/dance-academy/ |
-| Driving School Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/driving-school/ |
-| Computer Training Centre Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/computer-training/ |
-| Language Learning Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/language-learning/ |
-| Yoga Studio Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/yoga-studio/ |
-| Salon / Beauty Parlour Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/salon/ |
-| Cleaning Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/cleaning-service/ |
-| Plumbing Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/plumbing-service/ |
-| Electrician Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/electrician-service/ |
-| Moving Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/moving-service/ |
-| Laundry Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/laundry-service/ |
-| Catering Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/catering-service/ |
-| Photography Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography-service/ |
-| Videography Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/videography-service/ |
-| Event Management Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-management/ |
-| Interior Design Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/interior-design/ |
-| Architecture Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/architecture/ |
-| Law Firm Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/law-firm/ |
-| Accounting Firm Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/accounting-firm/ |
-| Consultancy Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/consultancy/ |
-| Digital Marketing Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/digital-marketing/ |
-| SEO Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/seo-service/ |
-| Social Media Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/social-media-service/ |
-| Content Writing Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/content-writing/ |
-| Translation Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/translation-service/ |
-| CV Writing Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/cv-writing-service/ |
-| Data Entry Service Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/data-entry-service/ |
-| Virtual Assistant Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/virtual-assistant/ |
-| Online Shop Homepage — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/online-shop/ |
-| Single Product Landing Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/single-product/ |
-| Waitlist Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/waitlist/ |
-| Maintenance Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/maintenance/ |
-| Age Verification Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/age-verification/ |
-| Cookie Notice Bar — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/cookie-notice/ |
-| Dark / Light Mode Toggle — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-light-toggle/ |
-| Sticky Header — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-header/ |
-| Mobile Menu — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-menu/ |
-| Image Slider — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/image-slider/ |
-| Tabs — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tabs/ |
-| Accordion FAQ — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/accordion-faq/ |
-| Countdown Timer — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/countdown-timer/ |
-| Form Validation — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/form-validation/ |
-| Search Filter — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-filter/ |
-| Sort — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sort/ |
-| Load More — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/load-more/ |
-| Back to Top Button — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/back-to-top/ |
-| Scroll Progress Bar — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/scroll-progress/ |
-| Sticky Sidebar — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-sidebar/ |
-| Responsive Table — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-table/ |
-| Responsive Grid — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-grid/ |
-| Print-Friendly Page — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/print-friendly/ |
-| Email Template — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/email-template/ |
-| Newsletter Signup — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/newsletter-signup/ |
-| Popup Modal — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/popup-modal/ |
-| Toast Notification — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/toast-notification/ |
-| Tooltip — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/tooltip/ |
-| Hover Card — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/hover-card/ |
-| Animated Button — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/animated-button/ |
-| Gradient Hero — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/gradient-hero/ |
-| Glassmorphism Card — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/glassmorphism-card/ |
-| Neumorphism Card — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/neumorphism-card/ |
-| Minimal Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/minimal-portfolio/ |
-| Bold Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/bold-portfolio/ |
-| Dark Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-portfolio/ |
-| Light Portfolio — Practice Concept | https://sajidmahmud24k-ai.github.io/portfolio-demos/light-portfolio/ |
+| Food Shop Website — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/) |
+| Fresh Food Shop Website — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/proteinhub/) |
+| Personal Portfolio Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/portfolio/) |
+| Before / After Fix Demo | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/) |
+| Restaurant Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/) |
+| Coming Soon Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/) |
+| Bakery Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/) |
+| Barber Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/) |
+| Gym & Fitness Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/) |
+| Coffee Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/) |
+| Tailor Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/tailor/) |
+| Mobile Repair Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-repair/) |
+| Tutoring Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/tutoring/) |
+| Photography Portfolio — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/photography/) |
+| Freelancer Portfolio Demo v2 — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/freelancer-v2/) |
+| Student Portfolio Demo — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/student/) |
+| Event Invitation Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/event-invitation/) |
+| Wedding Invitation Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/wedding-invitation/) |
+| Eid Greeting Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/) |
+| New Year Coming Soon Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/) |
+| Product Launch Coming Soon Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/) |
+| Clinic / Doctor Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/clinic/) |
+| Pharmacy Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/pharmacy/) |
+| Grocery Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/) |
+| Book Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/) |
+| Flower Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/) |
+| Electronics Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/electronics/) |
+| Fashion Boutique Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/fashion-boutique/) |
+| Travel Agency Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/travel-agency/) |
+| Hotel / Guest House Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/hotel/) |
+| Real Estate Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/real-estate/) |
+| Car Rental Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/car-rental/) |
+| Food Delivery Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/food-delivery/) |
+| Juice Bar Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/juice-bar/) |
+| Tea Stall Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/tea-stall/) |
+| Mosque & Madrasa Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/mosque-madrasa/) |
+| School Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/school/) |
+| NGO Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/ngo/) |
+| Blog Homepage — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/blog/) |
+| News Homepage — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/news/) |
+| Recipe Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/) |
+| Resume / CV Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/) |
+| Business Card Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/) |
+| Link-in-Bio Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/) |
+| Pricing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/) |
+| FAQ Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/faq/) |
+| Contact Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/contact/) |
+| About Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/about/) |
+| Services Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/services/) |
+| Gallery Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/gallery/) |
+| Testimonial Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/testimonial/) |
+| 404 Error Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/error-404/) |
+| Thank-You Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/thank-you/) |
+| Login Page Design — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/login/) |
+| Signup Page Design — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/signup/) |
+| Checkout Page Design — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/checkout/) |
+| Cart Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/cart/) |
+| Wishlist Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/wishlist/) |
+| Search Results Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/search-results/) |
+| Product Detail Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/product-detail/) |
+| Blog Post Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/blog-post/) |
+| Event Ticket Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/event-ticket/) |
+| Course Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/course/) |
+| Webinar Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/webinar/) |
+| App Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/app-landing/) |
+| SaaS Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/saas/) |
+| Charity Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/charity/) |
+| Pet Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/pet-shop/) |
+| Plant Nursery Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/plant-nursery/) |
+| Stationery Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/stationery/) |
+| Gift Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/) |
+| Sports Club Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/) |
+| Music Band Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/) |
+| Dance Academy Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/dance-academy/) |
+| Driving School Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/driving-school/) |
+| Computer Training Centre Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/computer-training/) |
+| Language Learning Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/language-learning/) |
+| Yoga Studio Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/yoga-studio/) |
+| Salon / Beauty Parlour Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/salon/) |
+| Cleaning Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/cleaning-service/) |
+| Plumbing Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/plumbing-service/) |
+| Electrician Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/electrician-service/) |
+| Moving Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/moving-service/) |
+| Laundry Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/laundry-service/) |
+| Catering Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/catering-service/) |
+| Photography Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/photography-service/) |
+| Videography Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/videography-service/) |
+| Event Management Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/event-management/) |
+| Interior Design Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/interior-design/) |
+| Architecture Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/architecture/) |
+| Law Firm Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/law-firm/) |
+| Accounting Firm Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/accounting-firm/) |
+| Consultancy Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/consultancy/) |
+| Digital Marketing Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/digital-marketing/) |
+| SEO Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/seo-service/) |
+| Social Media Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/social-media-service/) |
+| Content Writing Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/content-writing/) |
+| Translation Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/translation-service/) |
+| CV Writing Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/cv-writing-service/) |
+| Data Entry Service Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/data-entry-service/) |
+| Virtual Assistant Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/virtual-assistant/) |
+| Online Shop Homepage — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/online-shop/) |
+| Single Product Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/single-product/) |
+| Waitlist Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/waitlist/) |
+| Maintenance Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/maintenance/) |
+| Age Verification Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/age-verification/) |
+| Cookie Notice Bar — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/cookie-notice/) |
+| Dark / Light Mode Toggle — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-light-toggle/) |
+| Sticky Header — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-header/) |
+| Mobile Menu — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-menu/) |
+| Image Slider — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/image-slider/) |
+| Tabs — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/tabs/) |
+| Accordion FAQ — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/accordion-faq/) |
+| Countdown Timer — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/countdown-timer/) |
+| Form Validation — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/form-validation/) |
+| Search Filter — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/search-filter/) |
+| Sort — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/sort/) |
+| Load More — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/load-more/) |
+| Back to Top Button — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/back-to-top/) |
+| Scroll Progress Bar — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/scroll-progress/) |
+| Sticky Sidebar — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-sidebar/) |
+| Responsive Table — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-table/) |
+| Responsive Grid — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-grid/) |
+| Print-Friendly Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/print-friendly/) |
+| Email Template — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/email-template/) |
+| Newsletter Signup — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/newsletter-signup/) |
+| Popup Modal — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/popup-modal/) |
+| Toast Notification — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/toast-notification/) |
+| Tooltip — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/tooltip/) |
+| Hover Card — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/hover-card/) |
+| Animated Button — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/animated-button/) |
+| Gradient Hero — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/gradient-hero/) |
+| Glassmorphism Card — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/glassmorphism-card/) |
+| Neumorphism Card — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/neumorphism-card/) |
+| Minimal Portfolio — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/minimal-portfolio/) |
+| Bold Portfolio — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/bold-portfolio/) |
+| Dark Portfolio — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-portfolio/) |
+| Light Portfolio — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/light-portfolio/) |
 
 All demos are practice concepts, not client work.
 
