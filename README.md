@@ -19,6 +19,21 @@ I usually reply within a few hours (GMT+6, Dhaka time). Everything in my demos i
 
 Front-end only — no back-end, database, login or payment work.
 
+## Working with me
+
+- You get clean HTML/CSS files, checked on desktop, tablet and mobile.
+- Message me before ordering so I can confirm the scope.
+- Send your page link, a screenshot, and one sentence about what should change.
+- I work on a copy of your files, never directly on your live site.
+- You keep full ownership of the delivered files.
+- Small business, restaurant and cafe pages are my focus.
+- One small fix means one clear change on one page or section.
+- Delivery includes a short note saying what changed and what I checked.
+- 3 days of small questions after delivery, free.
+- Based in Dhaka, Bangladesh — working remotely worldwide.
+- Beginner price, careful checking, fast reply.
+- No WordPress, no backend, no React — HTML, CSS and basic JavaScript only.
+
 ## Live practice demos
 
 | Demo | Link |
