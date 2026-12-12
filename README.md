@@ -176,6 +176,7 @@ Front-end only — no back-end, database, login or payment work.
 | Bold Portfolio — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/bold-portfolio/) |
 | Dark Portfolio — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-portfolio/) |
 | Light Portfolio — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/light-portfolio/) |
+| BMI Calculator — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/bmi-calculator/) |
 
 All demos are practice concepts, not client work.
 
