@@ -7,7 +7,7 @@
 <a href="https://www.fiverr.com/sajidmahmud24k"><img src="https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
 <a href="https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
 <a href="https://www.freelancer.com/u/sajidmahmud24k"><img src="https://img.shields.io/badge/Freelancer-Hire%20Me-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white" alt="Freelancer"></a>
-<a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/sajid-mahmud-frontend"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://contra.com/sajidmahmud"><img src="https://img.shields.io/badge/Contra-Hire%20Me-111111?style=for-the-badge" alt="Contra"></a>
 <a href="https://pph.me/sajidmahmud24k"><img src="https://img.shields.io/badge/PeoplePerHour-Hire%20Me-F77D0A?style=for-the-badge" alt="PeoplePerHour"></a>
 
