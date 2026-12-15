@@ -111,6 +111,7 @@ Front-end only — no back-end, database, login or payment work.
 | Gift Shop Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/) |
 | Sports Club Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/) |
 | Music Band Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/) |
+| Dhaka Adda Café Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/dhaka-adda-cafe/) |
 | Dance Academy Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/dance-academy/) |
 | Driving School Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/driving-school/) |
 | Computer Training Centre Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/computer-training/) |
