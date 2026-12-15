@@ -46,7 +46,7 @@ I fix HTML/CSS layout and mobile problems, and I build clean, responsive landing
 <br><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/dhaka-adda-cafe/">▶ Live demo</a>
 </td>
 <td width="50%">
-<a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/tailor-desktop.png" width="100%" alt="Dola Fashion"></a>
+<a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/dola-fashion-desktop.png" width="100%" alt="Dola Fashion"></a>
 <br><b>Dola Fashion</b> — custom tailoring website with home measurement booking and an outfit price builder.
 <br><a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/">▶ Live site</a> · <a href="https://github.com/sajidmahmud24k-ai/dola-fashion-website">Code</a>
 </td>
