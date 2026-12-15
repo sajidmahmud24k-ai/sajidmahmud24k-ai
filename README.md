@@ -91,6 +91,7 @@ Message me on any platform before ordering so I can confirm the scope.
 | News Homepage — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/news/) |
 | Recipe Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/) |
 | Resume / CV Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/) |
+| Bug Fix Case Study — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/) |
 | Business Card Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/) |
 | Link-in-Bio Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/) |
 | Pricing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/) |
@@ -180,6 +181,7 @@ Message me on any platform before ordering so I can confirm the scope.
 | Toast Notification — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/toast-notification/) |
 | Tooltip — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/tooltip/) |
 | Hover Card — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/hover-card/) |
+| Agency Landing Page — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/agency-landing/) |
 | Animated Button — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/animated-button/) |
 | Gradient Hero — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/gradient-hero/) |
 | Glassmorphism Card — Practice Concept | [Open](https://sajidmahmud24k-ai.github.io/portfolio-demos/glassmorphism-card/) |
