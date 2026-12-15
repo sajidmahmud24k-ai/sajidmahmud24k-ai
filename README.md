@@ -34,6 +34,17 @@ Front-end only — no back-end, database, login or payment work.
 - Beginner price, careful checking, fast reply.
 - No WordPress, no backend, no React — HTML, CSS and basic JavaScript only.
 
+## Hire me
+
+- Fiverr: https://www.fiverr.com/sajidmahmud24k
+- Freelancer: https://www.freelancer.com/u/sajidmahmud24k
+- Upwork: https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7
+- PeoplePerHour: https://pph.me/sajidmahmud24k
+- Contra: https://contra.com/sajid_mahmoud_tm3mitts
+- LinkedIn: https://www.linkedin.com/in/sajid-mahmud-148ba0454
+
+Message me on any platform before ordering so I can confirm the scope.
+
 ## Live practice demos
 
 | Demo | Link |
