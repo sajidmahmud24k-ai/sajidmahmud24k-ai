@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Sajid Mahmud — front-end web designer" width="100%"/>
+<img src="assets/hero-gold.svg" alt="Sajid Mahmud — front-end web designer" width="100%"/>
 
 [![Fiverr](https://img.shields.io/badge/FIVERR-HIRE%20ME-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sajidmahmud24k)
 [![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7)
@@ -11,7 +11,7 @@
 
 <img src="assets/about.svg" alt="About — git log" width="100%"/>
 
-<img src="assets/stack.svg" alt="Stack" width="100%"/>
+<img src="assets/stack-gold.svg" alt="Stack" width="100%"/>
 
 <img src="assets/stats.svg" alt="Stats" width="100%"/>
 
