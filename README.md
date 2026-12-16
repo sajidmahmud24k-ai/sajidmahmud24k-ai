@@ -43,3 +43,33 @@ Everything shown here is my own practice work — practice concepts, not client 
 <img src="assets/footer.svg" alt="git push origin main" width="100%"/>
 
 </div>
+
+
+## What I fix
+
+- Broken mobile layouts, overlapping text, spacing and alignment problems
+- CSS bugs: wrong colors, broken buttons, sections that do not fit the screen
+- Pages that look fine on desktop but break on phones and tablets
+
+## What I build
+
+- Responsive landing pages for cafés, restaurants and small businesses
+- Small website edits and new sections
+- Simple portfolio pages
+
+## How I work
+
+1. Send me your page link and describe the problem.
+2. I reply with the exact fix, price and turnaround before you pay anything.
+3. I fix it on a copy, check phone, tablet and desktop sizes, and send before/after screenshots.
+4. You get clean files and full ownership.
+
+## Contact
+
+- Fiverr: https://www.fiverr.com/sajidmahmud24k
+- Upwork: https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7
+- LinkedIn: https://www.linkedin.com/in/sajid-mahmud-frontend/
+- Contra: https://contra.com/sajidmahmud
+- 142 live demos: https://sajidmahmud24k-ai.github.io/portfolio-demos/
+
+Dhaka, Bangladesh (GMT+6). I reply within a few hours.
