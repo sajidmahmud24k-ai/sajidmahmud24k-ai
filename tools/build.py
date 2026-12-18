@@ -196,7 +196,7 @@ def build_hero(t, name):
     c2,wc2 = chip(t, 492+wc1+12, 482, "Open to work", 3.65, dot=t["green"])
     s.append(c1); s.append(c2)
     # quick-stats strip
-    strip=[("142","LIVE DEMOS"),("315","CONTRIBUTIONS"),("307","COMMITS"),("7","REPOS")]
+    strip=[("142","LIVE DEMOS"),("317","CONTRIBUTIONS"),("309","COMMITS"),("7","REPOS")]
     sx=492
     for k,(num,lab) in enumerate(strip):
         x=sx+k*172

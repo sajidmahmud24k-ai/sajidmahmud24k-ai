@@ -30,7 +30,7 @@ def build_streak(t, name):
     # right stats panel
     px=1006
     s.append(f'<rect x="{px}" y="84" width="158" height="196" rx="14" fill="{t["panel"]}" stroke="{t["stroke"]}"/>')
-    rows=[("315","total contributions"),("4","current streak"),("7","longest streak")]
+    rows=[("317","total contributions"),("4","current streak"),("7","longest streak")]
     for k,(num,lab) in enumerate(rows):
         y=128+k*62
         s.append(f'''<g opacity="0">{rise(0.8+k*0.25,10,0.5)}
