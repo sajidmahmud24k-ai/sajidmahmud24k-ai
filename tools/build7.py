@@ -40,12 +40,17 @@ def build_donut(t, name):
     C=2*math.pi*r
     s.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{t["bar_track"]}" stroke-width="34"/>')
     acc=0.0
+    # arcs draw in, then the whole ring keeps a slow continuous rotation (always animated)
+    s.append(f'<g><animateTransform attributeName="transform" type="rotate" values="0 {cx} {cy};360 {cx} {cy}" dur="48s" begin="2.6s" repeatCount="indefinite"/>')
     for k,(nm,col,pct) in enumerate(DONUT):
         frac=pct/100.0
         dash=frac*C
         off=-acc*C
         s.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{col}" stroke-width="34" stroke-dasharray="0 {C:.1f}" stroke-dashoffset="{off:.1f}" transform="rotate(-90 {cx} {cy})"><animate attributeName="stroke-dasharray" values="0 {C:.1f};{dash:.1f} {C-dash:.1f}" dur="1.1s" begin="{0.5+k*0.35:.2f}s" fill="freeze"/></circle>')
         acc+=frac
+    s.append('</g>')
+    # a gold dot travels the ring so the motion reads even at a glance
+    s.append(f'<g><animateTransform attributeName="transform" type="rotate" values="0 {cx} {cy};360 {cx} {cy}" dur="12s" begin="2.6s" repeatCount="indefinite"/><circle cx="{cx}" cy="{cy-r}" r="6" fill="{t["gold2"]}" stroke="{t["bg2"]}" stroke-width="2"/></g>')
     s.append(f'''<g opacity="0">{rise(1.8,8,0.5)}
 <text x="{cx}" y="{cy-6}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="url(#goldg)">59%</text>
 <text x="{cx}" y="{cy+22}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{t['muted']}">HTML — most of my code</text></g>''')
@@ -138,8 +143,11 @@ def build_heatmap(t, name):
         for di in range(7):
             lv=grid.get((wi,di),0)
             b=0.3+wi*0.02+di*0.015
-            shim=f'<animate attributeName="opacity" values="1;0.8;1" dur="4.4s" begin="{b+2+wi*0.05:.2f}s" repeatCount="indefinite"/>' if lv>0 else ""
+            shim=f'<animate attributeName="opacity" values="1;0.5;1" dur="3.6s" begin="{b+2+(wi+di)*0.09:.2f}s" repeatCount="indefinite"/>' if lv>0 else ""
             s.append(f'<rect x="{gx+wi*cs:.1f}" y="{gy+di*cs:.1f}" width="16" height="16" rx="3.5" fill="{t["shades"][lv]}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="{b:.2f}s" fill="freeze"/>{shim}</rect>')
+    # a soft light column sweeps the year grid so the card always moves
+    gw=weeks*cs
+    s.append(f'<defs><clipPath id="hmclip"><rect x="{gx}" y="{gy}" width="{gw:.0f}" height="{7*cs:.0f}"/></clipPath><linearGradient id="hmshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{t["gold"]}" stop-opacity="0"/><stop offset="0.5" stop-color="{t["gold"]}" stop-opacity="0.16"/><stop offset="1" stop-color="{t["gold"]}" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#hmclip)"><rect x="{gx-140}" y="{gy}" width="130" height="{7*cs:.0f}" fill="url(#hmshine)"><animate attributeName="x" values="{gx-140};{gx+gw:.0f}" dur="9s" begin="2.4s" repeatCount="indefinite"/></rect></g>')
     for di,lab in [(0,"Sun"),(3,"Wed"),(6,"Sat")]:
         s.append(f'<text x="{gx-10}" y="{gy+di*cs+13:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["faint"]}">{lab}</text>')
     ly=gy+7*cs+30
