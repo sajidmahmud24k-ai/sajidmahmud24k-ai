@@ -13,7 +13,7 @@ for x,y,l in cells: grid[(xs.index(x), ys.index(y))]=l
 def build_streak(t, name):
     W,H=1200,380
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"streak  contribution squares",num="07"))
+    s.append(head(t,36,46,"streak  contribution squares",num="08"))
     gx,gy,cs=44,96,17.6
     for wi in range(len(xs)):
         for di in range(7):
@@ -89,10 +89,11 @@ def build_socials(t, name):
       ("Contra","sajidmahmud","#F5C542","C"),
       ("PeoplePerHour","sajidmahmud24k","#f77d0a","P"),
       ("YouTube","@sajidmahmud24k","#FF0033","▶"),
+      ("Gmail","sajidmahmud24k","#EA4335","@"),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"find me  everywhere",num="14"))
-    bw,bh,gap=150,86,11; x0,y0=36,72
+    s.append(head(t,36,46,"find me  everywhere",num="15"))
+    bw,bh,gap=132,86,10; x0,y0=36,72
     for k,(nm,handle,col,glyph) in enumerate(items):
         x=x0+k*(bw+gap); y=y0; b=0.35+k*0.12
         s.append(f'''<g opacity="0">{rise(b,12,0.5)}
@@ -100,7 +101,7 @@ def build_socials(t, name):
 <g transform="translate({x+27},{y+27})"><g><animateTransform attributeName="transform" type="scale" values="1;1.06;1" dur="3.8s" begin="{b+1:.2f}s" repeatCount="indefinite"/>
 <rect x="-17" y="-17" width="34" height="34" rx="9" fill="{col}"/>
 <text x="0" y="6" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="#FFFFFF">{glyph}</text></g></g>
-<text x="{x+50}" y="{y+33}" font-family="{SANS}" font-size="12" font-weight="700" fill="{t['text']}">{nm}</text>
+<text x="{x+50}" y="{y+33}" font-family="{SANS}" font-size="11" font-weight="700" fill="{t['text']}">{nm}</text>
 <text x="{x+14}" y="{y+66}" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">{handle}</text></g>''')
     s.append(f'<defs><clipPath id="socclip"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs><g clip-path="url(#socclip)"><rect x="-180" y="0" width="150" height="{H}" fill="#FFFFFF" opacity="0.035" transform="skewX(-14)"><animate attributeName="x" values="-180;1300" dur="8s" begin="2s" repeatCount="indefinite"/></rect></g>')
     s.append('</svg>')

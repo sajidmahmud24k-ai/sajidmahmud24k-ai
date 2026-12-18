@@ -376,7 +376,7 @@ def build_stack(t, name):
 def build_stats(t, name):
     W,H=1200,440
     s=[f'<svg width="{W}" height="{H}" viewBox="0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"what I have built  ·  142 demos by type",num="04"))
+    s.append(head(t,36,46,"what I have built  ·  142 demos by type",num="05"))
     # real category counts from the portfolio-demos README table (142 demos, counted 2026-12-18)
     cats=[("Landing pages",51,"#F5C542"),("Components & interactions",30,"#FF8A3D"),("Page designs & tools",26,"#E34F26"),("Shops & commerce",24,"#3FB950"),("Portfolios & personal",11,"#22D3EE")]
     total=sum(v for _,v,_ in cats)
@@ -434,7 +434,7 @@ def build_milestones(t, name):
     items=[("142","Live Demos","all open on your phone",5),("7","Public Repos","code you can read",3),
            ("4","Fiverr Gigs","fixes · landing · portfolio",2),("46","JS Chapters","learning, chapter by chapter",4)]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"milestones",num="10"))
+    s.append(head(t,36,46,"milestones",num="11"))
     for k,(num,label,sub,lvl) in enumerate(items):
         cx=180+k*280
         s.append(f'<circle cx="{cx}" cy="150" r="62" fill="{t["gold"]}" opacity="0.10"><animate attributeName="r" values="58;66;58" dur="5.5s" begin="{k*0.4:.1f}s" repeatCount="indefinite"/></circle>')
@@ -470,7 +470,7 @@ def build_projects(t, name):
       ("BMI Calculator","Health calculator with instant results","sajidmahmud24k-ai.github.io/portfolio-demos","bmi-calculator-desktop","#E8C51C","Dec 12, 2026",False,"JavaScript",["javascript","html"]),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">', bg(t,W,H)]
-    s.append(head(t,36,46,"projects — newest first",num="11"))
+    s.append(head(t,36,46,"projects — newest first",num="12"))
     cw,ch,gap=552,262,24; x0,y0=36,72
     import datetime as _dt
     _today=_dt.date.today()

@@ -34,7 +34,7 @@ def build_aboutme(t, name):
 def build_donut(t, name):
     W,H=1200,452
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"languages  donut + code share",num="05"))
+    s.append(head(t,36,46,"languages  donut + code share",num="06"))
     # donut (stroke-dasharray arcs, animated draw-in)
     cx,cy,r=240,238,118
     C=2*math.pi*r
@@ -87,7 +87,7 @@ def build_donut(t, name):
 def build_certified(t, name):
     W,H=1200,350
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"certified",num="06"))
+    s.append(head(t,36,46,"certified",num="07"))
     # certificate panel
     px,py,pw,ph=120,74,760,226
     s.append(f'''<g opacity="0">{rise(0.4,14,0.6)}
@@ -129,7 +129,7 @@ def build_heatmap(t, name):
         end=date.fromisoformat(NUMS.get("updated","2026-12-18"))
         start=end - timedelta(days=(weeks-1)*7 + (end.weekday()+1)%7)
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"year heatmap  ·  last 12 months",num="08"))
+    s.append(head(t,36,46,"year heatmap  ·  last 12 months",num="09"))
     gx,gy,cs=86,110,19.6
     # month labels at the week where each month starts
     seen=set()

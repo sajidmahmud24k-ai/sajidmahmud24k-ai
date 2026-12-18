@@ -22,7 +22,7 @@ print("series", series, "counts" if IS_COUNTS else "levels")
 def build(t, name):
     W,H=1200,340
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"contribution activity  ·  last 28 days",num="09"))
+    s.append(head(t,36,46,"contribution activity  ·  last 28 days",num="10"))
     x0,yb=70,268; cw=38; maxh=170
     maxv=max(series) if series and max(series)>0 else 4
     # grid lines at quarters of the real maximum (counts when GraphQL data is in, levels until then)
