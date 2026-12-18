@@ -43,6 +43,12 @@
 </picture></a>
 <img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=PROFILE%20VIEWS&color=F5C542&style=for-the-badge" alt="Profile views">
 
+<a href="mailto:sajidmahmud24k@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-email.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badge-email-light.svg">
+  <img src="assets/badge-email.svg" alt="Email Sajid Mahmud — sajidmahmud24k@gmail.com" width="560">
+</picture></a>
+
 **আমি সাজিদ মাহমুদ — ঢাকার ওয়েব ডিজাইনার। ভাঙা মোবাইল লেআউট আর CSS বাগ ঠিক করি, রেসপন্সিভ ল্যান্ডিং পেজ বানাই।**
 
 
@@ -68,6 +74,12 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
   <img src="assets/stack.svg" alt="Stack — HTML5, CSS3, JavaScript and tools" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/livecode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/livecode-light.svg">
+  <img src="assets/livecode.svg" alt="Live coding — a responsive landing page being coded, with a live preview" width="100%">
 </picture>
 
 <picture>
@@ -238,6 +250,7 @@ Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — th
 
 ## Contact
 
+- Email: sajidmahmud24k@gmail.com
 - Fiverr: https://www.fiverr.com/sajidmahmud24k
 - Upwork: https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7
 - Freelancer: https://www.freelancer.com/u/sajidmahmud24k
