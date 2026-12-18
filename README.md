@@ -55,7 +55,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
-  <img src="assets/streak.svg" alt="Contribution squares — 307 total, current streak 4, longest 7" width="100%">
+  <img src="assets/streak.svg" alt="Contribution squares — 310 total, current streak 4, longest 7" width="100%">
 </picture>
 
 ### 📊 GitHub activity — updates itself every day
@@ -131,6 +131,12 @@
 </table>
 
 **[→ All 142 live demos](https://github.com/sajidmahmud24k-ai/portfolio-demos)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg">
+  <img src="assets/work.svg" alt="Work with me — Fix $15, Landing $20, Portfolio $15" width="100%">
+</picture>
 
 ### 💼 Services
 

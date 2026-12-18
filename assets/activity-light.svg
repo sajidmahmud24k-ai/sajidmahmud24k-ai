@@ -5,14 +5,19 @@
 <linearGradient id="goldg" x1="0" y1="0" x2="1" y2="0">
 <stop offset="0" stop-color="#E06A12"/><stop offset="0.5" stop-color="#B8860B"/><stop offset="1" stop-color="#D9A41E"/>
 </linearGradient>
+<radialGradient id="aurora1"><stop offset="0" stop-color="#B8860B" stop-opacity="0.15"/><stop offset="1" stop-color="#B8860B" stop-opacity="0"/></radialGradient>
+<radialGradient id="aurora2"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.09"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
 <clipPath id="cardclip"><rect width="1200" height="340" rx="18"/></clipPath>
 </defs>
 <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
 <g clip-path="url(#cardclip)">
+<ellipse cx="1060" cy="-20" rx="330" ry="200" fill="#B8860B" opacity="0.055"><animate attributeName="cx" values="1060;880;1060" dur="16s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="90" cy="350" rx="300" ry="180" fill="#22D3EE" opacity="0.04"><animate attributeName="cx" values="90;260;90" dur="19s" repeatCount="indefinite"/></ellipse>
 <circle cx="1056" cy="7" r="192" fill="#B8860B" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
 <circle cx="36" cy="340" r="156" fill="#B8860B" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
 </g>
 <rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="#E7D29A" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="1197" height="337" rx="18" fill="none" stroke="#B8860B" stroke-width="2" stroke-dasharray="150 3200" opacity="0.5"><animate attributeName="stroke-dashoffset" values="0;-3350" dur="10s" repeatCount="indefinite"/></rect>
 <g stroke="#B8860B" stroke-width="2.5" fill="none" opacity="0.85">
 <path d="M14 40 V22 Q14 14 22 14 H40"/><path d="M1160 14 H1178 Q1186 14 1186 22 V40"/>
 <path d="M1186 300 V318 Q1186 326 1178 326 H1160"/><path d="M40 326 H22 Q14 326 14 318 V300"/>

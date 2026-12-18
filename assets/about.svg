@@ -5,18 +5,23 @@
 <linearGradient id="goldg" x1="0" y1="0" x2="1" y2="0">
 <stop offset="0" stop-color="#FF8A3D"/><stop offset="0.5" stop-color="#F5C542"/><stop offset="1" stop-color="#FFD970"/>
 </linearGradient>
+<radialGradient id="aurora1"><stop offset="0" stop-color="#F5C542" stop-opacity="0.15"/><stop offset="1" stop-color="#F5C542" stop-opacity="0"/></radialGradient>
+<radialGradient id="aurora2"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.09"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
 <clipPath id="cardclip"><rect width="1200" height="380" rx="18"/></clipPath>
 </defs>
 <rect width="1200" height="380" rx="18" fill="url(#bg)"/>
 <g clip-path="url(#cardclip)">
+<ellipse cx="1060" cy="-20" rx="330" ry="200" fill="#F5C542" opacity="0.055"><animate attributeName="cx" values="1060;880;1060" dur="16s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="90" cy="390" rx="300" ry="180" fill="#22D3EE" opacity="0.04"><animate attributeName="cx" values="90;260;90" dur="19s" repeatCount="indefinite"/></ellipse>
 <circle cx="1056" cy="8" r="192" fill="#F5C542" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
 <circle cx="36" cy="380" r="156" fill="#F5C542" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
 </g>
 <rect x="1" y="1" width="1198" height="378" rx="18" fill="none" stroke="#22345E" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="1197" height="377" rx="18" fill="none" stroke="#F5C542" stroke-width="2" stroke-dasharray="150 3200" opacity="0.5"><animate attributeName="stroke-dashoffset" values="0;-3350" dur="10s" repeatCount="indefinite"/></rect>
 <g stroke="#F5C542" stroke-width="2.5" fill="none" opacity="0.85">
 <path d="M14 40 V22 Q14 14 22 14 H40"/><path d="M1160 14 H1178 Q1186 14 1186 22 V40"/>
 <path d="M1186 340 V358 Q1186 366 1178 366 H1160"/><path d="M40 366 H22 Q14 366 14 358 V340"/>
-</g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#F5C542"/><text x="56" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#F5C542">about  git log --graph</text></g><line x1="52" y1="86" x2="52" y2="310" stroke="#F5C542" stroke-width="2.5" stroke-dasharray="224" stroke-dashoffset="224"><animate attributeName="stroke-dashoffset" values="224;0" dur="1.4s" begin="0.4s" fill="freeze"/></line><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.55s" begin="0.5s" fill="freeze"/>
+</g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#F5C542"/><text x="56" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#F5C542">about  git log --graph</text></g><line x1="52" y1="86" x2="52" y2="310" stroke="#F5C542" stroke-width="2.5" stroke-dasharray="224" stroke-dashoffset="224"><animate attributeName="stroke-dashoffset" values="224;0" dur="1.4s" begin="0.4s" fill="freeze"/></line><rect x="36" y="64" width="1128" height="34" rx="8" fill="#F5C542" opacity="0.07"><animate attributeName="y" values="64;298;64" dur="7s" begin="2.4s" repeatCount="indefinite"/></rect><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.55s" begin="0.5s" fill="freeze"/>
 <rect x="45" y="79" width="14" height="14" rx="3" fill="#F5C542"/>
 <text x="78" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" font-weight="700" fill="#F5C542">7657b1e</text>
 <text x="212" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" fill="#E9EFF8">(HEAD → main) 142 live practice demos published</text>
@@ -36,4 +41,4 @@
 <rect x="45" y="303" width="14" height="14" rx="3" fill="#F5C542"/>
 <text x="78" y="315" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" font-weight="700" fill="#F5C542">init</text>
 <text x="212" y="315" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" fill="#E9EFF8">init: front-end web designer, Dhaka</text>
-<text x="1164" y="315" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#5E7194">Mar 2025</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.5s" begin="2.2s" fill="freeze"/><text x="36" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#93A5C4">Every demo is live — open any of them on your phone to check my work.</text></g></svg>
+<text x="1164" y="315" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#5E7194">Mar 2025</text></g><rect x="1086" y="296" width="10" height="20" fill="#F5C542"><animate attributeName="opacity" values="1;0;1" dur="0.9s" begin="2.2s" repeatCount="indefinite"/></rect><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.5s" begin="2.2s" fill="freeze"/><text x="36" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#93A5C4">Every demo is live — open any of them on your phone to check my work.</text></g></svg>
