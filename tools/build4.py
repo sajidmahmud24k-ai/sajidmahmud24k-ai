@@ -7,7 +7,7 @@ from build import THEMES, bg, head, rise, esc, MONO, SANS, OUT
 def build_work(t, name):
     W,H=1200,490
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"work with me  honest prices",num="10"))
+    s.append(head(t,36,46,"work with me  honest prices",num="13"))
     tiers=[
       ("CSS / Mobile Fix","$15","1-day delivery",["Before/after screenshots","Phone + tablet + desktop check","3 revisions included"],False),
       ("Landing Page","$20","3-day delivery",["Responsive sections, fast loading","Working contact form","Revisions included"],True),

@@ -13,7 +13,7 @@ for x,y,l in cells: grid[(xs.index(x), ys.index(y))]=l
 def build_streak(t, name):
     W,H=1200,380
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"streak  contribution squares",num="05"))
+    s.append(head(t,36,46,"streak  contribution squares",num="07"))
     gx,gy,cs=44,96,17.6
     for wi in range(len(xs)):
         for di in range(7):
@@ -77,7 +77,7 @@ def build_bubbles(t, name):
     open(os.path.join(OUT,name),"w").write("".join(s))
 
 def build_socials(t, name):
-    W,H=1200,290
+    W,H=1200,178
     items=[
       ("Fiverr","sajidmahmud24k","#1dbf73","F"),
       ("Upwork","hire me","#14a800","U"),
@@ -87,18 +87,17 @@ def build_socials(t, name):
       ("YouTube","@sajidmahmud24k","#FF0033","▶"),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"find me  everywhere",num="11"))
-    bw,bh,gap=360,78,24; x0,y0=36,74
+    s.append(head(t,36,46,"find me  everywhere",num="14"))
+    bw,bh,gap=176,86,12; x0,y0=36,72
     for k,(nm,handle,col,glyph) in enumerate(items):
-        x=x0+(k%3)*(bw+gap); y=y0+(k//3)*(bh+gap); b=0.35+k*0.14
-        s.append(f'''<g opacity="0">{rise(b,14,0.55)}
+        x=x0+k*(bw+gap); y=y0; b=0.35+k*0.12
+        s.append(f'''<g opacity="0">{rise(b,12,0.5)}
 <rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="14" fill="{t['panel']}" stroke="{t['stroke']}"/>
-<g transform="translate({x+39},{y+39})"><g><animateTransform attributeName="transform" type="scale" values="1;1.05;1" dur="3.8s" begin="{b+1:.2f}s" repeatCount="indefinite"/>
-<rect x="-25" y="-25" width="50" height="50" rx="12" fill="{col}"/>
-<text x="0" y="8" text-anchor="middle" font-family="{MONO}" font-size="19" font-weight="700" fill="#FFFFFF">{glyph}</text></g></g>
-<text x="{x+80}" y="{y+36}" font-family="{SANS}" font-size="18" font-weight="700" fill="{t['text']}">{nm}</text>
-<text x="{x+80}" y="{y+59}" font-family="{MONO}" font-size="13" fill="{t['muted']}">{handle}</text>
-<rect x="{x+bw-34}" y="{y+12}" width="10" height="10" rx="2.5" fill="{t['gold']}"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="{b+1:.2f}s" repeatCount="indefinite"/></rect></g>''')
+<g transform="translate({x+27},{y+27})"><g><animateTransform attributeName="transform" type="scale" values="1;1.06;1" dur="3.8s" begin="{b+1:.2f}s" repeatCount="indefinite"/>
+<rect x="-17" y="-17" width="34" height="34" rx="9" fill="{col}"/>
+<text x="0" y="6" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="#FFFFFF">{glyph}</text></g></g>
+<text x="{x+52}" y="{y+33}" font-family="{SANS}" font-size="15.5" font-weight="700" fill="{t['text']}">{nm}</text>
+<text x="{x+14}" y="{y+66}" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">{handle}</text></g>''')
     s.append(f'<defs><clipPath id="socclip"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs><g clip-path="url(#socclip)"><rect x="-180" y="0" width="150" height="{H}" fill="#FFFFFF" opacity="0.035" transform="skewX(-14)"><animate attributeName="x" values="-180;1300" dur="8s" begin="2s" repeatCount="indefinite"/></rect></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
@@ -119,7 +118,6 @@ def build_marquee(t, name):
 for theme,t in THEMES.items():
     suf="" if theme=="dark" else "-light"
     build_streak(t, f"streak{suf}.svg")
-    build_bubbles(t, f"bubbles{suf}.svg")
+    # build_bubbles / build_marquee intentionally not emitted in v10 (see README)
     build_socials(t, f"socials{suf}.svg")
-    build_marquee(t, f"marquee{suf}.svg")
 print("v4 cards done")

@@ -11,15 +11,15 @@ random.seed(42)
 THEMES = {
  "dark": dict(
    bg1="#070D1F", bg2="#0D1730", bg3="#0A0F22", panel="#0F1B33", panel2="#0B1428",
-   stroke="#22345E", text="#E9EFF8", muted="#93A5C4", faint="#5E7194",
+   stroke="#22345E", text="#E9EFF8", muted="#93A5C4", faint="#7E93B5",
    gold="#F5C542", gold2="#FFD970", orange="#FF8A3D", green="#3FB950",
    shades=["#16233F","#3A2E0D","#6B5310","#9A7616","#C99A1F","#F5C542","#FFE9A8"],
    chip="#12203F", bar_track="#16233F",
  ),
  "light": dict(
    bg1="#FFF9EC", bg2="#FFF1CF", bg3="#FFEFC4", panel="#FFFFFF", panel2="#FFF7E0",
-   stroke="#E7D29A", text="#1E2A3A", muted="#5C6B80", faint="#93A0B4",
-   gold="#B8860B", gold2="#D9A41E", orange="#E06A12", green="#1A7F37",
+   stroke="#E7D29A", text="#1E2A3A", muted="#5C6B80", faint="#66788F",
+   gold="#8F6508", gold2="#D9A41E", orange="#B44E08", green="#1A7F37",
    shades=["#FBF3DC","#F0DFB2","#DDBB5E","#C99A1F","#B8860B","#8F6508","#6B4A06"],
    chip="#FFF3D6", bar_track="#F3E7C3",
  ),
@@ -151,7 +151,7 @@ def chip(t, x, y, text, begin, dot=None):
             f'{d}<text x="{tx}" y="{y+20}" font-family="{MONO}" font-size="13.5" fill="{t["text"]}">{esc(text)}</text></g></g>'), w
 
 def build_hero(t, name):
-    W,H=1200,580
+    W,H=1200,648
     photo=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo-full-b64.txt")).read().strip()
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">']
     s.append(bg(t,W,H))
@@ -233,21 +233,30 @@ def build_hero(t, name):
     c1,wc1 = chip(t, 492, 482, "Dhaka, Bangladesh · GMT+6", 3.5)
     c2,wc2 = chip(t, 492+wc1+12, 482, "Open to work", 3.65, dot=t["green"])
     s.append(c1); s.append(c2)
+    # big CTA pill inside the hero (visual; the clickable link lives in the CTA card + badges below)
+    s.append(f'''<g opacity="0">{rise(3.8,10,0.55)}
+<defs><clipPath id="pillclip"><rect x="492" y="526" width="330" height="48" rx="24"/></clipPath></defs>
+<rect x="495" y="531" width="330" height="48" rx="24" fill="#000000" opacity="0.20"/>
+<rect x="492" y="526" width="330" height="48" rx="24" fill="url(#goldg)"/>
+<g clip-path="url(#pillclip)"><rect x="380" y="526" width="80" height="48" fill="#FFFFFF" opacity="0.22" transform="skewX(-16)"><animate attributeName="x" values="380;860" dur="5.5s" begin="4.4s" repeatCount="indefinite"/></rect></g>
+<text x="657" y="557" text-anchor="middle" font-family="{SANS}" font-size="18" font-weight="700" fill="#1A1405">Message me on Fiverr</text>
+<rect x="836" y="526" width="252" height="48" rx="24" fill="none" stroke="{t['gold']}" stroke-width="2"/>
+<text x="962" y="557" text-anchor="middle" font-family="{MONO}" font-size="15.5" fill="{t['text']}">142 live demos</text></g>''')
     # quick-stats strip
-    strip=[("142","LIVE DEMOS"),("317","CONTRIBUTIONS"),("309","COMMITS"),("7","REPOS")]
+    strip=[("142","DEMOS"),("317","CONTRIB"),("309","COMMITS"),("7","REPOS"),("2","FOLLOWERS"),("3","STARS")]
     sx=492
     for k,(num,lab) in enumerate(strip):
-        x=sx+k*172
+        x=sx+k*114
         val=int(num); steps=[0, round(val*0.35), round(val*0.7), val]; cnt=""; T=14.0
         for si,sv in enumerate(steps):
             last = si==len(steps)-1
             start = si*0.5; end = 13.6 if last else (si+1)*0.5
             kt = f"0;0.01;{(end-start)/T:.3f};{(end-start+0.2)/T:.3f};1"
-            cnt+=f'<text x="{x+12}" y="546" font-family="{MONO}" font-size="21" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{kt}" dur="{T}s" begin="{3.9+k*0.15+start:.2f}s" repeatCount="indefinite"/>{sv}</text>'
+            cnt+=f'<text x="{x+12}" y="610" font-family="{MONO}" font-size="21" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{kt}" dur="{T}s" begin="{3.9+k*0.15+start:.2f}s" repeatCount="indefinite"/>{sv}</text>'
         s.append(f'''<g opacity="0">{rise(3.9+k*0.15,10,0.5)}
-<line x1="{x}" y1="528" x2="{x}" y2="562" stroke="{t['gold']}" stroke-width="2.5"/>
+<line x1="{x}" y1="592" x2="{x}" y2="626" stroke="{t['gold']}" stroke-width="2.5"/>
 {cnt}
-<text x="{x+12}" y="564" font-family="{MONO}" font-size="10.5" letter-spacing="1.5" fill="{t['muted']}">{lab}</text></g>''')
+<text x="{x+12}" y="628" font-family="{MONO}" font-size="10.5" letter-spacing="1.5" fill="{t['muted']}">{lab}</text></g>''')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
@@ -255,10 +264,10 @@ def build_hero(t, name):
 def build_about(t, name):
     W,H=1200,380
     rows=[
-      ("7657b1e","(HEAD → main) 142 live practice demos published","Dec 2026"),
-      ("7175478","refreshed every demo screenshot — current live designs","Dec 2026"),
-      ("48543a8","built animated profile cards that build themselves","Dec 2026"),
-      ("js-book","learning JavaScript — জাদুর শহর JS, chapter by chapter","ongoing"),
+      ("7657b1e","(HEAD → main) 142 live practice demos published","today"),
+      ("7175478","refreshed every demo screenshot — current live designs","this week"),
+      ("48543a8","built animated profile cards that build themselves","this week"),
+      ("js-book","learning JavaScript — জাদুর শহর JS, chapter by chapter","in progress"),
       ("init","init: front-end web designer, Dhaka","Mar 2025"),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
@@ -283,21 +292,36 @@ def build_about(t, name):
 def build_stack(t, name):
     W,H=1200,310
     tiles=[
-      ("code","HTML5","#E34F26"),("hash","CSS3","#1572B6"),("js","JavaScript","#E8C51C"),
-      ("vscode","VS Code","#2FA8E0"),("git","Git & GitHub","#F05033"),("dev","Chrome DevTools","#3FB950"),
+      ("html5","HTML5","#E34F26"),("css3","CSS3","#1572B6"),("js","JavaScript","#E8C51C"),
+      ("git","Git","#F05033"),("github","GitHub","#8B949E"),("vscode","VS Code","#2FA8E0"),
       ("ps","Photoshop","#31A8FF"),("resp","Responsive Design","#FF8A3D"),
     ]
     def icon(kind, cx, cy, col):
-        if kind=="code": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="{col}">&lt;/&gt;</text>'
-        if kind=="hash": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="32" font-weight="700" fill="{col}">#</text>'
-        if kind=="js": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="{col}">JS</text>'
-        if kind=="vscode": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="{col}">&lt;&gt;</text>'
-        if kind=="ps": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="{col}">Ps</text>'
-        if kind=="git": return (f'<g stroke="{col}" stroke-width="3.5" fill="none"><circle cx="{cx-11}" cy="{cy+12}" r="5.5" fill="{col}"/><circle cx="{cx-11}" cy="{cy-13}" r="5.5" fill="{col}"/><circle cx="{cx+13}" cy="{cy-13}" r="5.5" fill="{col}"/><path d="M{cx-11} {cy+6} V{cy-7} M{cx-11} {cy-7} C{cx-11} {cy+2} {cx+13} {cy-2} {cx+13} {cy-7}"/></g>')
-        if kind=="dev": return (f'<g fill="none" stroke="{col}" stroke-width="3.5"><circle cx="{cx}" cy="{cy}" r="15"/><circle cx="{cx}" cy="{cy}" r="6" fill="{col}"/></g>')
-        return (f'<g fill="none" stroke="{col}" stroke-width="3.5"><rect x="{cx-9}" y="{cy-16}" width="18" height="32" rx="4"/><line x1="{cx-3}" y1="{cy+10}" x2="{cx+3}" y2="{cy+10}"/></g>')
+        # simple brand-style glyphs drawn as SVG shapes (not letter-only tiles)
+        if kind=="html5": return (f'<path d="M{cx-17} {cy-19} h34 l-3 30 l-14 5 l-14 -5 z" fill="#E34F26"/>'
+            f'<path d="M{cx} {cy-19} h17 l-3 30 l-14 5 z" fill="#F06529"/>'
+            f'<text x="{cx}" y="{cy+9}" text-anchor="middle" font-family="{SANS}" font-size="24" font-weight="800" fill="#FFFFFF">5</text>')
+        if kind=="css3": return (f'<path d="M{cx-17} {cy-19} h34 l-3 30 l-14 5 l-14 -5 z" fill="#1572B6"/>'
+            f'<path d="M{cx} {cy-19} h17 l-3 30 l-14 5 z" fill="#33A9DC"/>'
+            f'<text x="{cx}" y="{cy+9}" text-anchor="middle" font-family="{SANS}" font-size="24" font-weight="800" fill="#FFFFFF">3</text>')
+        if kind=="js": return (f'<rect x="{cx-17}" y="{cy-17}" width="34" height="34" rx="4" fill="#F7DF1E"/>'
+            f'<text x="{cx+13}" y="{cy+13}" text-anchor="end" font-family="{SANS}" font-size="17" font-weight="800" fill="#000000">JS</text>')
+        if kind=="git": return (f'<rect x="{cx-15}" y="{cy-15}" width="30" height="30" rx="5" fill="#F05033" transform="rotate(45 {cx} {cy})"/>'
+            f'<g stroke="#FFFFFF" stroke-width="2.6" fill="none"><path d="M{cx-6} {cy+9} V{cy-9} M{cx-6} {cy-2} C{cx-6} {cy+4} {cx+8} {cy+2} {cx+8} {cy-6}"/></g>'
+            f'<circle cx="{cx-6}" cy="{cy+10}" r="3.4" fill="#FFFFFF"/><circle cx="{cx-6}" cy="{cy-10}" r="3.4" fill="#FFFFFF"/><circle cx="{cx+8}" cy="{cy-7}" r="3.4" fill="#FFFFFF"/>')
+        if kind=="github": return (f'<circle cx="{cx}" cy="{cy}" r="18" fill="{t["panel2"]}" stroke="{t["text"]}" stroke-width="2"/>'
+            f'<path d="M{cx-9} {cy-9} l-2 -6 l7 3 M{cx+9} {cy-9} l2 -6 l-7 3" fill="none" stroke="{t["text"]}" stroke-width="2.4" stroke-linecap="round"/>'
+            f'<circle cx="{cx-5.5}" cy="{cy-1}" r="1.8" fill="{t["text"]}"/><circle cx="{cx+5.5}" cy="{cy-1}" r="1.8" fill="{t["text"]}"/>'
+            f'<path d="M{cx-10} {cy+9} q3 4 6 1 M{cx+10} {cy+9} q-3 4 -6 1 M{cx} {cy+12} v-3" fill="none" stroke="{t["text"]}" stroke-width="2.2" stroke-linecap="round"/>')
+        if kind=="vscode": return (f'<path d="M{cx-15} {cy-14} l13 7 v14 l-13 7 z" fill="#007ACC"/>'
+            f'<path d="M{cx-2} {cy-7} l14 -9 v32 l-14 -9 z" fill="#1F9CF0"/>'
+            f'<path d="M{cx-15} {cy-14} l13 7 v14 l-13 7 z" fill="none" stroke="#0B5FA5" stroke-width="1.6"/>')
+        if kind=="ps": return (f'<rect x="{cx-17}" y="{cy-17}" width="34" height="34" rx="5" fill="#001E36" stroke="#31A8FF" stroke-width="2"/>'
+            f'<text x="{cx}" y="{cy+7}" text-anchor="middle" font-family="{SANS}" font-size="19" font-weight="700" fill="#31A8FF">Ps</text>')
+        return (f'<g fill="none" stroke="{col}" stroke-width="3"><rect x="{cx-20}" y="{cy-13}" width="26" height="20" rx="3"/><line x1="{cx-14}" y1="{cy+12}" x2="{cx}" y2="{cy+12}"/>'
+            f'<rect x="{cx+9}" y="{cy-8}" width="12" height="22" rx="3"/><line x1="{cx+13}" y1="{cy+9}" x2="{cx+17}" y2="{cy+9}"/></g>')
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"stack  ls ~/stack | wc -l  8",num="02"))
+    s.append(head(t,36,46,"stack  ls ~/stack | wc -l  8",num="03"))
     tw,th,gap=262,96,20; x0,y0=36,72
     for k,(glyph,label,col) in enumerate(tiles):
         x=x0+(k%4)*(tw+gap); y=y0+(k//4)*(th+gap); b=0.35+k*0.13
@@ -317,7 +341,7 @@ def build_stack(t, name):
 def build_stats(t, name):
     W,H=1200,440
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"stats",num="03"))
+    s.append(head(t,36,46,"stats",num="04"))
     bars=[("142","live demos",142),("7","public repos",7),("4","Fiverr gigs",4),("7","platforms",7),("46","JS chapters",46)]
     base=330; x0=70; bw=86; gap=44
     maxsq=10
@@ -381,41 +405,55 @@ def trophy(t, cx, cy, scale, begin):
 </g></g>'''
 
 def build_milestones(t, name):
-    W,H=1200,320
-    items=[("142","Live Demos","all open on your phone"),("7","Public Repos","code you can read"),
-           ("4","Fiverr Gigs","fixes · landing · portfolio"),("46","JS Chapters","learning, chapter by chapter")]
+    W,H=1200,364
+    # level = my own milestone tiers (not external ranks): demos Lv5, repos Lv3, gigs Lv2, JS Lv4
+    items=[("142","Live Demos","all open on your phone",5),("7","Public Repos","code you can read",3),
+           ("4","Fiverr Gigs","fixes · landing · portfolio",2),("46","JS Chapters","learning, chapter by chapter",4)]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"milestones",num="07"))
-    for k,(num,label,sub) in enumerate(items):
+    s.append(head(t,36,46,"milestones",num="10"))
+    for k,(num,label,sub,lvl) in enumerate(items):
         cx=180+k*280
         s.append(f'<circle cx="{cx}" cy="150" r="62" fill="{t["gold"]}" opacity="0.10"><animate attributeName="r" values="58;66;58" dur="5.5s" begin="{k*0.4:.1f}s" repeatCount="indefinite"/></circle>')
         s.append(trophy(t,cx,150,1.05,0.4+k*0.22))
+        segs=""
+        for q in range(5):
+            fill = "url(#goldg)" if q < lvl else t["bar_track"]
+            segs += f'<rect x="{cx-52+q*22}" y="296" width="17" height="9" rx="4.5" fill="{fill}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="{1.1+k*0.22+q*0.12:.2f}s" fill="freeze"/></rect>'
         s.append(f'''<g opacity="0">{rise(0.7+k*0.22,10,0.5)}
 <text x="{cx}" y="238" text-anchor="middle" font-family="{MONO}" font-size="27" font-weight="700" fill="url(#goldg)">{num}</text>
 <rect x="{cx-22}" y="246" width="0" height="2.5" rx="1.25" fill="url(#goldg)"><animate attributeName="width" values="0;44" dur="0.9s" begin="{0.9+k*0.22:.2f}s" fill="freeze"/></rect>
-<text x="{cx}" y="264" text-anchor="middle" font-family="{SANS}" font-size="16.5" font-weight="600" fill="{t['text']}">{label}</text>
-<text x="{cx}" y="288" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['muted']}">{sub}</text></g>''')
+<text x="{cx}" y="268" text-anchor="middle" font-family="{SANS}" font-size="16.5" font-weight="600" fill="{t['text']}">{label}</text>
+<text x="{cx}" y="290" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['muted']}">{sub}</text>
+{segs}
+<text x="{cx}" y="326" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{t['gold']}">LVL {lvl} / 5</text></g>''')
+    s.append(f'<g opacity="0">{rise(2.2,8,0.5)}<text x="36" y="{H-16}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">levels are my own milestone tiers from the real numbers above — no external rank service</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
 # ---------- projects ----------
 def build_projects(t, name):
-    W,H=1200,600
+    W,H=1200,648
     thumbs={}
     for f in ["bug-fix-case-study-desktop","agency-landing-desktop","dhaka-adda-cafe-desktop","bmi-calculator-desktop"]:
         thumbs[f]=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "thumbs", f"{f}.b64")).read().strip()
     # newest first (creation dates from portfolio-demos commit history)
+    # language + topics are the real portfolio-demos repo data (HTML; css/html/javascript/landing-page/portfolio/responsive-design)
     projs=[
-      ("Bug Fix Case Study","Before/after mobile fixes with screenshots","sajidmahmud24k-ai.github.io/portfolio-demos","bug-fix-case-study-desktop","#E34F26","Dec 15, 2026",True),
-      ("Nova Studio Agency","Agency landing page — responsive sections","sajidmahmud24k-ai.github.io/portfolio-demos","agency-landing-desktop","#E8C51C","Dec 15, 2026",True),
-      ("Dhaka Adda Café","Café landing page with menu and booking","sajidmahmud24k-ai.github.io/portfolio-demos","dhaka-adda-cafe-desktop","#3FB950","Dec 15, 2026",True),
-      ("BMI Calculator","Health calculator with instant results","sajidmahmud24k-ai.github.io/portfolio-demos","bmi-calculator-desktop","#1572B6","Dec 12, 2026",False),
+      ("Bug Fix Case Study","Before/after mobile fixes with screenshots","sajidmahmud24k-ai.github.io/portfolio-demos","bug-fix-case-study-desktop","#E34F26","Dec 15, 2026",True,"HTML",["css","responsive-design"]),
+      ("Nova Studio Agency","Agency landing page — responsive sections","sajidmahmud24k-ai.github.io/portfolio-demos","agency-landing-desktop","#E34F26","Dec 15, 2026",True,"HTML",["landing-page","responsive-design"]),
+      ("Dhaka Adda Café","Café landing page with menu and booking","sajidmahmud24k-ai.github.io/portfolio-demos","dhaka-adda-cafe-desktop","#E34F26","Dec 15, 2026",True,"HTML",["landing-page","portfolio"]),
+      ("BMI Calculator","Health calculator with instant results","sajidmahmud24k-ai.github.io/portfolio-demos","bmi-calculator-desktop","#E8C51C","Dec 12, 2026",False,"JavaScript",["javascript","html"]),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">', bg(t,W,H)]
-    s.append(head(t,36,46,"projects — newest first",num="08"))
-    cw,ch,gap=552,238,24; x0,y0=36,72
-    for k,(nm,desc,url,thumb,col,date,isnew) in enumerate(projs):
+    s.append(head(t,36,46,"projects — newest first",num="11"))
+    cw,ch,gap=552,262,24; x0,y0=36,72
+    import datetime as _dt
+    _today=_dt.date.today()
+    for k,(nm,desc,url,thumb,col,date,isnew,lang,tags) in enumerate(projs):
         x=x0+(k%2)*(cw+gap); y=y0+(k//2)*(ch+gap); b=0.4+k*0.38
+        # NEW badge expires by itself 30 days after the work date (daily rebuild keeps this current)
+        try: isnew=(_today-_dt.datetime.strptime(date,"%b %d, %Y").date()).days<=30
+        except Exception: pass
         newbadge=(f'<rect x="{x+16}" y="{y+42}" width="52" height="22" rx="11" fill="url(#goldg)"/>'
                   f'<text x="{x+42}" y="{y+57}" text-anchor="middle" font-family="{MONO}" font-size="11.5" font-weight="700" fill="#1A1405">NEW</text>') if isnew else ""
         wipe=""
@@ -429,6 +467,11 @@ def build_projects(t, name):
 <path d="M{x-4} {y+92} l-4 4 l4 4 M{x+4} {y+92} l4 4 l-4 4" fill="none" stroke="#1A1405" stroke-width="2" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;{cw} 0;{cw} 0;0 0" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/></path>
 <rect x="{x+cw-90}" y="{y+128}" width="74" height="22" rx="11" fill="url(#goldg)"/>
 <text x="{x+cw-53}" y="{y+143}" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#1A1405">AFTER</text>'''
+        tagchips=""; tx=x+150
+        for tg in tags:
+            tw2=22+len(tg)*7.4
+            tagchips+=f'<rect x="{tx:.0f}" y="{y+228}" width="{tw2:.0f}" height="24" rx="12" fill="{t["chip"]}" stroke="{t["stroke"]}"/><text x="{tx+tw2/2:.0f}" y="{y+244}" text-anchor="middle" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">{tg}</text>'
+            tx+=tw2+10
         s.append(f'''<defs><clipPath id="pclip{k}"><rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14"/></clipPath></defs>
 <g opacity="0">{rise(b,16,0.55)}
 <rect x="{x+3}" y="{y+7}" width="{cw}" height="{ch}" rx="14" fill="#000000" opacity="0.18"/>
@@ -448,8 +491,9 @@ def build_projects(t, name):
 <circle cx="{x+cw-70}" cy="{y+186}" r="4" fill="{t['green']}"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="{x+cw-60}" y="{y+191}" font-family="{MONO}" font-size="12" font-weight="700" fill="{t['green']}">LIVE</text>
 <text x="{x+20}" y="{y+216}" font-family="{SANS}" font-size="14.5" fill="{t['text']}">{esc(desc)}</text>
-<circle cx="{x+26}" cy="{y+228}" r="0" fill="{col}"/>
-<text x="{x+cw-20}" y="{y+216}" text-anchor="end" font-family="{MONO}" font-size="12" fill="{t['muted']}">HTML · CSS · JS</text>
+<circle cx="{x+26}" cy="{y+240}" r="6" fill="{col}"/>
+<text x="{x+40}" y="{y+245}" font-family="{MONO}" font-size="13" fill="{t['text']}">{lang}</text>
+{tagchips}
 </g>''')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))

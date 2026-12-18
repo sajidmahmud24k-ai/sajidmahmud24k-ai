@@ -52,6 +52,11 @@ def get_commits():
     m = re.search(r"Total Commits\s*\(last year\)\s*:\s*([\d,]+)", svg)
     return int(m.group(1).replace(",", "")) if m else None
 
+def get_social(repos):
+    user = json.loads(fetch(f"https://api.github.com/users/{USER}", "application/vnd.github+json"))
+    stars = sum(r.get("stargazers_count", 0) for r in repos)
+    return user.get("followers", 0), user.get("following", 0), stars
+
 def get_languages_and_repos():
     repos = json.loads(fetch(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner", "application/vnd.github+json"))
     tot = {}
@@ -65,7 +70,7 @@ def get_languages_and_repos():
     rest = 100 - sum(fl.values())
     for k in sorted(order, key=lambda k: -(raw[k] - fl[k]))[:rest]:
         fl[k] += 1
-    return fl, len(repos)
+    return fl, len(repos), repos
 
 def patch(path, subs):
     s = open(path).read()
@@ -81,7 +86,8 @@ def main():
     days, total = get_calendar()
     cur, best = streaks(days)
     commits = get_commits()
-    langs, repos = get_languages_and_repos()
+    langs, repos, repo_list = get_languages_and_repos()
+    followers, following, stars = get_social(repo_list)
     today = date.today()
     nums_path = os.path.join(TOOLS, "numbers.json")
     nums = json.load(open(nums_path)) if os.path.exists(nums_path) else {}
@@ -89,6 +95,7 @@ def main():
         "contributions": total, "commits": commits, "repos": repos,
         "current_streak": cur, "longest_streak": best,
         "languages": langs, "updated": today.isoformat(),
+        "followers": followers, "following": following, "stars": stars,
         "demos": nums.get("demos", 142), "gigs": nums.get("gigs", 4),
         "platforms": nums.get("platforms", 7), "js_chapters": nums.get("js_chapters", 46),
     })
@@ -110,19 +117,19 @@ def main():
             week_sum += lv
         weekly.append(week_sum)
         d += timedelta(days=7)
-    json.dump({"weekly": weekly, "cells": cells}, open(os.path.join(TOOLS, "activity-data.json"), "w"))
+    json.dump({"weekly": weekly, "cells": cells, "start": start_sun.isoformat()}, open(os.path.join(TOOLS, "activity-data.json"), "w"))
 
     demos, gigs, plats, js = nums["demos"], nums["gigs"], nums["platforms"], nums["js_chapters"]
     h, j, c = langs["HTML"], langs["JavaScript"], langs["CSS"]
     patch(os.path.join(TOOLS, "build.py"), [
-        (r'strip=\[\("[^"]*","LIVE DEMOS"\),\("[^"]*","CONTRIBUTIONS"\),\("[^"]*","COMMITS"\),\("[^"]*","REPOS"\)\]',
-         f'strip=[("{demos}","LIVE DEMOS"),("{total}","CONTRIBUTIONS"),("{commits}","COMMITS"),("{repos}","REPOS")]'),
+        (r'strip=\[\("[^"]*","DEMOS"\),\("[^"]*","CONTRIB"\),\("[^"]*","COMMITS"\),\("[^"]*","REPOS"\),\("[^"]*","FOLLOWERS"\),\("[^"]*","STARS"\)\]',
+         f'strip=[("{demos}","DEMOS"),("{total}","CONTRIB"),("{commits}","COMMITS"),("{repos}","REPOS"),("{followers}","FOLLOWERS"),("{stars}","STARS")]'),
         (r'bars=\[\("[^"]*","live demos",\d+\),\("[^"]*","public repos",\d+\),\("[^"]*","Fiverr gigs",\d+\),\("[^"]*","platforms",\d+\),\("[^"]*","JS chapters",\d+\)\]',
          f'bars=[("{demos}","live demos",{demos}),("{repos}","public repos",{repos}),("{gigs}","Fiverr gigs",{gigs}),("{plats}","platforms",{plats}),("{js}","JS chapters",{js})]'),
         (r'langs=\[\("HTML","#E34F26",[\d.]+\)\s*,\("JavaScript","#E8C51C",[\d.]+\)\s*,\("CSS","#1572B6",[\d.]+\)\]',
          f'langs=[("HTML","#E34F26",{h/100:.2f}),("JavaScript","#E8C51C",{j/100:.2f}),("CSS","#1572B6",{c/100:.2f})]'),
-        (r'items=\[\("[^"]*","Live Demos","all open on your phone"\),\("[^"]*","Public Repos","code you can read"\),\s*\("[^"]*","Fiverr Gigs","fixes · landing · portfolio"\),\("[^"]*","JS Chapters","learning, chapter by chapter"\)\]',
-         f'items=[("{demos}","Live Demos","all open on your phone"),("{repos}","Public Repos","code you can read"),\n           ("{gigs}","Fiverr Gigs","fixes · landing · portfolio"),("{js}","JS Chapters","learning, chapter by chapter")]'),
+        (r'items=\[\("[^"]*","Live Demos","all open on your phone",\d+\),\("[^"]*","Public Repos","code you can read",\d+\),\s*\("[^"]*","Fiverr Gigs","fixes · landing · portfolio",\d+\),\("[^"]*","JS Chapters","learning, chapter by chapter",\d+\)\]',
+         f'items=[("{demos}","Live Demos","all open on your phone",5),("{repos}","Public Repos","code you can read",3),\n           ("{gigs}","Fiverr Gigs","fixes · landing · portfolio",2),("{js}","JS Chapters","learning, chapter by chapter",4)]'),
     ])
     first_contrib = min(d for d in days if days[d] > 0)
     fc = date.fromisoformat(first_contrib)
@@ -140,6 +147,11 @@ def main():
     s2 = re.sub(r'(text-anchor="end" font-family="\{MONO\}" font-size="11\.5" fill="\{t\["muted"\]\}">)[A-Z][a-z]{2} \d+(</text>\')',
                 lambda m: m.group(1) + today.strftime("%b %-d") + m.group(2), s2, count=1)
     open(os.path.join(TOOLS, "build2.py"), "w").write(s2)
+
+    patch(os.path.join(TOOLS, "build7.py"), [
+        (r'DONUT=\[\("HTML","#E34F26",\d+\),\("JavaScript","#E8C51C",\d+\),\("CSS","#1572B6",\d+\)\]',
+         f'DONUT=[("HTML","#E34F26",{h}),("JavaScript","#E8C51C",{j}),("CSS","#1572B6",{c})]'),
+    ])
 
     # activity.py: last 28 days ending today
     labels = []
