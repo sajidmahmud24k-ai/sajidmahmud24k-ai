@@ -34,6 +34,8 @@ def build(t, name):
         b=0.35+i*0.05
         s.append(f'<rect x="{x}" y="{yb}" width="24" height="0" rx="4" fill="{col}"><animate attributeName="height" values="0;{h:.0f}" dur="0.55s" begin="{b:.2f}s" fill="freeze"/><animate attributeName="y" values="{yb};{y:.0f}" dur="0.55s" begin="{b:.2f}s" fill="freeze"/></rect>')
         pts.append(f"{x+12},{y:.0f}")
+    area=" ".join(pts)+f" {x0+27*cw+12},{yb} {x0+12},{yb}"
+    s.append(f'<defs><linearGradient id="areafill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{t["gold"]}" stop-opacity="0.28"/><stop offset="1" stop-color="{t["gold"]}" stop-opacity="0.02"/></linearGradient></defs><polygon points="{area}" fill="url(#areafill)" opacity="0">{rise(1.7,0,1.0)}</polygon>')
     s.append(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{t["orange"]}" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" opacity="0">{rise(1.6,0,0.8)}<animate attributeName="stroke-dashoffset" values="0;-48" dur="3.6s" begin="2.4s" repeatCount="indefinite"/></polyline>')
     for i,lv in enumerate(series):
         if lv>0:

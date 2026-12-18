@@ -33,8 +33,10 @@ def build_streak(t, name):
     rows=[("317","total contributions"),("4","current streak"),("7","longest streak")]
     for k,(num,lab) in enumerate(rows):
         y=128+k*62
+        ring=(f'<circle cx="{px+79}" cy="{y-9}" r="24" fill="none" stroke="url(#goldg)" stroke-width="2.5" stroke-dasharray="60 91"><animate attributeName="stroke-dashoffset" values="0;-151" dur="7s" repeatCount="indefinite"/></circle>') if k==1 else ""
         s.append(f'''<g opacity="0">{rise(0.8+k*0.25,10,0.5)}
-<text x="{px+79}" y="{y}" text-anchor="middle" font-family="{MONO}" font-size="27" font-weight="700" fill="{t['gold']}">{num}</text>
+{ring}
+<text x="{px+79}" y="{y}" text-anchor="middle" font-family="{MONO}" font-size="27" font-weight="700" fill="url(#goldg)">{num}</text>
 <text x="{px+79}" y="{y+20}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t['muted']}">{lab}</text></g>''')
     s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="36" y="{H-22}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">squares as of Dec 18, 2026 · the snake below redraws them every day</text></g>')
     s.append('</svg>')

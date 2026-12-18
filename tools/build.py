@@ -24,8 +24,14 @@ THEMES = {
    chip="#FFF3D6", bar_track="#F3E7C3",
  ),
 }
-SANS = "Segoe UI, Helvetica Neue, Arial, sans-serif"
-MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+SANS = "Sora, Segoe UI, Helvetica Neue, Arial, sans-serif"
+MONO = "JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+# embedded real fonts (subset woff2, Latin) so the cards render in Sora + JetBrains Mono everywhere
+import json as _fj
+_font_faces = _fj.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts.json")))
+FONT_CSS = "<style>" + "".join(
+    f"@font-face{{font-family:'{f['family']}';font-style:normal;font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,{f['b64']}) format('woff2');}}"
+    for f in _font_faces) + "</style>"
 
 def esc(s): return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")
 
@@ -37,7 +43,7 @@ def rise(begin, dy=14, dur=0.7):
             f'<animateTransform attributeName="transform" type="translate" values="0 {dy};0 0" dur="{dur}s" begin="{begin}s" fill="freeze"/>')
 
 def bg(t, w, h, r=18):
-    return f'''<defs>
+    return FONT_CSS + f'''<defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="{t['bg1']}"/><stop offset="0.55" stop-color="{t['bg2']}"/><stop offset="1" stop-color="{t['bg3']}"/>
 </linearGradient>
@@ -54,6 +60,8 @@ def bg(t, w, h, r=18):
 <ellipse cx="90" cy="{h+10}" rx="300" ry="180" fill="#22D3EE" opacity="0.04"><animate attributeName="cx" values="90;260;90" dur="30s" repeatCount="indefinite"/></ellipse>
 <circle cx="{w*0.88:.0f}" cy="{h*0.02:.0f}" r="{w*0.16:.0f}" fill="{t['gold']}" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
 <circle cx="{w*0.03:.0f}" cy="{h*1.0:.0f}" r="{w*0.13:.0f}" fill="{t['gold']}" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
+<ellipse cx="{w*0.55:.0f}" cy="{h*1.05:.0f}" rx="280" ry="150" fill="#8B5CF6" opacity="0.035"><animate attributeName="cx" values="{w*0.55:.0f};{w*0.42:.0f};{w*0.55:.0f}" dur="34s" repeatCount="indefinite"/></ellipse>
+<rect x="0" y="0" width="{w}" height="1.5" fill="#FFFFFF" opacity="0.07"/>
 </g>
 <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="{r}" fill="none" stroke="{t['stroke']}" stroke-width="1.5"/>
 <rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="{r}" fill="none" stroke="{t['gold']}" stroke-width="2" stroke-dasharray="150 3200" opacity="0.32"><animate attributeName="stroke-dashoffset" values="0;-3350" dur="18s" repeatCount="indefinite"/></rect>
@@ -173,7 +181,9 @@ def build_hero(t, name):
 <rect x="{px}" y="{py+ph-92}" width="{pw}" height="92" fill="url(#capfade)"/>
 <rect x="{px-140}" y="{py}" width="120" height="{ph}" fill="url(#photosweep)" transform="skewX(-12)"><animate attributeName="x" values="{px-140};{px+pw+60}" dur="9s" begin="3s" repeatCount="indefinite"/></rect></g>
 <rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="18" fill="none" stroke="url(#goldg)" stroke-width="2.5"/>
+<rect x="{px-5}" y="{py-5}" width="{pw+10}" height="{ph+10}" rx="21" fill="none" stroke="{t['gold']}" stroke-width="1.6" stroke-dasharray="90 1420" opacity="0.55"><animate attributeName="stroke-dashoffset" values="0;-1510" dur="12s" repeatCount="indefinite"/></rect>
 <rect x="{px+7}" y="{py+7}" width="{pw-14}" height="{ph-14}" rx="13" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.35"/>
+<rect x="{px}" y="{py}" width="{pw}" height="60" fill="#000000" opacity="0.10"/>
 <path d="M{px+2} {py+34} v-22 a10 10 0 0 1 10 -10 h22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M{px+pw-34} {py+2} h22 a10 10 0 0 1 10 10 v22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M{px+pw-2} {py+ph-34} v22 a10 10 0 0 1 -10 10 h-22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
@@ -228,9 +238,15 @@ def build_hero(t, name):
     sx=492
     for k,(num,lab) in enumerate(strip):
         x=sx+k*172
+        val=int(num); steps=[0, round(val*0.35), round(val*0.7), val]; cnt=""; T=14.0
+        for si,sv in enumerate(steps):
+            last = si==len(steps)-1
+            start = si*0.5; end = 13.6 if last else (si+1)*0.5
+            kt = f"0;0.01;{(end-start)/T:.3f};{(end-start+0.2)/T:.3f};1"
+            cnt+=f'<text x="{x+12}" y="546" font-family="{MONO}" font-size="21" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{kt}" dur="{T}s" begin="{3.9+k*0.15+start:.2f}s" repeatCount="indefinite"/>{sv}</text>'
         s.append(f'''<g opacity="0">{rise(3.9+k*0.15,10,0.5)}
 <line x1="{x}" y1="528" x2="{x}" y2="562" stroke="{t['gold']}" stroke-width="2.5"/>
-<text x="{x+12}" y="546" font-family="{MONO}" font-size="21" font-weight="700" fill="url(#goldg)">{num}</text>
+{cnt}
 <text x="{x+12}" y="564" font-family="{MONO}" font-size="10.5" letter-spacing="1.5" fill="{t['muted']}">{lab}</text></g>''')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
@@ -402,6 +418,15 @@ def build_projects(t, name):
         x=x0+(k%2)*(cw+gap); y=y0+(k//2)*(ch+gap); b=0.4+k*0.38
         newbadge=(f'<rect x="{x+16}" y="{y+42}" width="52" height="22" rx="11" fill="url(#goldg)"/>'
                   f'<text x="{x+42}" y="{y+57}" text-anchor="middle" font-family="{MONO}" font-size="11.5" font-weight="700" fill="#1A1405">NEW</text>') if isnew else ""
+        wipe=""
+        if k==0:
+            wipe=f'''<defs><clipPath id="wipeclip"><rect x="{x}" y="{y+30}" width="0" height="132"><animate attributeName="width" values="0;{cw};{cw};0" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/></rect></clipPath></defs>
+<g clip-path="url(#wipeclip)"><rect x="{x}" y="{y+30}" width="{cw}" height="132" fill="#0B1220" opacity="0.38"/>
+<rect x="{x+16}" y="{y+128}" width="74" height="22" rx="11" fill="#000000" opacity="0.55"/>
+<text x="{x+53}" y="{y+143}" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#FFFFFF">BEFORE</text></g>
+<line x1="{x}" y1="{y+30}" x2="{x}" y2="{y+162}" stroke="url(#goldg)" stroke-width="3"><animate attributeName="x1" values="{x};{x+cw};{x+cw};{x}" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="x2" values="{x};{x+cw};{x+cw};{x}" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/></line>
+<rect x="{x+cw-90}" y="{y+128}" width="74" height="22" rx="11" fill="url(#goldg)"/>
+<text x="{x+cw-53}" y="{y+143}" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#1A1405">AFTER</text>'''
         s.append(f'''<defs><clipPath id="pclip{k}"><rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14"/></clipPath></defs>
 <g opacity="0">{rise(b,16,0.55)}
 <rect x="{x+3}" y="{y+7}" width="{cw}" height="{ch}" rx="14" fill="#000000" opacity="0.18"/>
@@ -410,6 +435,7 @@ def build_projects(t, name):
 <image x="{x}" y="{y+30}" width="{cw}" height="132" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{thumbs[thumb]}" xlink:href="data:image/jpeg;base64,{thumbs[thumb]}"><animate attributeName="width" values="{cw};{cw+36};{cw}" dur="15s" begin="{b:.2f}s" repeatCount="indefinite"/><animate attributeName="height" values="132;141;132" dur="15s" begin="{b:.2f}s" repeatCount="indefinite"/><animate attributeName="x" values="{x};{x-18};{x}" dur="15s" begin="{b:.2f}s" repeatCount="indefinite"/><animate attributeName="y" values="{y+30};{y+25};{y+30}" dur="15s" begin="{b:.2f}s" repeatCount="indefinite"/></image>
 <rect x="{x-160}" y="{y+30}" width="130" height="132" fill="#FFFFFF" opacity="0.07" transform="skewX(-14)"><animate attributeName="x" values="{x-160};{x+cw+40}" dur="6.5s" begin="{b+2.2:.2f}s" repeatCount="indefinite"/></rect>
 </g>
+{wipe}
 <rect x="{x}" y="{y}" width="{cw}" height="30" rx="14" fill="{t['panel2']}"/>
 <circle cx="{x+20}" cy="{y+15}" r="5" fill="#FF5F57"/><circle cx="{x+38}" cy="{y+15}" r="5" fill="#FEBC2E"/><circle cx="{x+56}" cy="{y+15}" r="5" fill="#28C840"/>
 <text x="{x+74}" y="{y+20}" font-family="{MONO}" font-size="11.5" fill="{t['faint']}">{url}</text>
@@ -439,6 +465,9 @@ def build_footer(t, name):
     for q in range(56):
         s.append(f'<rect x="{36+q*20}" y="118" width="15" height="15" rx="3.5" fill="{t["shades"][3+q%3]}" opacity="0.35"><animate attributeName="opacity" values="0.35;0.85;0.35" dur="4.2s" begin="{q*0.05:.2f}s" repeatCount="indefinite"/></rect>')
     s.append(f'<g opacity="0">{rise(0.9,8,0.5)}<text x="36" y="172" font-family="{MONO}" font-size="13.5" fill="{t["faint"]}">Dhaka, Bangladesh (GMT+6) · I reply within a few hours</text></g>')
+    s.append(f'''<g opacity="0">{rise(1.2,8,0.5)}
+<text x="1164" y="168" text-anchor="end" font-family="{SANS}" font-size="15" font-weight="600" fill="{t['muted']}">Designed &amp; built by <tspan fill="{t['gold2']}" font-weight="800">Sajid Mahmud</tspan></text>
+<path d="M876 178 q70 6 144 0 t144 0" fill="none" stroke="url(#goldg)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="300" stroke-dashoffset="300"><animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;0.35;0.8;1" dur="7s" begin="1.6s" repeatCount="indefinite"/></path></g>''')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
