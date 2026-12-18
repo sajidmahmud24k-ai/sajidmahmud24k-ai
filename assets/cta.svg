@@ -24,7 +24,7 @@
 </g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.25s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.25s" fill="freeze"/>
 <circle cx="64" cy="66" r="9" fill="none" stroke="#3FB950" stroke-width="2"><animate attributeName="r" values="9;20" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.6s" repeatCount="indefinite"/></circle>
 <circle cx="64" cy="66" r="8" fill="#3FB950"><animate attributeName="opacity" values="1;0.55;1" dur="2.6s" repeatCount="indefinite"/></circle>
-<text x="92" y="75" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#E9EFF8">Available for new projects</text>
+<text x="92" y="75" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="0.5" fill="url(#goldg)">Available for new projects</text>
 <text x="92" y="108" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" fill="#93A5C4">Send me a screenshot of the problem — I reply with the exact price first.</text>
 <text x="92" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#5E7194">Replies within a few hours · Dhaka, Bangladesh (GMT+6)</text>
 <text x="92" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#5E7194">142 live demos · 4 Fiverr gigs · 7 platforms</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.5s" fill="freeze"/>

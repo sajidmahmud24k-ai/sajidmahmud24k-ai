@@ -20,7 +20,7 @@ print("series", series)
 def build(t, name):
     W,H=1200,340
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"contribution activity  ·  last 28 days"))
+    s.append(head(t,36,46,"contribution activity  ·  last 28 days",num="06"))
     x0,yb=70,268; cw=38; maxh=170
     # grid lines for levels 1..4
     for lv in range(1,5):

@@ -70,10 +70,16 @@ def faint_squares(t, w, h, n=46):
         out.append(f'<rect x="{x:.0f}" y="{y:.0f}" width="{s}" height="{s}" rx="1.5" fill="{t["gold"]}" opacity="{o:.2f}"><animate attributeName="opacity" values="{o:.2f};{o+0.12:.2f};{o:.2f}" dur="{d:.1f}s" begin="{b:.1f}s" repeatCount="indefinite"/></rect>')
     return "".join(out)
 
-def head(t, x, y, label, begin=0.15):
+def head(t, x, y, label, begin=0.15, num=""):
+    numtxt = (f'<text x="{x+20}" y="{y}" font-family="{MONO}" font-size="13" font-weight="700" fill="{t["orange"]}">{num}</text>'
+              f'<text x="{x+52}" y="{y}" font-family="{MONO}" font-size="19" font-weight="700" letter-spacing="1.5" fill="{t["gold"]}">{esc(label)}</text>') if num else \
+             f'<text x="{x+20}" y="{y}" font-family="{MONO}" font-size="19" font-weight="700" letter-spacing="1.5" fill="{t["gold"]}">{esc(label)}</text>'
+    lw = 20 + (32 if num else 0) + len(label)*12.6
     return (f'<g opacity="0">{rise(begin,8,0.6)}'
             f'<rect x="{x}" y="{y-13}" width="11" height="11" rx="2.5" fill="{t["gold"]}"/>'
-            f'<text x="{x+20}" y="{y}" font-family="{MONO}" font-size="19" font-weight="700" fill="{t["gold"]}">{esc(label)}</text></g>')
+            f'{numtxt}'
+            f'<rect x="{x}" y="{y+9}" width="{lw:.0f}" height="2" fill="{t["stroke"]}"/>'
+            f'<rect x="{x}" y="{y+9}" width="0" height="2" fill="url(#goldg)"><animate attributeName="width" values="0;{lw:.0f}" dur="1.2s" begin="{begin+0.5:.2f}s" fill="freeze"/></rect></g>')
 
 # ---------- pixel portrait ----------
 # Precomputed 52x52 luminance grid of Sajid's approved golden photo (grid.json),
@@ -138,10 +144,15 @@ def chip(t, x, y, text, begin, dot=None):
 
 def build_hero(t, name):
     W,H=1200,580
-    photo=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo-b64.txt")).read().strip()
+    photo=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo-full-b64.txt")).read().strip()
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">']
     s.append(bg(t,W,H))
     s.append(faint_squares(t,W,H,40))
+    # blueprint grid + ghost monogram behind the name (graphic-design layer)
+    grid=""
+    for gx in range(470,1200,46): grid+=f'<line x1="{gx}" y1="44" x2="{gx}" y2="500" stroke="{t["gold"]}" stroke-width="1" opacity="0.045"/>'
+    for gy in range(44,500,46): grid+=f'<line x1="470" y1="{gy}" x2="1200" y2="{gy}" stroke="{t["gold"]}" stroke-width="1" opacity="0.045"/>'
+    s.append(f'<g>{grid}<text x="1150" y="400" text-anchor="end" font-family="{SANS}" font-size="290" font-weight="800" fill="none" stroke="{t["gold"]}" stroke-width="1.5" opacity="0.07">SM</text></g>')
     # HUD scanline sweep
     s.append(f'''<defs><linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="{t['gold']}" stop-opacity="0"/><stop offset="0.5" stop-color="{t['gold']}" stop-opacity="0.10"/><stop offset="1" stop-color="{t['gold']}" stop-opacity="0"/>
@@ -151,19 +162,36 @@ def build_hero(t, name):
 <text x="36" y="34" font-family="{MONO}" font-size="12.5" letter-spacing="2" fill="{t['faint']}">SYS // SAJID.MAHMUD</text>
 <circle cx="998" cy="30" r="4.5" fill="{t['green']}"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
 <text x="1164" y="34" text-anchor="end" font-family="{MONO}" font-size="12.5" letter-spacing="2" fill="{t['faint']}">DHAKA · GMT+6</text></g>''')
-    s.append(pixel_portrait(t, 46, 62, 380, 0.15))
-    # circular photo with rotating orbit rings over portrait corner
-    cx,cy=426,442
+    # full photo panel (Sajid asked: real full photo here, not pixel dots)
+    px,py,pw,ph=36,52,380,380
+    s.append(f'''<defs><clipPath id="fullphoto"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="18"/></clipPath>
+<linearGradient id="capfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.72"/></linearGradient>
+<linearGradient id="photosweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
+<ellipse cx="{px+pw/2}" cy="{py+ph/2}" rx="230" ry="230" fill="{t['gold']}" opacity="0.07"><animate attributeName="opacity" values="0.05;0.10;0.05" dur="7s" repeatCount="indefinite"/></ellipse>
+<g opacity="0">{fade(0.35,0.7)}
+<g clip-path="url(#fullphoto)"><image x="{px}" y="{py}" width="{pw}" height="{ph}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{photo}" xlink:href="data:image/jpeg;base64,{photo}"><animate attributeName="width" values="{pw};{pw+26};{pw}" dur="18s" repeatCount="indefinite"/><animate attributeName="height" values="{ph};{ph+26};{ph}" dur="18s" repeatCount="indefinite"/><animate attributeName="x" values="{px};{px-13};{px}" dur="18s" repeatCount="indefinite"/><animate attributeName="y" values="{py};{py-13};{py}" dur="18s" repeatCount="indefinite"/></image>
+<rect x="{px}" y="{py+ph-92}" width="{pw}" height="92" fill="url(#capfade)"/>
+<rect x="{px-140}" y="{py}" width="120" height="{ph}" fill="url(#photosweep)" transform="skewX(-12)"><animate attributeName="x" values="{px-140};{px+pw+60}" dur="9s" begin="3s" repeatCount="indefinite"/></rect></g>
+<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="18" fill="none" stroke="url(#goldg)" stroke-width="2.5"/>
+<rect x="{px+7}" y="{py+7}" width="{pw-14}" height="{ph-14}" rx="13" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.35"/>
+<path d="M{px+2} {py+34} v-22 a10 10 0 0 1 10 -10 h22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M{px+pw-34} {py+2} h22 a10 10 0 0 1 10 10 v22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M{px+pw-2} {py+ph-34} v22 a10 10 0 0 1 -10 10 h-22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M{px+34} {py+ph-2} h-22 a10 10 0 0 1 -10 -10 v-22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
+<text x="{px+22}" y="{py+ph-46}" font-family="{SANS}" font-size="19" font-weight="700" fill="#FFFFFF">Sajid Mahmud</text>
+<text x="{px+22}" y="{py+ph-22}" font-family="{MONO}" font-size="11.5" letter-spacing="1.5" fill="#F5D67B">FRONT-END WEB DESIGNER</text></g>''')
+    # SM monogram emblem with orbiting skill dots (no second photo)
+    cx,cy=432,446
     s.append(f'''<g opacity="0">{fade(1.9,0.6)}
 <circle cx="{cx}" cy="{cy}" r="58" fill="{t['panel']}" stroke="{t['stroke']}"/>
-<g><animateTransform attributeName="transform" type="rotate" from="360 {cx} {cy}" to="0 {cx} {cy}" dur="26s" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="rotate" from="360 {cx} {cy}" to="0 {cx} {cy}" dur="30s" repeatCount="indefinite"/>
 <circle cx="{cx}" cy="{cy}" r="52" fill="none" stroke="{t['orange']}" stroke-width="2" stroke-dasharray="4 14"/></g>
-<g><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="16s" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="20s" repeatCount="indefinite"/>
 <circle cx="{cx}" cy="{cy}" r="46" fill="none" stroke="{t['gold']}" stroke-width="2.5" stroke-dasharray="10 8"/>
-<circle cx="{cx+46}" cy="{cy}" r="5" fill="{t['gold']}"/><circle cx="{cx-23}" cy="{cy+40}" r="4" fill="{t['orange']}"/><circle cx="{cx-23}" cy="{cy-40}" r="4" fill="{t['green']}"/></g>
-<image x="{cx-40}" y="{cy-40}" width="80" height="80" clip-path="url(#photoclip)" href="data:image/jpeg;base64,{photo}" xlink:href="data:image/jpeg;base64,{photo}"/>
-<circle cx="{cx}" cy="{cy}" r="40" fill="none" stroke="{t['gold']}" stroke-width="2"/></g>''')
-    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="{cx}" y="{cy+80}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{t["muted"]}">142 live demos</text></g>')
+<circle cx="{cx+46}" cy="{cy}" r="5.5" fill="#F97316"/><circle cx="{cx-23}" cy="{cy+40}" r="5" fill="#38BDF8"/><circle cx="{cx-23}" cy="{cy-40}" r="5" fill="#FACC15"/></g>
+<circle cx="{cx}" cy="{cy}" r="40" fill="{t['panel2']}" stroke="url(#goldg)" stroke-width="2"/>
+<text x="{cx}" y="{cy+12}" text-anchor="middle" font-family="{SANS}" font-size="33" font-weight="800" fill="url(#goldg)">SM</text></g>''')
+    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="{cx}" y="{cy+80}" text-anchor="middle" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">HTML · CSS · JS</text></g>')
     # name glow + sparkles
     s.append(f'''<defs><radialGradient id="nameglow"><stop offset="0" stop-color="{t['gold']}" stop-opacity="0.20"/><stop offset="1" stop-color="{t['gold']}" stop-opacity="0"/></radialGradient>
 <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.20"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
@@ -218,7 +246,7 @@ def build_about(t, name):
       ("init","init: front-end web designer, Dhaka","Mar 2025"),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"about  git log --graph"))
+    s.append(head(t,36,46,"about  git log --graph",num="01"))
     y0=86; dy=56
     total=dy*(len(rows)-1)
     s.append(f'<line x1="52" y1="{y0}" x2="52" y2="{y0+total}" stroke="{t["gold"]}" stroke-width="2.5" stroke-dasharray="{total}" stroke-dashoffset="{total}"><animate attributeName="stroke-dashoffset" values="{total};0" dur="1.4s" begin="0.4s" fill="freeze"/></line>')
@@ -253,7 +281,7 @@ def build_stack(t, name):
         if kind=="dev": return (f'<g fill="none" stroke="{col}" stroke-width="3.5"><circle cx="{cx}" cy="{cy}" r="15"/><circle cx="{cx}" cy="{cy}" r="6" fill="{col}"/></g>')
         return (f'<g fill="none" stroke="{col}" stroke-width="3.5"><rect x="{cx-9}" y="{cy-16}" width="18" height="32" rx="4"/><line x1="{cx-3}" y1="{cy+10}" x2="{cx+3}" y2="{cy+10}"/></g>')
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"stack  ls ~/stack | wc -l  8"))
+    s.append(head(t,36,46,"stack  ls ~/stack | wc -l  8",num="02"))
     tw,th,gap=262,96,20; x0,y0=36,72
     for k,(glyph,label,col) in enumerate(tiles):
         x=x0+(k%4)*(tw+gap); y=y0+(k//4)*(th+gap); b=0.35+k*0.13
@@ -273,7 +301,7 @@ def build_stack(t, name):
 def build_stats(t, name):
     W,H=1200,440
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"stats"))
+    s.append(head(t,36,46,"stats",num="03"))
     bars=[("142","live demos",142),("7","public repos",7),("4","Fiverr gigs",4),("7","platforms",7),("46","JS chapters",46)]
     base=330; x0=70; bw=86; gap=44
     maxsq=10
@@ -341,13 +369,14 @@ def build_milestones(t, name):
     items=[("142","Live Demos","all open on your phone"),("7","Public Repos","code you can read"),
            ("4","Fiverr Gigs","fixes · landing · portfolio"),("46","JS Chapters","learning, chapter by chapter")]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"milestones"))
+    s.append(head(t,36,46,"milestones",num="07"))
     for k,(num,label,sub) in enumerate(items):
         cx=180+k*280
         s.append(f'<circle cx="{cx}" cy="150" r="62" fill="{t["gold"]}" opacity="0.10"><animate attributeName="r" values="58;66;58" dur="5.5s" begin="{k*0.4:.1f}s" repeatCount="indefinite"/></circle>')
         s.append(trophy(t,cx,150,1.05,0.4+k*0.22))
         s.append(f'''<g opacity="0">{rise(0.7+k*0.22,10,0.5)}
 <text x="{cx}" y="238" text-anchor="middle" font-family="{MONO}" font-size="27" font-weight="700" fill="url(#goldg)">{num}</text>
+<rect x="{cx-22}" y="246" width="0" height="2.5" rx="1.25" fill="url(#goldg)"><animate attributeName="width" values="0;44" dur="0.9s" begin="{0.9+k*0.22:.2f}s" fill="freeze"/></rect>
 <text x="{cx}" y="264" text-anchor="middle" font-family="{SANS}" font-size="16.5" font-weight="600" fill="{t['text']}">{label}</text>
 <text x="{cx}" y="288" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['muted']}">{sub}</text></g>''')
     s.append('</svg>')
@@ -357,19 +386,22 @@ def build_milestones(t, name):
 def build_projects(t, name):
     W,H=1200,600
     thumbs={}
-    for f in ["bug-fix-case-study-desktop","agency-landing-desktop","dark-portfolio-desktop","online-shop-desktop"]:
+    for f in ["bug-fix-case-study-desktop","agency-landing-desktop","dhaka-adda-cafe-desktop","bmi-calculator-desktop"]:
         thumbs[f]=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "thumbs", f"{f}.b64")).read().strip()
+    # newest first (creation dates from portfolio-demos commit history)
     projs=[
-      ("Bug Fix Case Study","Before/after mobile fixes with screenshots","sajidmahmud24k-ai.github.io/portfolio-demos","bug-fix-case-study-desktop","#E34F26"),
-      ("Nova Studio Agency","Agency landing page — responsive sections","sajidmahmud24k-ai.github.io/portfolio-demos","agency-landing-desktop","#E8C51C"),
-      ("Dark Portfolio","Dark portfolio with smooth scrolling sections","sajidmahmud24k-ai.github.io/portfolio-demos","dark-portfolio-desktop","#1572B6"),
-      ("Online Shop","Shop front-end — product cards and cart UI","sajidmahmud24k-ai.github.io/portfolio-demos","online-shop-desktop","#3FB950"),
+      ("Bug Fix Case Study","Before/after mobile fixes with screenshots","sajidmahmud24k-ai.github.io/portfolio-demos","bug-fix-case-study-desktop","#E34F26","Dec 15, 2026",True),
+      ("Nova Studio Agency","Agency landing page — responsive sections","sajidmahmud24k-ai.github.io/portfolio-demos","agency-landing-desktop","#E8C51C","Dec 15, 2026",True),
+      ("Dhaka Adda Café","Café landing page with menu and booking","sajidmahmud24k-ai.github.io/portfolio-demos","dhaka-adda-cafe-desktop","#3FB950","Dec 15, 2026",True),
+      ("BMI Calculator","Health calculator with instant results","sajidmahmud24k-ai.github.io/portfolio-demos","bmi-calculator-desktop","#1572B6","Dec 12, 2026",False),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">', bg(t,W,H)]
-    s.append(head(t,36,46,"projects  featured live demos"))
+    s.append(head(t,36,46,"projects — newest first",num="08"))
     cw,ch,gap=552,238,24; x0,y0=36,72
-    for k,(nm,desc,url,thumb,col) in enumerate(projs):
-        x=x0+(k%2)*(cw+gap); y=y0+(k//2)*(ch+gap); b=0.4+k*0.2
+    for k,(nm,desc,url,thumb,col,date,isnew) in enumerate(projs):
+        x=x0+(k%2)*(cw+gap); y=y0+(k//2)*(ch+gap); b=0.4+k*0.38
+        newbadge=(f'<rect x="{x+16}" y="{y+42}" width="52" height="22" rx="11" fill="url(#goldg)"/>'
+                  f'<text x="{x+42}" y="{y+57}" text-anchor="middle" font-family="{MONO}" font-size="11.5" font-weight="700" fill="#1A1405">NEW</text>') if isnew else ""
         s.append(f'''<defs><clipPath id="pclip{k}"><rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14"/></clipPath></defs>
 <g opacity="0">{rise(b,16,0.55)}
 <rect x="{x+3}" y="{y+7}" width="{cw}" height="{ch}" rx="14" fill="#000000" opacity="0.18"/>
@@ -381,7 +413,9 @@ def build_projects(t, name):
 <rect x="{x}" y="{y}" width="{cw}" height="30" rx="14" fill="{t['panel2']}"/>
 <circle cx="{x+20}" cy="{y+15}" r="5" fill="#FF5F57"/><circle cx="{x+38}" cy="{y+15}" r="5" fill="#FEBC2E"/><circle cx="{x+56}" cy="{y+15}" r="5" fill="#28C840"/>
 <text x="{x+74}" y="{y+20}" font-family="{MONO}" font-size="11.5" fill="{t['faint']}">{url}</text>
+{newbadge}
 <text x="{x+20}" y="{y+192}" font-family="{MONO}" font-size="18" font-weight="700" fill="{t['gold']}">{nm}</text>
+<text x="{x+20+len(nm)*11.4+14:.0f}" y="{y+192}" font-family="{MONO}" font-size="11.5" fill="{t['faint']}">{date}</text>
 <rect x="{x+cw-86}" y="{y+174}" width="66" height="24" rx="12" fill="{t['green']}" opacity="0.16"/>
 <circle cx="{x+cw-70}" cy="{y+186}" r="4" fill="{t['green']}"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="{x+cw-60}" y="{y+191}" font-family="{MONO}" font-size="12" font-weight="700" fill="{t['green']}">LIVE</text>

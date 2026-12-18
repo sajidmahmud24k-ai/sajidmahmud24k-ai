@@ -6,7 +6,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import THEMES, bg, rise, fade, esc, MONO, SANS, OUT, FONT
 
 CYAN="#22D3EE"; PINK="#F472B6"
-photo=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo-b64.txt")).read().strip()
 
 def brackets(x,y,w,h,col,s=22):
     return (f'<g stroke="{col}" stroke-width="2.5" fill="none">'
@@ -57,23 +56,36 @@ def build_hud(t, name):
 <circle cx="48" cy="40" r="6.5" fill="#FF5F57"/><circle cx="70" cy="40" r="6.5" fill="#FEBC2E"/><circle cx="92" cy="40" r="6.5" fill="#28C840"/>
 <text x="116" y="45" font-family="{MONO}" font-size="13.5" fill="{t['muted']}">sajidmahmud24k-ai / README.md</text>
 <text x="{W-40}" y="45" text-anchor="end" font-family="{MONO}" font-size="12" fill="{t['faint']}">sajid.connect@github</text></g>''')
-    # PROFILE.IMG panel
+    # WORKSPACE panel (code-window illustration, no photo — Sajid's v8 request)
     px,py,pw,ph=24,76,356,296
-    scan="".join(f'<line x1="{px+6}" y1="{py+8+i*7}" x2="{px+pw-6}" y2="{py+8+i*7}" stroke="#000000" stroke-width="1.6" opacity="0.06"/>' for i in range(40))
+    scan="".join(f'<line x1="{px+6}" y1="{py+8+i*7}" x2="{px+pw-6}" y2="{py+8+i*7}" stroke="#000000" stroke-width="1.6" opacity="0.05"/>' for i in range(40))
+    code=[(0,"#F472B6",64),(0,"#E8EEF7",120),(0,"#F5D67B",44),
+          (1,"#22D3EE",52),(1,"#E8EEF7",150),(1,"#F5D67B",60),
+          (1,"#E8EEF7",96),(2,"#3FB950",70),(2,"#E8EEF7",118),
+          (1,"#F472B6",58),(0,"#E8EEF7",84)]
+    lines=""
+    for li,(ind,col,wd) in enumerate(code):
+        ly=py+86+li*19
+        lines+=f'<text x="{px+18}" y="{ly+5}" font-family="{MONO}" font-size="10.5" fill="{t["faint"]}">{li+1}</text>'
+        lines+=f'<rect x="{px+40+ind*16}" y="{ly-4}" width="0" height="9" rx="4.5" fill="{col}" opacity="0.85"><animate attributeName="width" values="0;{wd};{wd};0" keyTimes="0;0.18;0.88;1" dur="13s" begin="{0.8+li*0.55:.2f}s" repeatCount="indefinite"/></rect>'
     s.append(f'''<g opacity="0">{rise(0.35,12,0.55)}
 <defs><clipPath id="imgclip"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="12"/></clipPath></defs>
 <rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="12" fill="{t['panel']}"/>
 <g clip-path="url(#imgclip)">
-<image x="{px}" y="{py}" width="{pw}" height="{ph}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{photo}" xlink:href="data:image/jpeg;base64,{photo}"/>
+<rect x="{px}" y="{py+44}" width="{pw}" height="1.5" fill="{t['stroke']}"/>
+<circle cx="{px+24}" cy="{py+22}" r="5.5" fill="#FF5F57"/><circle cx="{px+44}" cy="{py+22}" r="5.5" fill="#FEBC2E"/><circle cx="{px+64}" cy="{py+22}" r="5.5" fill="#28C840"/>
+<text x="{px+84}" y="{py+27}" font-family="{MONO}" font-size="12" fill="{t['muted']}">portfolio — index.html</text>
+{lines}
+<rect x="{px+40}" y="{py+86+11*19-5}" width="9" height="13" fill="{CYAN}"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
 {scan}
-<rect x="{px}" y="{py+ph-66}" width="{pw}" height="66" fill="#000000" opacity="0.52"/>
-<rect x="{px}" y="{py+40}" width="{pw}" height="46" fill="{CYAN}" opacity="0.07"><animate attributeName="y" values="{py-50};{py+ph}" dur="4.5s" repeatCount="indefinite"/></rect>
+<rect x="{px}" y="{py+40}" width="{pw}" height="46" fill="{CYAN}" opacity="0.06"><animate attributeName="y" values="{py-50};{py+ph}" dur="5.5s" repeatCount="indefinite"/></rect>
+<rect x="{px}" y="{py+ph-34}" width="{pw}" height="34" fill="{t['panel2']}"/>
+<circle cx="{px+20}" cy="{py+ph-17}" r="4" fill="{t['green']}"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/></circle>
+<text x="{px+32}" y="{py+ph-12}" font-family="{MONO}" font-size="11.5" fill="{t['muted']}">main · 0 errors · responsive ✓</text>
 </g>
 {brackets(px+8,py+8,pw-16,ph-16,CYAN)}
-{label_pill(px+16,py+16,"PROFILE.IMG",CYAN,t)}
-
-<text x="{px+18}" y="{py+ph-42}" font-family="{SANS}" font-size="20" font-weight="700" fill="#FFFFFF">SAJID MAHMUD</text>
-<text x="{px+18}" y="{py+ph-18}" font-family="{MONO}" font-size="13" fill="{t['gold2']}">Front-End Web Designer</text></g>''')
+{label_pill(px+16,py+52,"WORKSPACE",CYAN,t)}
+</g>''')
     # VISUAL.MAP panel
     vx,vy,vw,vh=24,388,356,196
     shapes=[shape_code(),shape_play(),shape_sm()]

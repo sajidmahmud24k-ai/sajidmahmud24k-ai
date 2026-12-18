@@ -13,7 +13,7 @@ for x,y,l in cells: grid[(xs.index(x), ys.index(y))]=l
 def build_streak(t, name):
     W,H=1200,380
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"streak  contribution squares"))
+    s.append(head(t,36,46,"streak  contribution squares",num="05"))
     gx,gy,cs=44,96,17.6
     for wi in range(len(xs)):
         for di in range(7):
@@ -43,7 +43,7 @@ def build_streak(t, name):
 def build_bubbles(t, name):
     W,H=1200,400
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"languages  bubble view"))
+    s.append(head(t,36,46,"languages  bubble view",num="04"))
     bubbles=[
       ("HTML","59%",300,205,94,"#E34F26",3.2),
       ("JavaScript","29%",545,165,66,"#E8C51C",2.7),
@@ -84,7 +84,7 @@ def build_socials(t, name):
       ("YouTube","@sajidmahmud24k","#FF0033","▶"),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"find me  everywhere"))
+    s.append(head(t,36,46,"find me  everywhere",num="11"))
     bw,bh,gap=360,78,24; x0,y0=36,74
     for k,(nm,handle,col,glyph) in enumerate(items):
         x=x0+(k%3)*(bw+gap); y=y0+(k//3)*(bh+gap); b=0.35+k*0.14

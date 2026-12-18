@@ -4,33 +4,34 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import THEMES, bg, head, rise, MONO, SANS, OUT
 
-ITEMS=[
- ("bug-fix-case-study-desktop","Bug Fix Case Study"),
- ("agency-landing-desktop","Nova Studio Agency"),
- ("dark-portfolio-desktop","Dark Portfolio"),
- ("online-shop-desktop","Online Shop"),
- ("minimal-portfolio-desktop","Minimal Portfolio"),
- ("architecture-desktop","Architecture"),
- ("before-after-fixed-desktop","Before / After Fix"),
- ("checkout-desktop","Checkout Page"),
+ITEMS=[  # newest first (creation dates from portfolio-demos commit history)
+ ("bug-fix-case-study-desktop","Bug Fix Case Study","Dec 15"),
+ ("agency-landing-desktop","Nova Studio Agency","Dec 15"),
+ ("dhaka-adda-cafe-desktop","Dhaka Adda Café","Dec 15"),
+ ("bmi-calculator-desktop","BMI Calculator","Dec 12"),
+ ("architecture-desktop","Architecture","Dec 10"),
+ ("gym-desktop","PowerFit Gym","Dec 9"),
+ ("bakery-desktop","Sweet Crumb Bakery","Dec 9"),
+ ("before-after-fixed-desktop","Before / After Fix","Dec 7"),
 ]
 
 def build_film(t, name):
     W,H=1200,300
-    thumbs={f: open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "thumbs", f"{f}.b64")).read().strip() for f,_ in ITEMS}
+    thumbs={f: open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "thumbs", f"{f}.b64")).read().strip() for f,_,_ in ITEMS}
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">', bg(t,W,H)]
-    s.append(head(t,36,46,"demo reel  142 live demos"))
+    s.append(head(t,36,46,"demo reel — newest first",num="09"))
     fw,fh,gap=308,150,18; y=78
     seg=len(ITEMS)*(fw+gap)
     def row(xoff):
         out=[]
-        for k,(f,lab) in enumerate(ITEMS):
+        for k,(f,lab,date) in enumerate(ITEMS):
             x=xoff+k*(fw+gap)
             out.append(f'''<defs><clipPath id="fc{k}_{xoff}"><rect x="{x}" y="{y}" width="{fw}" height="{fh}" rx="10"/></clipPath></defs>
 <g clip-path="url(#fc{k}_{xoff})"><image x="{x}" y="{y}" width="{fw}" height="{fh}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{thumbs[f]}" xlink:href="data:image/jpeg;base64,{thumbs[f]}"/></g>
 <rect x="{x}" y="{y}" width="{fw}" height="{fh}" rx="10" fill="none" stroke="{t['stroke']}"/>
 <rect x="{x}" y="{y+fh-30}" width="{fw}" height="30" fill="#000000" opacity="0.55"/>
 <text x="{x+12}" y="{y+fh-10}" font-family="{MONO}" font-size="13" fill="#FFFFFF">{lab}</text>
+<text x="{x+fw-12}" y="{y+fh-10}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="#F5D67B">{date}</text>
 <circle cx="{x+fw-16}" cy="{y+16}" r="4" fill="{t['green']}"><animate attributeName="opacity" values="1;0.3;1" dur="1.7s" begin="{k*0.3:.1f}s" repeatCount="indefinite"/></circle>''')
         return "".join(out)
     # sprocket holes top/bottom

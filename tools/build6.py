@@ -10,7 +10,7 @@ def build_cta(t, name):
     s.append(f'''<g opacity="0">{rise(0.25,12,0.55)}
 <circle cx="64" cy="66" r="9" fill="none" stroke="{t['green']}" stroke-width="2"><animate attributeName="r" values="9;20" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.6s" repeatCount="indefinite"/></circle>
 <circle cx="64" cy="66" r="8" fill="{t['green']}"><animate attributeName="opacity" values="1;0.55;1" dur="2.6s" repeatCount="indefinite"/></circle>
-<text x="92" y="75" font-family="{SANS}" font-size="26" font-weight="700" fill="{t['text']}">Available for new projects</text>
+<text x="92" y="75" font-family="{SANS}" font-size="27" font-weight="800" letter-spacing="0.5" fill="url(#goldg)">Available for new projects</text>
 <text x="92" y="108" font-family="{SANS}" font-size="16.5" fill="{t['muted']}">Send me a screenshot of the problem — I reply with the exact price first.</text>
 <text x="92" y="140" font-family="{MONO}" font-size="13.5" fill="{t['faint']}">Replies within a few hours · Dhaka, Bangladesh (GMT+6)</text>
 <text x="92" y="170" font-family="{MONO}" font-size="13.5" fill="{t['faint']}">142 live demos · 4 Fiverr gigs · 7 platforms</text></g>''')
