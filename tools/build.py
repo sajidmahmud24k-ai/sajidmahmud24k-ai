@@ -20,8 +20,8 @@ THEMES = {
    bg1="#FFF9EC", bg2="#FFF1CF", bg3="#FFEFC4", panel="#FFFFFF", panel2="#FFF7E0",
    stroke="#E7D29A", text="#1E2A3A", muted="#5C6B80", faint="#66788F",
    gold="#8F6508", gold2="#D9A41E", orange="#B44E08", green="#1A7F37",
-   shades=["#FBF3DC","#F0DFB2","#DDBB5E","#C99A1F","#B8860B","#8F6508","#6B4A06"],
-   chip="#FFF3D6", bar_track="#F3E7C3",
+   shades=["#EAD9A8","#E3C87E","#DDBB5E","#C99A1F","#B8860B","#8F6508","#6B4A06"],
+   chip="#FFF3D6", bar_track="#EAD9A8",
  ),
 }
 SANS = "Sora, Segoe UI, Helvetica Neue, Arial, sans-serif"
@@ -247,12 +247,12 @@ def build_hero(t, name):
     sx=492
     for k,(num,lab) in enumerate(strip):
         x=sx+k*114
-        val=int(num); steps=[0, round(val*0.35), round(val*0.7), val]; cnt=""; T=14.0
+        val=int(num); steps=[0, round(val*0.35), round(val*0.7), val]; cnt=""
         for si,sv in enumerate(steps):
-            last = si==len(steps)-1
-            start = si*0.5; end = 13.6 if last else (si+1)*0.5
-            kt = f"0;0.01;{(end-start)/T:.3f};{(end-start+0.2)/T:.3f};1"
-            cnt+=f'<text x="{x+12}" y="610" font-family="{MONO}" font-size="21" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{kt}" dur="{T}s" begin="{3.9+k*0.15+start:.2f}s" repeatCount="indefinite"/>{sv}</text>'
+            if si==len(steps)-1:
+                cnt+=f'<text x="{x+12}" y="610" font-family="{MONO}" font-size="21" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.35s" begin="{3.9+k*0.15+si*0.45:.2f}s" fill="freeze"/>{sv}</text>'
+            else:
+                cnt+=f'<text x="{x+12}" y="610" font-family="{MONO}" font-size="21" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.85;1" dur="0.45s" begin="{3.9+k*0.15+si*0.45:.2f}s" fill="freeze"/>{sv}</text>'
         s.append(f'''<g opacity="0">{rise(3.9+k*0.15,10,0.5)}
 <line x1="{x}" y1="592" x2="{x}" y2="626" stroke="{t['gold']}" stroke-width="2.5"/>
 {cnt}
@@ -268,7 +268,7 @@ def build_about(t, name):
       ("7175478","refreshed every demo screenshot — current live designs","this week"),
       ("48543a8","built animated profile cards that build themselves","this week"),
       ("js-book","learning JavaScript — জাদুর শহর JS, chapter by chapter","in progress"),
-      ("init","init: front-end web designer, Dhaka","Mar 2025"),
+      ("init","init: started learning HTML/CSS, Dhaka","Mar 2025"),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(head(t,36,46,"about  git log --graph",num="01"))
@@ -284,7 +284,7 @@ def build_about(t, name):
 <text x="212" y="{y+5}" font-family="{MONO}" font-size="16.5" fill="{t['text']}">{esc(msg)}</text>
 <text x="1164" y="{y+5}" text-anchor="end" font-family="{MONO}" font-size="14" fill="{t['faint']}">{when}</text></g>''')
     s.append(f'<rect x="1086" y="{y0+total-14}" width="10" height="20" fill="{t["gold"]}"><animate attributeName="opacity" values="1;0;1" dur="0.9s" begin="2.2s" repeatCount="indefinite"/></rect>')
-    s.append(f'<g opacity="0">{rise(2.2,8,0.5)}<text x="36" y="{H-24}" font-family="{MONO}" font-size="13.5" fill="{t["muted"]}">Every demo is live — open any of them on your phone to check my work.</text></g>')
+    s.append(f'<g opacity="0">{rise(2.2,8,0.5)}<text x="52" y="{H-24}" font-family="{MONO}" font-size="13.5" fill="{t["muted"]}">Every demo is live — open any of them on your phone to check my work.</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
@@ -343,7 +343,7 @@ def build_stats(t, name):
     s=[f'<svg width="{W}" height="{H}" viewBox="0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(head(t,36,46,"what I have built  ·  142 demos by type",num="04"))
     # real category counts from the portfolio-demos README table (142 demos, counted 2026-12-18)
-    cats=[("Landing pages",51,"#F5C542"),("Components & interactions",30,"#FF8A3D"),("Page designs",25,"#E34F26"),("Shops & commerce",24,"#3FB950"),("Portfolios & personal",11,"#22D3EE"),("Tools & calculators",1,"#E8C51C")]
+    cats=[("Landing pages",51,"#F5C542"),("Components & interactions",30,"#FF8A3D"),("Page designs & tools",26,"#E34F26"),("Shops & commerce",24,"#3FB950"),("Portfolios & personal",11,"#22D3EE")]
     total=sum(v for _,v,_ in cats)
     x0,y0,bw=56,104,640
     s.append(f'<defs><clipPath id="catclip"><rect x="{x0}" y="{y0-10}" width="{bw}" height="290"/></clipPath><linearGradient id="catshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>')
@@ -356,7 +356,7 @@ def build_stats(t, name):
 <rect x="{x0}" y="{y+12}" width="{bw}" height="14" rx="7" fill="{t['bar_track']}"/>
 <rect x="{x0}" y="{y+12}" width="0" height="14" rx="7" fill="{col}"><animate attributeName="width" values="0;{wdt:.0f}" dur="1.1s" begin="{b+0.15:.2f}s" fill="freeze"/></rect></g>''')
     s.append(f'<g clip-path="url(#catclip)"><rect x="{x0-160}" y="{y0-10}" width="140" height="290" fill="url(#catshine)" transform="skewX(-12)"><animate attributeName="x" values="{x0-160};{x0+bw+40}" dur="7s" begin="2.8s" repeatCount="indefinite"/></rect></g>')
-    s.append(f'<g opacity="0">{rise(1.6,8,0.5)}<text x="{x0}" y="{y0+6*46+16}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">counted from the demo list in my portfolio-demos repo · every demo opens live</text></g>')
+    s.append(f'<g opacity="0">{rise(1.6,8,0.5)}<text x="{x0}" y="{y0+5*46+16}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">counted from the demo list in my portfolio-demos repo · every demo opens live</text></g>')
     # right: the numbers behind the work (small, honest, no repetition of the hero strip)
     rx=756
     s.append(f'<g opacity="0">{rise(0.5,8,0.5)}<text x="{rx}" y="104" font-family="{MONO}" font-size="16" font-weight="700" fill="{t["gold"]}">by the numbers</text></g>')
@@ -365,18 +365,16 @@ def build_stats(t, name):
         y=140+k*54; b=0.6+k*0.15
         steps=[0, round(int(num)*0.4), round(int(num)*0.75), int(num)]
         cnt=""
-        T=14.0
         for si,sv in enumerate(steps):
-            last = si==len(steps)-1
-            start = si*0.5
-            end = 13.6 if last else (si+1)*0.5
-            kt = f"0;0.01;{(end-start)/T:.3f};{(end-start+0.2)/T:.3f};1"
-            cnt+=f'<text x="{rx+8}" y="{y}" font-family="{MONO}" font-size="26" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{kt}" dur="{T}s" begin="{b+start:.2f}s" repeatCount="indefinite"/>{sv}</text>'
+            if si==len(steps)-1:
+                cnt+=f'<text x="{rx+8}" y="{y}" font-family="{MONO}" font-size="26" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.35s" begin="{b+si*0.45:.2f}s" fill="freeze"/>{sv}</text>'
+            else:
+                cnt+=f'<text x="{rx+8}" y="{y}" font-family="{MONO}" font-size="26" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.85;1" dur="0.45s" begin="{b+si*0.45:.2f}s" fill="freeze"/>{sv}</text>'
         s.append(f'''<g opacity="0">{rise(b,8,0.5)}
 <rect x="{rx}" y="{y-26}" width="388" height="44" rx="10" fill="{t['panel']}" stroke="{t['stroke']}"/>
 {cnt}
 <text x="{rx+96}" y="{y}" font-family="{MONO}" font-size="14.5" fill="{t['muted']}">{label}</text></g>''')
-    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="{rx}" y="424" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">practice work, practised in the open</text></g>')
+    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="{rx}" y="424" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">practice work, practiced in the open</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
@@ -417,7 +415,7 @@ def build_milestones(t, name):
 <text x="{cx}" y="290" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['muted']}">{sub}</text>
 {segs}
 <text x="{cx}" y="326" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{t['gold']}">LVL {lvl} / 5</text></g>''')
-    s.append(f'<g opacity="0">{rise(2.2,8,0.5)}<text x="36" y="{H-16}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">levels are my own milestone tiers from the real numbers above — no external rank service</text></g>')
+    s.append(f'<g opacity="0">{rise(2.2,8,0.5)}<text x="52" y="{H-16}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">levels are my own milestone tiers from the real numbers above — no external rank service</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 

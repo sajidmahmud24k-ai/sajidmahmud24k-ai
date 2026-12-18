@@ -45,7 +45,7 @@ def build_work(t, name):
 <circle cx="{cx}" cy="{sy}" r="24" fill="none" stroke="{t['gold']}" stroke-width="1.6"><animate attributeName="r" values="24;36" dur="2.2s" begin="{1.2+k*0.2:.2f}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0" dur="2.2s" begin="{1.2+k*0.2:.2f}s" repeatCount="indefinite"/></circle>
 <text x="{cx}" y="{sy+8}" text-anchor="middle" font-family="{MONO}" font-size="20" font-weight="700" fill="{t['gold']}">{num}</text>
 <text x="{cx}" y="{sy+52}" text-anchor="middle" font-family="{SANS}" font-size="15.5" font-weight="600" fill="{t['text']}">{lab}</text></g>''')
-    s.append(f'<g opacity="0">{rise(2.2,8,0.5)}<text x="36" y="{H-18}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">no payment before you approve the price · I reply within a few hours</text></g>')
+    s.append(f'<g opacity="0">{rise(2.2,8,0.5)}<text x="52" y="{H-18}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">no payment before you approve the price · I reply within a few hours</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 

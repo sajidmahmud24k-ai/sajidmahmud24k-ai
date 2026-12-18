@@ -23,7 +23,7 @@ def build_streak(t, name):
             if lv>0:
                 shim=f'<animate attributeName="opacity" values="1;0.78;1" dur="4.2s" begin="{b+2+wi*0.06:.2f}s" repeatCount="indefinite"/>'
             s.append(f'<rect x="{gx+wi*cs:.1f}" y="{gy+di*cs:.1f}" width="14" height="14" rx="3" fill="{t["shades"][lv]}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="{b:.2f}s" fill="freeze"/>{shim}</rect>')
-    s.append(f'<text x="{gx+50*cs+7:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Dec 18</text>')
+    s.append(f'<text x="{gx+50*cs+7:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Nov 29</text>')
     s.append(f'<text x="{gx+53*cs:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Dec 18</text>')
     for di,lab in [(0,"Sun"),(3,"Wed"),(6,"Sat")]:
         s.append(f'<text x="{gx-8}" y="{gy+di*cs+12:.0f}" text-anchor="end" font-family="{MONO}" font-size="11" fill="{t["faint"]}">{lab}</text>')
@@ -33,13 +33,13 @@ def build_streak(t, name):
     rows=[("317","total contributions"),("4","current streak"),("7","longest streak")]
     for k,(num,lab) in enumerate(rows):
         y=128+k*62
-        ring=(f'<circle cx="{px+79}" cy="{y-9}" r="24" fill="none" stroke="url(#goldg)" stroke-width="3.5" stroke-dasharray="60 91" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-151" dur="5s" repeatCount="indefinite"/></circle>'
-              f'<circle cx="{px+79}" cy="{y-9}" r="29" fill="none" stroke="{t["orange"]}" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7"><animate attributeName="stroke-dashoffset" values="0;182" dur="9s" repeatCount="indefinite"/></circle>') if k==1 else ""
+        ring=(f'<circle cx="{px+79}" cy="{y-12}" r="20" fill="none" stroke="url(#goldg)" stroke-width="3.5" stroke-dasharray="50 76" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-126" dur="5s" repeatCount="indefinite"/></circle>'
+              f'<circle cx="{px+79}" cy="{y-12}" r="25" fill="none" stroke="{t["orange"]}" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7"><animate attributeName="stroke-dashoffset" values="0;157" dur="9s" repeatCount="indefinite"/></circle>') if k==1 else ""
         s.append(f'''<g opacity="0">{rise(0.8+k*0.25,10,0.5)}
 {ring}
 <text x="{px+79}" y="{y}" text-anchor="middle" font-family="{MONO}" font-size="27" font-weight="700" fill="url(#goldg)">{num}</text>
 <text x="{px+79}" y="{y+20}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t['muted']}">{lab}</text></g>''')
-    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="36" y="{H-22}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">squares as of Dec 18, 2026 · the snake below redraws them every day</text></g>')
+    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="52" y="{H-22}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">squares as of Dec 18, 2026 · the snake below redraws them every day</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
@@ -84,11 +84,12 @@ def build_socials(t, name):
       ("Freelancer","sajidmahmud24k","#29b2fe","Fr"),
       ("LinkedIn","sajid-mahmud-frontend","#0a66c2","in"),
       ("Contra","sajidmahmud","#F5C542","C"),
+      ("PeoplePerHour","sajidmahmud24k","#f77d0a","P"),
       ("YouTube","@sajidmahmud24k","#FF0033","▶"),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(head(t,36,46,"find me  everywhere",num="14"))
-    bw,bh,gap=176,86,12; x0,y0=36,72
+    bw,bh,gap=150,86,11; x0,y0=36,72
     for k,(nm,handle,col,glyph) in enumerate(items):
         x=x0+k*(bw+gap); y=y0; b=0.35+k*0.12
         s.append(f'''<g opacity="0">{rise(b,12,0.5)}
@@ -96,7 +97,7 @@ def build_socials(t, name):
 <g transform="translate({x+27},{y+27})"><g><animateTransform attributeName="transform" type="scale" values="1;1.06;1" dur="3.8s" begin="{b+1:.2f}s" repeatCount="indefinite"/>
 <rect x="-17" y="-17" width="34" height="34" rx="9" fill="{col}"/>
 <text x="0" y="6" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="#FFFFFF">{glyph}</text></g></g>
-<text x="{x+52}" y="{y+33}" font-family="{SANS}" font-size="15.5" font-weight="700" fill="{t['text']}">{nm}</text>
+<text x="{x+50}" y="{y+33}" font-family="{SANS}" font-size="12" font-weight="700" fill="{t['text']}">{nm}</text>
 <text x="{x+14}" y="{y+66}" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">{handle}</text></g>''')
     s.append(f'<defs><clipPath id="socclip"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs><g clip-path="url(#socclip)"><rect x="-180" y="0" width="150" height="{H}" fill="#FFFFFF" opacity="0.035" transform="skewX(-14)"><animate attributeName="x" values="-180;1300" dur="8s" begin="2s" repeatCount="indefinite"/></rect></g>')
     s.append('</svg>')

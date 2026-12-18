@@ -22,7 +22,26 @@ def fetch(url, accept=None):
     if TOKEN and "api.github.com" in url: h["Authorization"] = f"Bearer {TOKEN}"
     return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=30).read().decode("utf-8", "replace")
 
+LEVELS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
+
 def get_calendar():
+    # real per-day counts from GraphQL (token in the daily workflow); level scrape as fallback
+    if TOKEN:
+        try:
+            q = {"query": "query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}", "variables": {"login": USER}}
+            req = urllib.request.Request("https://api.github.com/graphql", data=json.dumps(q).encode(),
+                headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json", "User-Agent": "sajid-profile-auto-update"})
+            data = json.loads(urllib.request.urlopen(req, timeout=30).read())
+            cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+            days, levels = {}, {}
+            for w in cal["weeks"]:
+                for d in w["contributionDays"]:
+                    days[d["date"]] = d["contributionCount"]
+                    levels[d["date"]] = LEVELS.get(d["contributionLevel"], 0)
+            if days:
+                return days, levels, cal["totalContributions"]
+        except Exception as e:
+            print("graphql calendar failed, falling back:", e)
     html = fetch(f"https://github.com/users/{USER}/contributions")
     days = {}
     for d, lvl in re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d)"', html):
@@ -32,7 +51,7 @@ def get_calendar():
             days[d] = int(lvl)
     m = re.search(r"([\d,]+)\s+contributions", html)
     total = int(m.group(1).replace(",", "")) if m else None
-    return days, total
+    return days, days, total
 
 def streaks(days):
     today = date.today()
@@ -64,7 +83,7 @@ def get_languages_and_repos():
         for k, v in json.loads(fetch(r["languages_url"], "application/vnd.github+json")).items():
             tot[k] = tot.get(k, 0) + v
     s = sum(tot.values())
-    order = ["HTML", "JavaScript", "CSS"]
+    order = ["HTML", "JavaScript", "CSS", "Python"]
     raw = {k: tot.get(k, 0) / s * 100 for k in order}
     fl = {k: int(v) for k, v in raw.items()}
     rest = 100 - sum(fl.values())
@@ -83,7 +102,7 @@ def patch(path, subs):
     open(path, "w").write(s)
 
 def main():
-    days, total = get_calendar()
+    days, levels, total = get_calendar()
     cur, best = streaks(days)
     commits = get_commits()
     langs, repos, repo_list = get_languages_and_repos()
@@ -94,7 +113,7 @@ def main():
     nums.update({
         "contributions": total, "commits": commits, "repos": repos,
         "current_streak": cur, "longest_streak": best,
-        "languages": langs, "updated": today.isoformat(),
+        "languages": langs, "updated": today.isoformat(), "series_is_counts": bool(TOKEN),
         "followers": followers, "following": following, "stars": stars,
         "demos": nums.get("demos", 142), "gigs": nums.get("gigs", 4),
         "platforms": nums.get("platforms", 7), "js_chapters": nums.get("js_chapters", 46),
@@ -112,7 +131,7 @@ def main():
         week_sum = 0
         for di in range(7):
             dd = d + timedelta(days=di)
-            lv = days.get(dd.isoformat(), 0)
+            lv = levels.get(dd.isoformat(), 0)
             cells.append([2 + ((dd - start_sun).days // 7) * 16, 2 + di * 16, lv])
             week_sum += lv
         weekly.append(week_sum)
@@ -142,15 +161,14 @@ def main():
     ])
     # streak date labels: first contribution + today
     s2 = open(os.path.join(TOOLS, "build2.py")).read()
+    _labs = iter([fc.strftime("%b %-d"), today.strftime("%b %-d")])
     s2 = re.sub(r'(text-anchor="end" font-family="\{MONO\}" font-size="11\.5" fill="\{t\["muted"\]\}">)[A-Z][a-z]{2} \d+(</text>\')',
-                lambda m: m.group(1) + fc.strftime("%b %-d") + m.group(2), s2, count=1)
-    s2 = re.sub(r'(text-anchor="end" font-family="\{MONO\}" font-size="11\.5" fill="\{t\["muted"\]\}">)[A-Z][a-z]{2} \d+(</text>\')',
-                lambda m: m.group(1) + today.strftime("%b %-d") + m.group(2), s2, count=1)
+                lambda m: m.group(1) + next(_labs, today.strftime("%b %-d")) + m.group(2), s2)
     open(os.path.join(TOOLS, "build2.py"), "w").write(s2)
 
     patch(os.path.join(TOOLS, "build7.py"), [
-        (r'DONUT=\[\("HTML","#E34F26",\d+\),\("JavaScript","#E8C51C",\d+\),\("CSS","#1572B6",\d+\)\]',
-         f'DONUT=[("HTML","#E34F26",{h}),("JavaScript","#E8C51C",{j}),("CSS","#1572B6",{c})]'),
+        (r'DONUT=\[\("HTML","#E34F26",\d+\),\("JavaScript","#E8C51C",\d+\),\("CSS","#1572B6",\d+\),\("Python","#3572A5",\d+\)\]',
+         f'DONUT=[("HTML","#E34F26",{h}),("JavaScript","#E8C51C",{j}),("CSS","#1572B6",{c}),("Python","#3572A5",{langs.get("Python",0)})]'),
     ])
 
     # activity.py: last 28 days ending today

@@ -9,7 +9,7 @@ from build import THEMES, bg, head, rise, fade, esc, MONO, SANS, OUT
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 NUMS = json.load(open(os.path.join(TOOLS, "numbers.json")))
 # fetch_numbers.py keeps this line patched with fresh language shares
-DONUT=[("HTML","#E34F26",59),("JavaScript","#E8C51C",29),("CSS","#1572B6",12)]
+DONUT=[("HTML","#E34F26",58),("JavaScript","#E8C51C",28),("CSS","#1572B6",12),("Python","#3572A5",2)]
 
 def build_aboutme(t, name):
     W,H=1200,332
@@ -32,7 +32,7 @@ def build_aboutme(t, name):
     open(os.path.join(OUT,name),"w").write("".join(s))
 
 def build_donut(t, name):
-    W,H=1200,430
+    W,H=1200,452
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(head(t,36,46,"languages  donut + code share",num="05"))
     # donut (stroke-dasharray arcs, animated draw-in)
@@ -55,7 +55,7 @@ def build_donut(t, name):
 <text x="{cx}" y="{cy-6}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="url(#goldg)">{DONUT[0][2]}%</text>
 <text x="{cx}" y="{cy+22}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{t['muted']}">{DONUT[0][0]} — most of my code</text></g>''')
     for k,(nm,col,pct) in enumerate(DONUT):
-        y=150+k*34
+        y=140+k*32
         s.append(f'<g opacity="0">{rise(1.2+k*0.2,8,0.5)}<rect x="420" y="{y-12}" width="13" height="13" rx="3" fill="{col}"/><text x="442" y="{y}" font-family="{MONO}" font-size="15.5" fill="{t["text"]}">{nm}</text><text x="560" y="{y}" font-family="{MONO}" font-size="15.5" fill="{t["muted"]}">{pct}%</text></g>')
     # right: code-share bars (honest label: share of code, not a skill score) + learning bar
     rx=660
@@ -68,9 +68,9 @@ def build_donut(t, name):
 <text x="{rx+420}" y="{y+4}" text-anchor="end" font-family="{MONO}" font-size="14.5" fill="{t['muted']}">{pct}%</text>
 <rect x="{rx}" y="{y+12}" width="420" height="13" rx="6.5" fill="{t['bar_track']}"/>
 <rect x="{rx}" y="{y+12}" width="0" height="13" rx="6.5" fill="{col}"><animate attributeName="width" values="0;{bw:.0f}" dur="1.2s" begin="{1.0+k*0.25:.2f}s" fill="freeze"/></rect></g>''')
-    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="{rx}" y="306" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">share of code written — not a skill score</text></g>')
+    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="{rx}" y="332" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">share of code written — not a skill score</text></g>')
     # currently learning: no invented chapter count, animated shimmer = in progress
-    ly=330
+    ly=356
     s.append(f'''<defs><clipPath id="learnclip"><rect x="{rx}" y="{ly+14}" width="420" height="15" rx="7.5"/></clipPath>
 <linearGradient id="learnshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
 <g opacity="0">{rise(2.2,8,0.5)}
@@ -80,16 +80,16 @@ def build_donut(t, name):
 <rect x="{rx}" y="{ly+14}" width="420" height="15" rx="7.5" fill="url(#goldg)" opacity="0.55"/>
 <g clip-path="url(#learnclip)"><rect x="{rx-120}" y="{ly+14}" width="110" height="15" fill="url(#learnshine)"><animate attributeName="x" values="{rx-120};{rx+420}" dur="3.2s" repeatCount="indefinite"/></rect></g>
 <text x="{rx}" y="{ly+52}" font-family="{MONO}" font-size="12.5" fill="{t['muted']}">46-chapter Bengali JavaScript book · chapter by chapter</text></g>''')
-    s.append(f'<g opacity="0">{rise(2.6,8,0.5)}<text x="36" y="{H-20}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">language shares update automatically from my public repos</text></g>')
+    s.append(f'<g opacity="0">{rise(2.6,8,0.5)}<text x="52" y="{H-20}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">language shares update automatically from my public repos</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
 def build_certified(t, name):
-    W,H=1200,330
+    W,H=1200,350
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(head(t,36,46,"certified",num="06"))
     # certificate panel
-    px,py,pw,ph=120,78,760,210
+    px,py,pw,ph=120,74,760,226
     s.append(f'''<g opacity="0">{rise(0.4,14,0.6)}
 <rect x="{px+4}" y="{py+8}" width="{pw}" height="{ph}" rx="14" fill="#000000" opacity="0.18"/>
 <rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="14" fill="{t['panel']}" stroke="url(#goldg)" stroke-width="2"/>
@@ -99,7 +99,7 @@ def build_certified(t, name):
 <text x="{px+pw/2}" y="{py+112}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{t['muted']}">awarded to</text>
 <text x="{px+pw/2}" y="{py+142}" text-anchor="middle" font-family="{SANS}" font-size="22" font-weight="700" fill="{t['text']}">Sajid Mohammed</text>
 <text x="{px+pw/2}" y="{py+172}" text-anchor="middle" font-family="{SANS}" font-size="16.5" fill="{t['text']}">Digital Drawing with Photoshop</text>
-<text x="{px+pw/2}" y="{py+196}" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['faint']}">6 June 2026 · name as printed on the certificate</text></g>''')
+<text x="{px+pw/2}" y="{py+204}" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['faint']}">6 June 2026 · name as printed on the certificate</text></g>''')
     # gold seal with ribbon
     sx,sy=px+pw+110,py+95
     s.append(f'''<g opacity="0">{rise(0.9,12,0.6)}
@@ -110,7 +110,7 @@ def build_certified(t, name):
 <circle cx="{sx}" cy="{sy}" r="34" fill="none" stroke="#1A1405" stroke-width="1.6" opacity="0.35"/>
 <path d="M{sx} {sy-20} l6 12.4 13.6 2 -9.8 9.6 2.3 13.5 -12.1 -6.4 -12.1 6.4 2.3 -13.5 -9.8 -9.6 13.6 -2 z" fill="#1A1405"/>
 <text x="{sx}" y="{sy+108}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{t['muted']}">verified certificate</text></g>''')
-    s.append(f'<g opacity="0">{rise(1.6,8,0.5)}<text x="36" y="{H-20}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">one real certificate — Photoshop design basics, June 2026</text></g>')
+    s.append(f'<g opacity="0">{rise(1.6,8,0.5)}<text x="52" y="{H-20}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">Grameenphone Academy · Photoshop design basics · June 2026</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
@@ -147,9 +147,9 @@ def build_heatmap(t, name):
             s.append(f'<rect x="{gx+wi*cs:.1f}" y="{gy+di*cs:.1f}" width="16" height="16" rx="3.5" fill="{t["shades"][lv]}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="{b:.2f}s" fill="freeze"/>{shim}</rect>')
     # a soft light column sweeps the year grid so the card always moves
     gw=weeks*cs
-    s.append(f'<defs><clipPath id="hmclip"><rect x="{gx}" y="{gy}" width="{gw:.0f}" height="{7*cs:.0f}"/></clipPath><linearGradient id="hmshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{t["gold"]}" stop-opacity="0"/><stop offset="0.5" stop-color="{t["gold"]}" stop-opacity="0.16"/><stop offset="1" stop-color="{t["gold"]}" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#hmclip)"><rect x="{gx-140}" y="{gy}" width="130" height="{7*cs:.0f}" fill="url(#hmshine)"><animate attributeName="x" values="{gx-140};{gx+gw:.0f}" dur="9s" begin="2.4s" repeatCount="indefinite"/></rect></g>')
+    s.append(f'<defs><clipPath id="hmclip"><rect x="{gx}" y="{gy}" width="{gw:.0f}" height="{7*cs:.0f}"/></clipPath><linearGradient id="hmshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{t["gold"]}" stop-opacity="0"/><stop offset="0.5" stop-color="{t["gold"]}" stop-opacity="0.34"/><stop offset="1" stop-color="{t["gold"]}" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#hmclip)"><rect x="{gx-140}" y="{gy}" width="130" height="{7*cs:.0f}" fill="url(#hmshine)"><animate attributeName="x" values="{gx-140};{gx+gw:.0f}" dur="9s" begin="2.4s" repeatCount="indefinite"/></rect></g>')
     for di,lab in [(0,"Sun"),(3,"Wed"),(6,"Sat")]:
-        s.append(f'<text x="{gx-10}" y="{gy+di*cs+13:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["faint"]}">{lab}</text>')
+        s.append(f'<text x="{gx-10}" y="{gy+di*cs+13:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">{lab}</text>')
     ly=gy+7*cs+30
     s.append(f'<text x="{gx}" y="{ly}" font-family="{MONO}" font-size="12.5" fill="{t["muted"]}">less</text>')
     for q in range(5):
