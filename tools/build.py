@@ -340,52 +340,43 @@ def build_stack(t, name):
 # ---------- stats ----------
 def build_stats(t, name):
     W,H=1200,440
-    s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"stats",num="04"))
-    bars=[("142","live demos",142),("7","public repos",7),("4","Fiverr gigs",4),("7","platforms",7),("46","JS chapters",46)]
-    base=330; x0=70; bw=86; gap=44
-    maxsq=10
-    for k,(num,label,val) in enumerate(bars):
-        x=x0+k*(bw+gap); b=0.4+k*0.18
-        nsq=3+round(math.sqrt(val/142)*(maxsq-3))
-        sq=24
-        for q in range(maxsq):
-            yy=base-(q+1)*(sq+3)
-            s.append(f'<rect x="{x+(bw-sq)/2:.0f}" y="{yy}" width="{sq}" height="{sq}" rx="4" fill="{t["bar_track"]}" opacity="0.5"/>')
-        for q in range(nsq):
-            yy=base-(q+1)*(sq+3)
-            lvl=min(6, 2+q//3)
-            s.append(f'<rect x="{x+ (bw-sq)/2:.0f}" y="{yy}" width="{sq}" height="{sq}" rx="3" fill="{t["shades"][lvl]}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.25s" begin="{b+q*0.09:.2f}s" fill="freeze"/></rect>')
-        steps=[0, round(val*0.35), round(val*0.7), val]
+    s=[f'<svg width="{W}" height="{H}" viewBox="0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
+    s.append(head(t,36,46,"what I have built  ·  142 demos by type",num="04"))
+    # real category counts from the portfolio-demos README table (142 demos, counted 2026-12-18)
+    cats=[("Landing pages",51,"#F5C542"),("Components & interactions",30,"#FF8A3D"),("Page designs",25,"#E34F26"),("Shops & commerce",24,"#3FB950"),("Portfolios & personal",11,"#22D3EE"),("Tools & calculators",1,"#E8C51C")]
+    total=sum(v for _,v,_ in cats)
+    x0,y0,bw=56,104,640
+    s.append(f'<defs><clipPath id="catclip"><rect x="{x0}" y="{y0-10}" width="{bw}" height="290"/></clipPath><linearGradient id="catshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>')
+    for k,(label,val,col) in enumerate(cats):
+        y=y0+k*46; b=0.4+k*0.16
+        wdt=bw*val/51.0
+        s.append(f'''<g opacity="0">{rise(b,8,0.5)}
+<text x="{x0}" y="{y+4}" font-family="{MONO}" font-size="14.5" fill="{t['text']}">{esc(label)}</text>
+<text x="{x0+bw}" y="{y+4}" text-anchor="end" font-family="{MONO}" font-size="14.5" font-weight="700" fill="{t['gold']}">{val}</text>
+<rect x="{x0}" y="{y+12}" width="{bw}" height="14" rx="7" fill="{t['bar_track']}"/>
+<rect x="{x0}" y="{y+12}" width="0" height="14" rx="7" fill="{col}"><animate attributeName="width" values="0;{wdt:.0f}" dur="1.1s" begin="{b+0.15:.2f}s" fill="freeze"/></rect></g>''')
+    s.append(f'<g clip-path="url(#catclip)"><rect x="{x0-160}" y="{y0-10}" width="140" height="290" fill="url(#catshine)" transform="skewX(-12)"><animate attributeName="x" values="{x0-160};{x0+bw+40}" dur="7s" begin="2.8s" repeatCount="indefinite"/></rect></g>')
+    s.append(f'<g opacity="0">{rise(1.6,8,0.5)}<text x="{x0}" y="{y0+6*46+16}" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">counted from the demo list in my portfolio-demos repo · every demo opens live</text></g>')
+    # right: the numbers behind the work (small, honest, no repetition of the hero strip)
+    rx=756
+    s.append(f'<g opacity="0">{rise(0.5,8,0.5)}<text x="{rx}" y="104" font-family="{MONO}" font-size="16" font-weight="700" fill="{t["gold"]}">by the numbers</text></g>')
+    nums=[("142","live practice demos"),("7","public repos"),("4","Fiverr gigs live"),("7","freelance platforms"),("46","JS chapters learning")]
+    for k,(num,label) in enumerate(nums):
+        y=140+k*54; b=0.6+k*0.15
+        steps=[0, round(int(num)*0.4), round(int(num)*0.75), int(num)]
         cnt=""
-        T=14.0  # count-up repeats forever: counts in 1.5s, holds the real number, then counts again
+        T=14.0
         for si,sv in enumerate(steps):
             last = si==len(steps)-1
             start = si*0.5
             end = 13.6 if last else (si+1)*0.5
             kt = f"0;0.01;{(end-start)/T:.3f};{(end-start+0.2)/T:.3f};1"
-            cnt+=f'<text x="{x+bw/2}" y="{base+34}" text-anchor="middle" font-family="{MONO}" font-size="24" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{kt}" dur="{T}s" begin="{b+nsq*0.09+start:.2f}s" repeatCount="indefinite"/>{sv}</text>'
-        s.append(f'''<g>{cnt}
-<g opacity="0">{rise(b+nsq*0.09,8,0.5)}<text x="{x+bw/2}" y="{base+58}" text-anchor="middle" font-family="{MONO}" font-size="13.5" fill="{t['muted']}">{label}</text></g></g>''')
-    s.append(f'<line x1="50" y1="{base+4}" x2="700" y2="{base+4}" stroke="{t["stroke"]}" stroke-width="2"/>')
-    # right: languages
-    rx=740
-    s.append(f'<g opacity="0">{rise(0.5,8,0.5)}<text x="{rx}" y="96" font-family="{MONO}" font-size="16" font-weight="700" fill="{t["gold"]}">languages</text></g>')
-    langs=[("HTML","#E34F26",0.59),("JavaScript","#E8C51C",0.29),("CSS","#1572B6",0.12)]
-    # squares grid 20x7
-    cells=[]
-    for name_,col,frac in langs: cells += [col]*round(frac*140)
-    random.shuffle(cells)
-    gx,gy,cs= rx, 116, 17
-    for idx,col in enumerate(cells[:140]):
-        cx=gx+(idx%20)*cs; cy=gy+(idx//20)*cs
-        wave=f'<animate attributeName="opacity" values="0.95;0.72;0.95" dur="4.6s" begin="{2.4+idx*0.03:.2f}s" repeatCount="indefinite"/>' if idx%3==0 else ""
-        s.append(f'<rect x="{cx}" y="{cy}" width="13" height="13" rx="3" fill="{col}" opacity="0"><animate attributeName="opacity" values="0;0.95" dur="0.25s" begin="{0.6+idx*0.012:.2f}s" fill="freeze"/>{wave}</rect>')
-    ly=gy+7*cs+34
-    for k,(name_,col,frac) in enumerate(langs):
-        s.append(f'<g opacity="0">{rise(1.8+k*0.2,8,0.5)}<rect x="{rx}" y="{ly+k*30-12}" width="13" height="13" rx="3" fill="{col}"/><text x="{rx+22}" y="{ly+k*30}" font-family="{MONO}" font-size="15.5" fill="{t["text"]}">{name_}</text><text x="{rx+330}" y="{ly+k*30}" text-anchor="end" font-family="{MONO}" font-size="15.5" fill="{t["muted"]}">{round(frac*100)}%</text></g>')
-    s.append(f'<g opacity="0">{rise(2.6,8,0.5)}<text x="{rx}" y="{ly+108}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">share of code in my public repos</text></g>')
-    s.append(f'<defs><clipPath id="barclip"><rect x="50" y="60" width="650" height="280"/></clipPath><linearGradient id="barshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.09"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#barclip)"><rect x="-160" y="60" width="150" height="280" fill="url(#barshine)" transform="skewX(-12)"><animate attributeName="x" values="-160;760" dur="7s" begin="2.8s" repeatCount="indefinite"/></rect></g>')
+            cnt+=f'<text x="{rx+8}" y="{y}" font-family="{MONO}" font-size="26" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{kt}" dur="{T}s" begin="{b+start:.2f}s" repeatCount="indefinite"/>{sv}</text>'
+        s.append(f'''<g opacity="0">{rise(b,8,0.5)}
+<rect x="{rx}" y="{y-26}" width="388" height="44" rx="10" fill="{t['panel']}" stroke="{t['stroke']}"/>
+{cnt}
+<text x="{rx+96}" y="{y}" font-family="{MONO}" font-size="14.5" fill="{t['muted']}">{label}</text></g>''')
+    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="{rx}" y="424" font-family="{MONO}" font-size="12.5" fill="{t["faint"]}">practice work, practised in the open</text></g>')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 

@@ -14,7 +14,9 @@
 [![PeoplePerHour](https://img.shields.io/badge/PEOPLEPERHOUR-HIRE%20ME-f77d0a?style=for-the-badge)](https://pph.me/sajidmahmud24k)
 [![Live demos](https://img.shields.io/badge/LIVE%20DEMOS-142-F5C542?style=for-the-badge&logo=githubpages&logoColor=black)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-<img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=Profile%20views&color=F5C542&style=flat-square" alt="Profile views">
+**আমি সাজিদ মাহমুদ — ঢাকার ওয়েব ডিজাইনার। ভাঙা মোবাইল লেআউট আর CSS বাগ ঠিক করি, রেসপন্সিভ ল্যান্ডিং পেজ বানাই।**
+
+<img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=PROFILE%20VIEWS&color=F5C542&style=for-the-badge" alt="Profile views">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hud.svg">
@@ -43,7 +45,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img src="assets/stats.svg" alt="Stats — 142 live demos, 7 repos, languages" width="100%">
+  <img src="assets/stats.svg" alt="What I have built — 142 demos by type: landing pages, components, page designs, shops, portfolios" width="100%">
 </picture>
 
 <picture>
@@ -61,7 +63,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
-  <img src="assets/streak.svg" alt="Contribution squares — 311 total, current streak 4, longest 7" width="100%">
+  <img src="assets/streak.svg" alt="Contribution squares — total contributions, current streak and longest streak" width="100%">
 </picture>
 
 <picture>
@@ -74,18 +76,18 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=0B1428&title_color=F5C542&icon_color=F5C542&text_color=E9EFF8&ring_color=F5C542">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=FFF7E0&title_color=B8860B&icon_color=B8860B&text_color=1E2A3A&ring_color=B8860B">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=FFF7E0&title_color=8F6508&icon_color=8F6508&text_color=1E2A3A&ring_color=8F6508">
   <img src="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=0B1428&title_color=F5C542&icon_color=F5C542&text_color=E9EFF8&ring_color=F5C542" alt="GitHub stats" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=0B1428&title_color=F5C542&text_color=E9EFF8">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=FFF7E0&title_color=B8860B&text_color=1E2A3A">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=FFF7E0&title_color=8F6508&text_color=1E2A3A">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=0B1428&title_color=F5C542&text_color=E9EFF8" alt="Top languages" width="49%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=0B1428&ring=F5C542&fire=FF8A3D&currStreakLabel=F5C542&sideLabels=E9EFF8&currStreakNum=E9EFF8&sideNums=E9EFF8&dates=93A5C4">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=FFF7E0&ring=B8860B&fire=E06A12&currStreakLabel=B8860B&sideLabels=1E2A3A&currStreakNum=1E2A3A&sideNums=1E2A3A&dates=5C6B80">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=FFF7E0&ring=8F6508&fire=E06A12&currStreakLabel=8F6508&sideLabels=1E2A3A&currStreakNum=1E2A3A&sideNums=1E2A3A&dates=5C6B80">
   <img src="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=0B1428&ring=F5C542&fire=FF8A3D&currStreakLabel=F5C542&sideLabels=E9EFF8&currStreakNum=E9EFF8&sideNums=E9EFF8&dates=93A5C4" alt="Contribution streak" width="70%">
 </picture>
 
@@ -253,3 +255,5 @@ Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — th
 - 142 live demos: https://sajidmahmud24k-ai.github.io/portfolio-demos/
 
 Dhaka, Bangladesh (GMT+6). I reply within a few hours.
+
+<sub>The cards on this profile rebuild themselves every morning from my real GitHub numbers — contributions, streaks, languages, followers and stars stay current on their own.</sub>

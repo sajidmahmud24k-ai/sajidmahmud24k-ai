@@ -52,8 +52,8 @@ def build_donut(t, name):
     # a gold dot travels the ring so the motion reads even at a glance
     s.append(f'<g><animateTransform attributeName="transform" type="rotate" values="0 {cx} {cy};360 {cx} {cy}" dur="12s" begin="2.6s" repeatCount="indefinite"/><circle cx="{cx}" cy="{cy-r}" r="6" fill="{t["gold2"]}" stroke="{t["bg2"]}" stroke-width="2"/></g>')
     s.append(f'''<g opacity="0">{rise(1.8,8,0.5)}
-<text x="{cx}" y="{cy-6}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="url(#goldg)">59%</text>
-<text x="{cx}" y="{cy+22}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{t['muted']}">HTML — most of my code</text></g>''')
+<text x="{cx}" y="{cy-6}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="url(#goldg)">{DONUT[0][2]}%</text>
+<text x="{cx}" y="{cy+22}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{t['muted']}">{DONUT[0][0]} — most of my code</text></g>''')
     for k,(nm,col,pct) in enumerate(DONUT):
         y=150+k*34
         s.append(f'<g opacity="0">{rise(1.2+k*0.2,8,0.5)}<rect x="420" y="{y-12}" width="13" height="13" rx="3" fill="{col}"/><text x="442" y="{y}" font-family="{MONO}" font-size="15.5" fill="{t["text"]}">{nm}</text><text x="560" y="{y}" font-family="{MONO}" font-size="15.5" fill="{t["muted"]}">{pct}%</text></g>')

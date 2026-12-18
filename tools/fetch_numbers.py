@@ -124,8 +124,8 @@ def main():
     patch(os.path.join(TOOLS, "build.py"), [
         (r'strip=\[\("[^"]*","DEMOS"\),\("[^"]*","CONTRIB"\),\("[^"]*","COMMITS"\),\("[^"]*","REPOS"\),\("[^"]*","FOLLOWERS"\),\("[^"]*","STARS"\)\]',
          f'strip=[("{demos}","DEMOS"),("{total}","CONTRIB"),("{commits}","COMMITS"),("{repos}","REPOS"),("{followers}","FOLLOWERS"),("{stars}","STARS")]'),
-        (r'bars=\[\("[^"]*","live demos",\d+\),\("[^"]*","public repos",\d+\),\("[^"]*","Fiverr gigs",\d+\),\("[^"]*","platforms",\d+\),\("[^"]*","JS chapters",\d+\)\]',
-         f'bars=[("{demos}","live demos",{demos}),("{repos}","public repos",{repos}),("{gigs}","Fiverr gigs",{gigs}),("{plats}","platforms",{plats}),("{js}","JS chapters",{js})]'),
+        (r'nums=\[\("[^"]*","live practice demos"\),\("[^"]*","public repos"\),\("[^"]*","Fiverr gigs live"\),\("[^"]*","freelance platforms"\),\("[^"]*","JS chapters learning"\)\]',
+         f'nums=[("{demos}","live practice demos"),("{repos}","public repos"),("{gigs}","Fiverr gigs live"),("{plats}","freelance platforms"),("{js}","JS chapters learning")]'),
         (r'langs=\[\("HTML","#E34F26",[\d.]+\)\s*,\("JavaScript","#E8C51C",[\d.]+\)\s*,\("CSS","#1572B6",[\d.]+\)\]',
          f'langs=[("HTML","#E34F26",{h/100:.2f}),("JavaScript","#E8C51C",{j/100:.2f}),("CSS","#1572B6",{c/100:.2f})]'),
         (r'items=\[\("[^"]*","Live Demos","all open on your phone",\d+\),\("[^"]*","Public Repos","code you can read",\d+\),\s*\("[^"]*","Fiverr Gigs","fixes · landing · portfolio",\d+\),\("[^"]*","JS Chapters","learning, chapter by chapter",\d+\)\]',
