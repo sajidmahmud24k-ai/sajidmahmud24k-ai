@@ -1,0 +1,39 @@
+name: Auto-update profile numbers
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # every day 06:30 Dhaka time
+  workflow_dispatch:
+
+jobs:
+  update:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow (the card generators draw the pixel portrait with it)
+        run: pip install pillow
+
+      - name: Fetch real numbers and rebuild the cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/build_all.py
+
+      - name: Commit only if a number actually changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets tools/numbers.json tools/activity-data.json tools/build.py tools/build2.py tools/activity.py
+          if git diff --cached --quiet; then
+            echo "numbers unchanged, nothing to commit"
+          else
+            git commit -m "Auto-update profile numbers"
+            git push
+          fi
