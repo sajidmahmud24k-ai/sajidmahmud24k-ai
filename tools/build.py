@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build Sajid Mahmud GitHub profile v3 animated SVG cards (dark + light)."""
-import math, os, random
+import json, math, os, random
 # (no PIL needed: portrait grid is precomputed in grid.json)
 
 OUT = os.environ.get("PROFILE_ASSETS", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets"))
@@ -161,6 +161,12 @@ def build_hero(t, name):
     for gx in range(470,1200,46): grid+=f'<line x1="{gx}" y1="44" x2="{gx}" y2="500" stroke="{t["gold"]}" stroke-width="1" opacity="0.045"/>'
     for gy in range(44,500,46): grid+=f'<line x1="470" y1="{gy}" x2="1200" y2="{gy}" stroke="{t["gold"]}" stroke-width="1" opacity="0.045"/>'
     s.append(f'<g>{grid}<text x="1150" y="400" text-anchor="end" font-family="{SANS}" font-size="290" font-weight="800" fill="none" stroke="{t["gold"]}" stroke-width="1.5" opacity="0.07">SM</text></g>')
+    # rising gold dust (ambient particles over the name side)
+    _dust=""
+    for _i in range(14):
+        _dx=470+(_i*53)%700; _r=1.4+(_i%3)*0.7; _dur=9+(_i%5)*1.7; _beg=_i*0.8
+        _dust+=f'<circle cx="{_dx}" cy="520" r="{_r:.1f}" fill="{t["gold2"]}" opacity="0"><animate attributeName="cy" values="520;90" dur="{_dur:.1f}s" begin="{_beg:.1f}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.55;0.55;0" keyTimes="0;0.15;0.8;1" dur="{_dur:.1f}s" begin="{_beg:.1f}s" repeatCount="indefinite"/><animate attributeName="cx" values="{_dx};{_dx+14};{_dx}" dur="{_dur:.1f}s" begin="{_beg:.1f}s" repeatCount="indefinite"/></circle>'
+    s.append(f'<g clip-path="url(#cardclip)">{_dust}</g>')
     # HUD scanline sweep
     s.append(f'''<defs><linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="{t['gold']}" stop-opacity="0"/><stop offset="0.5" stop-color="{t['gold']}" stop-opacity="0.10"/><stop offset="1" stop-color="{t['gold']}" stop-opacity="0"/>
@@ -170,20 +176,49 @@ def build_hero(t, name):
 <text x="36" y="34" font-family="{MONO}" font-size="12.5" letter-spacing="2" fill="{t['faint']}">SYS // SAJID.MAHMUD</text>
 <circle cx="998" cy="30" r="4.5" fill="{t['green']}"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
 <text x="1164" y="34" text-anchor="end" font-family="{MONO}" font-size="12.5" letter-spacing="2" fill="{t['faint']}">DHAKA · GMT+6</text></g>''')
-    # full photo panel (Sajid asked: real full photo here, not pixel dots)
+    # halftone dotted portrait (Sajid 2026-12-18: dotted professional look, builds up square by square,
+    # then melts to reveal the real photo briefly, then the dots return - 16s loop)
     px,py,pw,ph=36,52,380,380
+    _ht=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "halftone.json")))
+    _N=_ht["n"]; _cell=pw/_N
+    def _dotcol(lum):
+        if t["text"]=="#E9EFF8":
+            if lum<0.22: return "#8A5F14"
+            if lum<0.45: return "#C9971F"
+            if lum<0.68: return "#EFC33F"
+            if lum<0.86: return "#FFD968"
+            return "#FFEFC0"
+        if lum<0.22: return "#4A3208"
+        if lum<0.45: return "#7A5410"
+        if lum<0.68: return "#A87B12"
+        if lum<0.86: return "#C9971F"
+        return "#E3C87E"
+    _dots=""
+    for _gy in range(_N):
+        for _gx in range(_N):
+            _lum=_ht["lum"][_gy][_gx]/100.0
+            _drive=_lum if t["text"]=="#E9EFF8" else 1-_lum
+            _r=0.5+_drive*3.9
+            if _r<0.75: continue
+            _band=(_gx+_gy)/((_N-1)*2)
+            _b=0.025+_band*0.10; _m=0.56+_band*0.07; _rb=0.87+_band*0.05
+            _kt=f"0;{_b:.3f};{_b+0.022:.3f};{_m:.3f};{_m+0.028:.3f};{_rb:.3f};{_rb+0.022:.3f};1"
+            _cx=px+(_gx+0.5)*_cell; _cy=py+(_gy+0.5)*_cell
+            _dots+=f'<circle cx="{_cx:.1f}" cy="{_cy:.1f}" r="0" fill="{_dotcol(_lum)}"><animate attributeName="r" values="0;0;{_r:.2f};{_r:.2f};0;0;{_r:.2f};{_r:.2f}" keyTimes="{_kt}" dur="16s" repeatCount="indefinite"/></circle>'
     s.append(f'''<defs><clipPath id="fullphoto"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="18"/></clipPath>
 <linearGradient id="capfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.72"/></linearGradient>
-<linearGradient id="photosweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
+<linearGradient id="photosweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<radialGradient id="dotpanel" cx="0.5" cy="0.42" r="0.75"><stop offset="0" stop-color="{t['panel2']}"/><stop offset="1" stop-color="{t['bg2']}"/></radialGradient></defs>
 <ellipse cx="{px+pw/2}" cy="{py+ph/2}" rx="230" ry="230" fill="{t['gold']}" opacity="0.07"><animate attributeName="opacity" values="0.05;0.10;0.05" dur="7s" repeatCount="indefinite"/></ellipse>
 <g opacity="0">{fade(0.35,0.7)}
-<g clip-path="url(#fullphoto)"><image x="{px}" y="{py}" width="{pw}" height="{ph}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{photo}" xlink:href="data:image/jpeg;base64,{photo}"><animate attributeName="width" values="{pw};{pw+26};{pw}" dur="18s" repeatCount="indefinite"/><animate attributeName="height" values="{ph};{ph+26};{ph}" dur="18s" repeatCount="indefinite"/><animate attributeName="x" values="{px};{px-13};{px}" dur="18s" repeatCount="indefinite"/><animate attributeName="y" values="{py};{py-13};{py}" dur="18s" repeatCount="indefinite"/></image>
+<g clip-path="url(#fullphoto)"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" fill="url(#dotpanel)"/>
+<image x="{px}" y="{py}" width="{pw}" height="{ph}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{photo}" xlink:href="data:image/jpeg;base64,{photo}" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.60;0.65;0.84;0.885;1" dur="16s" repeatCount="indefinite"/></image>
+{_dots}
 <rect x="{px}" y="{py+ph-92}" width="{pw}" height="92" fill="url(#capfade)"/>
 <rect x="{px-140}" y="{py}" width="120" height="{ph}" fill="url(#photosweep)" transform="skewX(-12)"><animate attributeName="x" values="{px-140};{px+pw+60}" dur="9s" begin="3s" repeatCount="indefinite"/></rect></g>
 <rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="18" fill="none" stroke="url(#goldg)" stroke-width="2.5"/>
 <rect x="{px-5}" y="{py-5}" width="{pw+10}" height="{ph+10}" rx="21" fill="none" stroke="{t['gold']}" stroke-width="1.6" stroke-dasharray="90 1420" opacity="0.55"><animate attributeName="stroke-dashoffset" values="0;-1510" dur="12s" repeatCount="indefinite"/></rect>
 <rect x="{px+7}" y="{py+7}" width="{pw-14}" height="{ph-14}" rx="13" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.35"/>
-<rect x="{px}" y="{py}" width="{pw}" height="60" fill="#000000" opacity="0.10"/>
 <path d="M{px+2} {py+34} v-22 a10 10 0 0 1 10 -10 h22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M{px+pw-34} {py+2} h22 a10 10 0 0 1 10 10 v22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M{px+pw-2} {py+ph-34} v22 a10 10 0 0 1 -10 10 h-22" fill="none" stroke="{t['gold']}" stroke-width="3.5" stroke-linecap="round"/>

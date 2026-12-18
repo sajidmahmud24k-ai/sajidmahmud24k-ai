@@ -41,7 +41,7 @@ def build_donut(t, name):
     s.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{t["bar_track"]}" stroke-width="34"/>')
     acc=0.0
     # arcs draw in, then the whole ring keeps a slow continuous rotation (always animated)
-    s.append(f'<g><animateTransform attributeName="transform" type="rotate" values="0 {cx} {cy};360 {cx} {cy}" dur="48s" begin="2.6s" repeatCount="indefinite"/>')
+    s.append(f'<g><animateTransform attributeName="transform" type="rotate" values="-7 {cx} {cy};7 {cx} {cy};-7 {cx} {cy}" dur="14s" begin="2.6s" repeatCount="indefinite"/>')
     for k,(nm,col,pct) in enumerate(DONUT):
         frac=pct/100.0
         dash=frac*C

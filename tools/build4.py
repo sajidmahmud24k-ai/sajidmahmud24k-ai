@@ -32,7 +32,7 @@ def build_work(t, name):
             fy=y0+166+j*32
             s.append(f'<path d="M{x+24} {fy-5} l6 6 l11 -12" fill="none" stroke="{t["green"]}" stroke-width="3" stroke-linecap="round" stroke-dasharray="26" stroke-dashoffset="26"><animate attributeName="stroke-dashoffset" values="26;0;0" keyTimes="0;0.25;1" dur="7s" begin="{b+0.9+j*0.35:.2f}s" repeatCount="indefinite"/></path><text x="{x+52}" y="{fy}" font-family="{SANS}" font-size="14.5" fill="{t["text"]}">{esc(f)}</text>')
         if pop:
-            s.append(f'<rect x="{x+tw-118}" y="{y0+20}" width="94" height="26" rx="13" fill="{t["gold"]}"/><text x="{x+tw-71}" y="{y0+37}" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="700" fill="#1A1405">POPULAR</text>')
+            s.append(f'<g><rect x="{x+tw-118}" y="{y0+20}" width="94" height="26" rx="13" fill="{t["gold"]}"><animate attributeName="opacity" values="1;0.75;1" dur="2.4s" repeatCount="indefinite"/></rect><text x="{x+tw-71}" y="{y0+37}" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="700" fill="#1A1405">POPULAR</text></g>')
         s.append('</g></g>')
     # steps
     sy=392
