@@ -22,8 +22,10 @@ def build_aboutme(t, name):
       "I am learning JavaScript from a 46-chapter Bengali book, and I practise in the open:",
       "142 live practice demos, every one of them open on your phone.",
     ]
+    s.append(f'<rect x="44" y="82" width="1112" height="30" rx="8" fill="{t["gold"]}" opacity="0.05"><animate attributeName="y" values="82;226;82" dur="11s" begin="2s" repeatCount="indefinite"/></rect>')
     for k,ln in enumerate(lines):
         s.append(f'<g opacity="0">{rise(0.4+k*0.22,10,0.55)}<text x="56" y="{104+k*36}" font-family="{SANS}" font-size="19" fill="{t["text"]}">{esc(ln)}</text></g>')
+    s.append(f'<rect x="56" y="112" width="0" height="2.5" rx="1.25" fill="url(#goldg)"><animate attributeName="width" values="0;560" dur="1.4s" begin="1.2s" fill="freeze"/></rect>')
     facts=[("Dhaka · GMT+6",56),("HTML · CSS · JavaScript",268),("142 live demos",540),("Replies in a few hours",742)]
     for k,(txt,x) in enumerate(facts):
         w=30+len(txt)*8.8
@@ -99,7 +101,9 @@ def build_certified(t, name):
 <text x="{px+pw/2}" y="{py+112}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{t['muted']}">awarded to</text>
 <text x="{px+pw/2}" y="{py+142}" text-anchor="middle" font-family="{SANS}" font-size="22" font-weight="700" fill="{t['text']}">Sajid Mohammed</text>
 <text x="{px+pw/2}" y="{py+172}" text-anchor="middle" font-family="{SANS}" font-size="16.5" fill="{t['text']}">Digital Drawing with Photoshop</text>
-<text x="{px+pw/2}" y="{py+204}" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['faint']}">6 June 2026 · name as printed on the certificate</text></g>''')
+<text x="{px+pw/2}" y="{py+204}" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['faint']}">6 June 2026 · name as printed on the certificate</text>
+<defs><clipPath id="certclip"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="14"/></clipPath></defs>
+<g clip-path="url(#certclip)"><rect x="{px-160}" y="{py}" width="120" height="{ph}" fill="#FFFFFF" opacity="0.06" transform="skewX(-14)"><animate attributeName="x" values="{px-160};{px+pw+40}" dur="7s" begin="2s" repeatCount="indefinite"/></rect></g></g>''')
     # gold seal with ribbon
     sx,sy=px+pw+110,py+95
     s.append(f'''<g opacity="0">{rise(0.9,12,0.6)}

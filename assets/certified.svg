@@ -32,7 +32,9 @@
 <text x="500.0" y="186" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#93A5C4">awarded to</text>
 <text x="500.0" y="216" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9EFF8">Sajid Mohammed</text>
 <text x="500.0" y="246" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" fill="#E9EFF8">Digital Drawing with Photoshop</text>
-<text x="500.0" y="278" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#7E93B5">6 June 2026 · name as printed on the certificate</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.9s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.6s" begin="0.9s" fill="freeze"/>
+<text x="500.0" y="278" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#7E93B5">6 June 2026 · name as printed on the certificate</text>
+<defs><clipPath id="certclip"><rect x="120" y="74" width="760" height="226" rx="14"/></clipPath></defs>
+<g clip-path="url(#certclip)"><rect x="-40" y="74" width="120" height="226" fill="#FFFFFF" opacity="0.06" transform="skewX(-14)"><animate attributeName="x" values="-40;920" dur="7s" begin="2s" repeatCount="indefinite"/></rect></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.9s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.6s" begin="0.9s" fill="freeze"/>
 <path d="M976 203 l-10 44 l18 -12 l12 16 l6 -46 z" fill="#FF8A3D"/>
 <path d="M1004 203 l10 44 l-18 -12 l-12 16 l-6 -46 z" fill="#F5C542"/>
 <circle cx="990" cy="169" r="46" fill="url(#goldg)"/>
