@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/hero-gold.svg" alt="Sajid Mahmud — front-end web designer" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero.svg" alt="Sajid Mahmud — front-end web designer, Dhaka" width="100%">
+</picture>
 
 [![Fiverr](https://img.shields.io/badge/FIVERR-HIRE%20ME-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sajidmahmud24k)
 [![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7)
@@ -8,24 +12,99 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajid-mahmud-frontend/)
 [![Contra](https://img.shields.io/badge/CONTRA-HIRE%20ME-111111?style=for-the-badge)](https://contra.com/sajidmahmud)
 [![PeoplePerHour](https://img.shields.io/badge/PEOPLEPERHOUR-HIRE%20ME-f77d0a?style=for-the-badge)](https://pph.me/sajidmahmud24k)
+[![Live demos](https://img.shields.io/badge/LIVE%20DEMOS-142-F5C542?style=for-the-badge&logo=githubpages&logoColor=black)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-<img src="assets/about.svg" alt="About — git log" width="100%"/>
+<img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=Profile%20views&color=F5C542&style=flat-square" alt="Profile views">
 
-<img src="assets/stack-gold.svg" alt="Stack" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+  <img src="assets/about.svg" alt="About — git log" width="100%">
+</picture>
 
-<img src="assets/stats.svg" alt="Stats" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack.svg" alt="Stack — HTML5, CSS3, JavaScript and tools" width="100%">
+</picture>
 
-<img src="assets/projects.svg" alt="Projects" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img src="assets/stats.svg" alt="Stats — 142 live demos, 7 repos, languages" width="100%">
+</picture>
+
+### 📊 GitHub activity — updates itself every day
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=0B1428&title_color=F5C542&icon_color=F5C542&text_color=E9EFF8&ring_color=F5C542">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=FFF7E0&title_color=B8860B&icon_color=B8860B&text_color=1E2A3A&ring_color=B8860B">
+  <img src="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=0B1428&title_color=F5C542&icon_color=F5C542&text_color=E9EFF8&ring_color=F5C542" alt="GitHub stats" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=0B1428&title_color=F5C542&text_color=E9EFF8">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=FFF7E0&title_color=B8860B&text_color=1E2A3A">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=0B1428&title_color=F5C542&text_color=E9EFF8" alt="Top languages" width="49%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=0B1428&ring=F5C542&fire=FF8A3D&currStreakLabel=F5C542&sideLabels=E9EFF8&currStreakNum=E9EFF8&sideNums=E9EFF8&dates=93A5C4">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=FFF7E0&ring=B8860B&fire=E06A12&currStreakLabel=B8860B&sideLabels=1E2A3A&currStreakNum=1E2A3A&sideNums=1E2A3A&dates=5C6B80">
+  <img src="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=0B1428&ring=F5C542&fire=FF8A3D&currStreakLabel=F5C542&sideLabels=E9EFF8&currStreakNum=E9EFF8&sideNums=E9EFF8&dates=93A5C4" alt="Contribution streak" width="70%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sajidmahmud24k-ai&bg_color=0B1428&color=E9EFF8&line=F5C542&point=FF8A3D&area=true&hide_border=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sajidmahmud24k-ai&bg_color=FFF7E0&color=1E2A3A&line=B8860B&point=E06A12&area=true&hide_border=true">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sajidmahmud24k-ai&bg_color=0B1428&color=E9EFF8&line=F5C542&point=FF8A3D&area=true&hide_border=true" alt="Contribution activity graph" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sajidmahmud24k-ai/sajidmahmud24k-ai/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sajidmahmud24k-ai/sajidmahmud24k-ai/output/snake.svg">
+  <img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/sajidmahmud24k-ai/output/snake.svg" alt="Contribution snake eating my contribution squares" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/milestones.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/milestones-light.svg">
+  <img src="assets/milestones.svg" alt="Milestones — 142 demos, 7 repos, 4 gigs, 46 JS chapters" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+  <img src="assets/projects.svg" alt="Pinned projects" width="100%">
+</picture>
 
 ### 🎨 Featured work
 
-| Bug Fix Case Study | Nova Studio Agency |
-|---|---|
-| [![Bug Fix Case Study](https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/bug-fix-case-study-desktop.png)](https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/) | [![Nova Studio Agency](https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/agency-landing-desktop.png)](https://sajidmahmud24k-ai.github.io/portfolio-demos/agency-landing/) |
-
-| Dhaka Adda Café | Dola Fashion |
-|---|---|
-| [![Dhaka Adda Café](https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/dhaka-adda-cafe-desktop.png)](https://sajidmahmud24k-ai.github.io/portfolio-demos/dhaka-adda-cafe/) | [![Dola Fashion](https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/dola-fashion-desktop.png)](https://sajidmahmud24k-ai.github.io/dola-fashion-website/) |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/bug-fix-case-study-desktop.png" alt="Bug Fix Case Study" width="100%"></a><br>
+      <b><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/">Bug Fix Case Study</a></b><br>
+      Drag the slider — before / after a mobile layout fix
+    </td>
+    <td align="center" width="50%">
+      <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/agency-landing/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/agency-landing-desktop.png" alt="Nova Studio Agency" width="100%"></a><br>
+      <b><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/agency-landing/">Nova Studio Agency</a></b><br>
+      Responsive agency landing page
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/dhaka-adda-cafe/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/dhaka-adda-cafe-desktop.png" alt="Dhaka Adda Café" width="100%"></a><br>
+      <b><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/dhaka-adda-cafe/">Dhaka Adda Café</a></b><br>
+      Café landing page with menu and booking
+    </td>
+    <td align="center" width="50%">
+      <a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/dola-fashion-desktop.png" alt="Dola Fashion" width="100%"></a><br>
+      <b><a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/">Dola Fashion</a></b><br>
+      Tailoring site — home measurement booking, price builder
+    </td>
+  </tr>
+</table>
 
 **[→ All 142 live demos](https://github.com/sajidmahmud24k-ai/portfolio-demos)**
 
@@ -34,28 +113,34 @@
 | Service | From |
 |---|---|
 | HTML/CSS bug & layout fix | $15 |
+| Fix a broken mobile menu | $10 |
 | Small website edits | $5 |
 | Responsive landing page | $20 |
 | Portfolio page | $15 |
 
 Everything shown here is my own practice work — practice concepts, not client work. Front-end only: no backend, database, login or payment work.
 
-<img src="assets/footer.svg" alt="git push origin main" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer.svg" alt="git push origin main" width="100%">
+</picture>
 
 </div>
-
 
 ## What I fix
 
 - Broken mobile layouts, overlapping text, spacing and alignment problems
 - CSS bugs: wrong colors, broken buttons, sections that do not fit the screen
 - Pages that look fine on desktop but break on phones and tablets
+- Broken mobile menus, accordions and FAQ sections
 
 ## What I build
 
 - Responsive landing pages for cafés, restaurants and small businesses
 - Small website edits and new sections
 - Simple portfolio pages
+- Coming-soon pages with countdown timers
 
 ## How I work
 
@@ -68,8 +153,10 @@ Everything shown here is my own practice work — practice concepts, not client 
 
 - Fiverr: https://www.fiverr.com/sajidmahmud24k
 - Upwork: https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7
+- Freelancer: https://www.freelancer.com/u/sajidmahmud24k
 - LinkedIn: https://www.linkedin.com/in/sajid-mahmud-frontend/
 - Contra: https://contra.com/sajidmahmud
+- PeoplePerHour: https://pph.me/sajidmahmud24k
 - 142 live demos: https://sajidmahmud24k-ai.github.io/portfolio-demos/
 
 Dhaka, Bangladesh (GMT+6). I reply within a few hours.

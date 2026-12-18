@@ -1,0 +1,67 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#070D1F"/><stop offset="0.55" stop-color="#0D1730"/><stop offset="1" stop-color="#0A0F22"/>
+</linearGradient>
+<linearGradient id="goldg" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FF8A3D"/><stop offset="0.5" stop-color="#F5C542"/><stop offset="1" stop-color="#FFD970"/>
+</linearGradient>
+<clipPath id="cardclip"><rect width="1200" height="320" rx="18"/></clipPath>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#cardclip)">
+<circle cx="1056" cy="6" r="192" fill="#F5C542" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="36" cy="320" r="156" fill="#F5C542" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#22345E" stroke-width="1.5"/><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#F5C542"/><text x="56" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#F5C542">milestones</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.6s" begin="0.4s" fill="freeze"/>
+<g transform="translate(180,150) scale(1.05)">
+<clipPath id="cup180"><path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z"/></clipPath>
+<path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z" fill="url(#goldg)"/>
+<path d="M-34 -38 c-20 -2 -26 20 -6 28" fill="none" stroke="#F5C542" stroke-width="6"/>
+<path d="M34 -38 c20 -2 26 20 6 28" fill="none" stroke="#F5C542" stroke-width="6"/>
+<rect x="-6" y="14" width="12" height="16" fill="#F5C542"/>
+<rect x="-22" y="30" width="44" height="9" rx="3" fill="#F5C542"/>
+<path d="M0 -34 l5 10 11 1.6 -8 7.8 1.9 11 -9.9 -5.2 -9.9 5.2 1.9 -11 -8 -7.8 11 -1.6 z" fill="#0B1428"/>
+<g clip-path="url(#cup180)"><rect x="-40" y="-50" width="14" height="92" fill="#FFFFFF" opacity="0.22" transform="rotate(18)"><animateTransform attributeName="transform" type="translate" values="-30 0;90 0" dur="2.6s" begin="1.2000000000000002s" repeatCount="indefinite"/></rect></g>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.5s" begin="0.7s" fill="freeze"/>
+<text x="180" y="238" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" font-weight="700" fill="#F5C542">142</text>
+<text x="180" y="264" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#E9EFF8">Live Demos</text>
+<text x="180" y="288" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5C4">all open on your phone</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.62s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.6s" begin="0.62s" fill="freeze"/>
+<g transform="translate(460,150) scale(1.05)">
+<clipPath id="cup460"><path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z"/></clipPath>
+<path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z" fill="url(#goldg)"/>
+<path d="M-34 -38 c-20 -2 -26 20 -6 28" fill="none" stroke="#F5C542" stroke-width="6"/>
+<path d="M34 -38 c20 -2 26 20 6 28" fill="none" stroke="#F5C542" stroke-width="6"/>
+<rect x="-6" y="14" width="12" height="16" fill="#F5C542"/>
+<rect x="-22" y="30" width="44" height="9" rx="3" fill="#F5C542"/>
+<path d="M0 -34 l5 10 11 1.6 -8 7.8 1.9 11 -9.9 -5.2 -9.9 5.2 1.9 -11 -8 -7.8 11 -1.6 z" fill="#0B1428"/>
+<g clip-path="url(#cup460)"><rect x="-40" y="-50" width="14" height="92" fill="#FFFFFF" opacity="0.22" transform="rotate(18)"><animateTransform attributeName="transform" type="translate" values="-30 0;90 0" dur="2.6s" begin="1.42s" repeatCount="indefinite"/></rect></g>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.9199999999999999s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.5s" begin="0.9199999999999999s" fill="freeze"/>
+<text x="460" y="238" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" font-weight="700" fill="#F5C542">7</text>
+<text x="460" y="264" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#E9EFF8">Public Repos</text>
+<text x="460" y="288" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5C4">code you can read</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.8400000000000001s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.6s" begin="0.8400000000000001s" fill="freeze"/>
+<g transform="translate(740,150) scale(1.05)">
+<clipPath id="cup740"><path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z"/></clipPath>
+<path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z" fill="url(#goldg)"/>
+<path d="M-34 -38 c-20 -2 -26 20 -6 28" fill="none" stroke="#F5C542" stroke-width="6"/>
+<path d="M34 -38 c20 -2 26 20 6 28" fill="none" stroke="#F5C542" stroke-width="6"/>
+<rect x="-6" y="14" width="12" height="16" fill="#F5C542"/>
+<rect x="-22" y="30" width="44" height="9" rx="3" fill="#F5C542"/>
+<path d="M0 -34 l5 10 11 1.6 -8 7.8 1.9 11 -9.9 -5.2 -9.9 5.2 1.9 -11 -8 -7.8 11 -1.6 z" fill="#0B1428"/>
+<g clip-path="url(#cup740)"><rect x="-40" y="-50" width="14" height="92" fill="#FFFFFF" opacity="0.22" transform="rotate(18)"><animateTransform attributeName="transform" type="translate" values="-30 0;90 0" dur="2.6s" begin="1.6400000000000001s" repeatCount="indefinite"/></rect></g>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.14s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.5s" begin="1.14s" fill="freeze"/>
+<text x="740" y="238" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" font-weight="700" fill="#F5C542">4</text>
+<text x="740" y="264" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#E9EFF8">Fiverr Gigs</text>
+<text x="740" y="288" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5C4">fixes · landing · portfolio</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.06s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.6s" begin="1.06s" fill="freeze"/>
+<g transform="translate(1020,150) scale(1.05)">
+<clipPath id="cup1020"><path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z"/></clipPath>
+<path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z" fill="url(#goldg)"/>
+<path d="M-34 -38 c-20 -2 -26 20 -6 28" fill="none" stroke="#F5C542" stroke-width="6"/>
+<path d="M34 -38 c20 -2 26 20 6 28" fill="none" stroke="#F5C542" stroke-width="6"/>
+<rect x="-6" y="14" width="12" height="16" fill="#F5C542"/>
+<rect x="-22" y="30" width="44" height="9" rx="3" fill="#F5C542"/>
+<path d="M0 -34 l5 10 11 1.6 -8 7.8 1.9 11 -9.9 -5.2 -9.9 5.2 1.9 -11 -8 -7.8 11 -1.6 z" fill="#0B1428"/>
+<g clip-path="url(#cup1020)"><rect x="-40" y="-50" width="14" height="92" fill="#FFFFFF" opacity="0.22" transform="rotate(18)"><animateTransform attributeName="transform" type="translate" values="-30 0;90 0" dur="2.6s" begin="1.86s" repeatCount="indefinite"/></rect></g>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.3599999999999999s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.5s" begin="1.3599999999999999s" fill="freeze"/>
+<text x="1020" y="238" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" font-weight="700" fill="#F5C542">46</text>
+<text x="1020" y="264" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#E9EFF8">JS Chapters</text>
+<text x="1020" y="288" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5C4">learning, chapter by chapter</text></g></svg>
