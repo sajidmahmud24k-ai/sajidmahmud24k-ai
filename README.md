@@ -6,13 +6,41 @@
   <img src="assets/hero.svg" alt="Sajid Mahmud — front-end web designer, Dhaka" width="100%">
 </picture>
 
-[![Fiverr](https://img.shields.io/badge/FIVERR-HIRE%20ME-0F1B33?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sajidmahmud24k)
-[![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-0F1B33?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7)
-[![Freelancer](https://img.shields.io/badge/FREELANCER-HIRE%20ME-0F1B33?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/sajidmahmud24k)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0F1B33?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajid-mahmud-frontend/)
-[![Contra](https://img.shields.io/badge/CONTRA-HIRE%20ME-0F1B33?style=for-the-badge)](https://contra.com/sajidmahmud)
-[![PeoplePerHour](https://img.shields.io/badge/PEOPLEPERHOUR-HIRE%20ME-0F1B33?style=for-the-badge)](https://pph.me/sajidmahmud24k)
-[![Live demos](https://img.shields.io/badge/LIVE%20DEMOS-142-F5C542?style=for-the-badge&logo=githubpages&logoColor=black)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
+<a href="https://www.fiverr.com/sajidmahmud24k"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-fiverr.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badge-fiverr-light.svg">
+  <img src="assets/badge-fiverr.svg" alt="Fiverr — hire me" width="380">
+</picture></a>
+<a href="https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-upwork.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badge-upwork-light.svg">
+  <img src="assets/badge-upwork.svg" alt="Upwork — hire me" width="380">
+</picture></a>
+<a href="https://www.freelancer.com/u/sajidmahmud24k"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-freelancer.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badge-freelancer-light.svg">
+  <img src="assets/badge-freelancer.svg" alt="Freelancer — hire me" width="380">
+</picture></a>
+<a href="https://www.linkedin.com/in/sajid-mahmud-frontend/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badge-linkedin-light.svg">
+  <img src="assets/badge-linkedin.svg" alt="LinkedIn — connect" width="380">
+</picture></a>
+<a href="https://contra.com/sajidmahmud"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-contra.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badge-contra-light.svg">
+  <img src="assets/badge-contra.svg" alt="Contra — hire me" width="380">
+</picture></a>
+<a href="https://pph.me/sajidmahmud24k"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-peopleperhour.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badge-peopleperhour-light.svg">
+  <img src="assets/badge-peopleperhour.svg" alt="PeoplePerHour — hire me" width="380">
+</picture></a>
+<a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-demos.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badge-demos-light.svg">
+  <img src="assets/badge-demos.svg" alt="142 live demos" width="380">
+</picture></a>
 <img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=PROFILE%20VIEWS&color=F5C542&style=for-the-badge" alt="Profile views">
 
 **আমি সাজিদ মাহমুদ — ঢাকার ওয়েব ডিজাইনার। ভাঙা মোবাইল লেআউট আর CSS বাগ ঠিক করি, রেসপন্সিভ ল্যান্ডিং পেজ বানাই।**
