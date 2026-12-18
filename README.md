@@ -55,7 +55,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
-  <img src="assets/streak.svg" alt="Contribution squares — 310 total, current streak 4, longest 7" width="100%">
+  <img src="assets/streak.svg" alt="Contribution squares — 311 total, current streak 4, longest 7" width="100%">
 </picture>
 
 ### 📊 GitHub activity — updates itself every day
