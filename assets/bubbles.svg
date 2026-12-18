@@ -1,0 +1,67 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#070D1F"/><stop offset="0.55" stop-color="#0D1730"/><stop offset="1" stop-color="#0A0F22"/>
+</linearGradient>
+<linearGradient id="goldg" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FF8A3D"/><stop offset="0.5" stop-color="#F5C542"/><stop offset="1" stop-color="#FFD970"/>
+</linearGradient>
+<clipPath id="cardclip"><rect width="1200" height="400" rx="18"/></clipPath>
+</defs>
+<rect width="1200" height="400" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#cardclip)">
+<circle cx="1056" cy="8" r="192" fill="#F5C542" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="36" cy="400" r="156" fill="#F5C542" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="1" y="1" width="1198" height="398" rx="18" fill="none" stroke="#22345E" stroke-width="1.5"/>
+<g stroke="#F5C542" stroke-width="2.5" fill="none" opacity="0.85">
+<path d="M14 40 V22 Q14 14 22 14 H40"/><path d="M1160 14 H1178 Q1186 14 1186 22 V40"/>
+<path d="M1186 360 V378 Q1186 386 1178 386 H1160"/><path d="M40 386 H22 Q14 386 14 378 V360"/>
+</g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#F5C542"/><text x="56" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#F5C542">languages  bubble view</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.4s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="3.2s" begin="0.40s" repeatCount="indefinite"/>
+<circle cx="300" cy="205" r="94" fill="#E34F26" opacity="0.20"/>
+<circle cx="300" cy="205" r="94" fill="none" stroke="#E34F26" stroke-width="2.5"/>
+<circle cx="270" cy="171" r="13" fill="#FFFFFF" opacity="0.35"/>
+<text x="300" y="207" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#E9EFF8">HTML</text>
+<text x="300" y="227" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#E9EFF8">59%</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.56s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.56s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="2.7s" begin="0.56s" repeatCount="indefinite"/>
+<circle cx="545" cy="165" r="66" fill="#E8C51C" opacity="0.20"/>
+<circle cx="545" cy="165" r="66" fill="none" stroke="#E8C51C" stroke-width="2.5"/>
+<circle cx="524" cy="141" r="9" fill="#FFFFFF" opacity="0.35"/>
+<text x="545" y="167" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#E9EFF8">JavaScript</text>
+<text x="545" y="187" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#E9EFF8">29%</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.72s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.72s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="3.6s" begin="0.72s" repeatCount="indefinite"/>
+<circle cx="690" cy="255" r="48" fill="#1572B6" opacity="0.20"/>
+<circle cx="690" cy="255" r="48" fill="none" stroke="#1572B6" stroke-width="2.5"/>
+<circle cx="675" cy="238" r="7" fill="#FFFFFF" opacity="0.35"/>
+<text x="690" y="257" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E9EFF8">CSS</text>
+<text x="690" y="277" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#E9EFF8">12%</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.88s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.88s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="3.0s" begin="0.88s" repeatCount="indefinite"/>
+<circle cx="815" cy="150" r="36" fill="#2FA8E0" opacity="0.20"/>
+<circle cx="815" cy="150" r="36" fill="none" stroke="#2FA8E0" stroke-width="2.5"/>
+<circle cx="803" cy="137" r="5" fill="#FFFFFF" opacity="0.35"/>
+<text x="815" y="155" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E9EFF8">VS Code</text>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.04s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="1.04s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="2.5s" begin="1.04s" repeatCount="indefinite"/>
+<circle cx="905" cy="245" r="32" fill="#F05033" opacity="0.20"/>
+<circle cx="905" cy="245" r="32" fill="none" stroke="#F05033" stroke-width="2.5"/>
+<circle cx="895" cy="233" r="4" fill="#FFFFFF" opacity="0.35"/>
+<text x="905" y="250" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E9EFF8">Git</text>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.2000000000000002s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="1.2000000000000002s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="3.4s" begin="1.20s" repeatCount="indefinite"/>
+<circle cx="995" cy="150" r="30" fill="#31A8FF" opacity="0.20"/>
+<circle cx="995" cy="150" r="30" fill="none" stroke="#31A8FF" stroke-width="2.5"/>
+<circle cx="985" cy="139" r="4" fill="#FFFFFF" opacity="0.35"/>
+<text x="995" y="155" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E9EFF8">Ps</text>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.3599999999999999s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="1.3599999999999999s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="2.9s" begin="1.36s" repeatCount="indefinite"/>
+<circle cx="1075" cy="250" r="28" fill="#3FB950" opacity="0.20"/>
+<circle cx="1075" cy="250" r="28" fill="none" stroke="#3FB950" stroke-width="2.5"/>
+<circle cx="1066" cy="240" r="4" fill="#FFFFFF" opacity="0.35"/>
+<text x="1075" y="255" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E9EFF8">DevTools</text>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.52s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="1.52s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="3.1s" begin="1.52s" repeatCount="indefinite"/>
+<circle cx="1120" cy="140" r="24" fill="#FF8A3D" opacity="0.20"/>
+<circle cx="1120" cy="140" r="24" fill="none" stroke="#FF8A3D" stroke-width="2.5"/>
+<circle cx="1112" cy="131" r="4" fill="#FFFFFF" opacity="0.35"/>
+<text x="1120" y="145" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E9EFF8">RWD</text>
+</g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.5s" begin="2.2s" fill="freeze"/><text x="36" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5E7194">bubble size = share of code in my repos · tools I use every day</text></g></svg>

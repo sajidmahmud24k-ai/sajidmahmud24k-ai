@@ -17,6 +17,12 @@
 <img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=Profile%20views&color=F5C542&style=flat-square" alt="Profile views">
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg">
+  <img src="assets/marquee.svg" alt="HTML · CSS · JavaScript · Responsive design · Bug fixes" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
   <img src="assets/about.svg" alt="About — git log" width="100%">
@@ -32,6 +38,18 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
   <img src="assets/stats.svg" alt="Stats — 142 live demos, 7 repos, languages" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bubbles.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/bubbles-light.svg">
+  <img src="assets/bubbles.svg" alt="Languages bubble view — HTML 59%, JavaScript 29%, CSS 12%" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img src="assets/streak.svg" alt="Contribution squares — 307 total, current streak 4, longest 7" width="100%">
 </picture>
 
 ### 📊 GitHub activity — updates itself every day
@@ -119,6 +137,12 @@
 | Portfolio page | $15 |
 
 Everything shown here is my own practice work — practice concepts, not client work. Front-end only: no backend, database, login or payment work.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/socials.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/socials-light.svg">
+  <img src="assets/socials.svg" alt="Find me everywhere — Fiverr, Upwork, Freelancer, LinkedIn, Contra, YouTube" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">

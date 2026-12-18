@@ -12,7 +12,11 @@
 <circle cx="1056" cy="9" r="192" fill="#F5C542" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
 <circle cx="36" cy="470" r="156" fill="#F5C542" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
 </g>
-<rect x="1" y="1" width="1198" height="468" rx="18" fill="none" stroke="#22345E" stroke-width="1.5"/><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#F5C542"/><text x="56" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#F5C542">projects  gh repo list --pinned</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.4s" fill="freeze"/>
+<rect x="1" y="1" width="1198" height="468" rx="18" fill="none" stroke="#22345E" stroke-width="1.5"/>
+<g stroke="#F5C542" stroke-width="2.5" fill="none" opacity="0.85">
+<path d="M14 40 V22 Q14 14 22 14 H40"/><path d="M1160 14 H1178 Q1186 14 1186 22 V40"/>
+<path d="M1186 430 V448 Q1186 456 1178 456 H1160"/><path d="M40 456 H22 Q14 456 14 448 V430"/>
+</g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#F5C542"/><text x="56" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#F5C542">projects  gh repo list --pinned</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.4s" fill="freeze"/>
 <rect x="36" y="72" width="552" height="168" rx="14" fill="#0F1B33" stroke="#22345E"/>
 <rect x="36" y="72" width="6" height="168" rx="3" fill="#E34F26"/>
 <text x="60" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#F5C542">portfolio-demos</text>
