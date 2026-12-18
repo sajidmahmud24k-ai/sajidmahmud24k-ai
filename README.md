@@ -6,17 +6,17 @@
   <img src="assets/hero.svg" alt="Sajid Mahmud — front-end web designer, Dhaka" width="100%">
 </picture>
 
-[![Fiverr](https://img.shields.io/badge/FIVERR-HIRE%20ME-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sajidmahmud24k)
-[![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7)
-[![Freelancer](https://img.shields.io/badge/FREELANCER-HIRE%20ME-29b2fe?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/sajidmahmud24k)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajid-mahmud-frontend/)
-[![Contra](https://img.shields.io/badge/CONTRA-HIRE%20ME-111111?style=for-the-badge)](https://contra.com/sajidmahmud)
-[![PeoplePerHour](https://img.shields.io/badge/PEOPLEPERHOUR-HIRE%20ME-f77d0a?style=for-the-badge)](https://pph.me/sajidmahmud24k)
+[![Fiverr](https://img.shields.io/badge/FIVERR-HIRE%20ME-0F1B33?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sajidmahmud24k)
+[![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-0F1B33?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7)
+[![Freelancer](https://img.shields.io/badge/FREELANCER-HIRE%20ME-0F1B33?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/sajidmahmud24k)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0F1B33?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajid-mahmud-frontend/)
+[![Contra](https://img.shields.io/badge/CONTRA-HIRE%20ME-0F1B33?style=for-the-badge)](https://contra.com/sajidmahmud)
+[![PeoplePerHour](https://img.shields.io/badge/PEOPLEPERHOUR-HIRE%20ME-0F1B33?style=for-the-badge)](https://pph.me/sajidmahmud24k)
 [![Live demos](https://img.shields.io/badge/LIVE%20DEMOS-142-F5C542?style=for-the-badge&logo=githubpages&logoColor=black)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
+<img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=PROFILE%20VIEWS&color=F5C542&style=for-the-badge" alt="Profile views">
 
 **আমি সাজিদ মাহমুদ — ঢাকার ওয়েব ডিজাইনার। ভাঙা মোবাইল লেআউট আর CSS বাগ ঠিক করি, রেসপন্সিভ ল্যান্ডিং পেজ বানাই।**
 
-<img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=PROFILE%20VIEWS&color=F5C542&style=for-the-badge" alt="Profile views">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hud.svg">
@@ -72,25 +72,6 @@
   <img src="assets/heatmap.svg" alt="Year heatmap — last 12 months of contribution squares" width="100%">
 </picture>
 
-### GitHub activity — updates itself every day
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=0B1428&title_color=F5C542&icon_color=F5C542&text_color=E9EFF8&ring_color=F5C542">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=FFF7E0&title_color=8F6508&icon_color=8F6508&text_color=1E2A3A&ring_color=8F6508">
-  <img src="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=0B1428&title_color=F5C542&icon_color=F5C542&text_color=E9EFF8&ring_color=F5C542" alt="GitHub stats" width="49%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=0B1428&title_color=F5C542&text_color=E9EFF8">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=FFF7E0&title_color=8F6508&text_color=1E2A3A">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajidmahmud24k-ai&layout=compact&hide_border=true&bg_color=0B1428&title_color=F5C542&text_color=E9EFF8" alt="Top languages" width="49%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=0B1428&ring=F5C542&fire=FF8A3D&currStreakLabel=F5C542&sideLabels=E9EFF8&currStreakNum=E9EFF8&sideNums=E9EFF8&dates=93A5C4">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=FFF7E0&ring=8F6508&fire=E06A12&currStreakLabel=8F6508&sideLabels=1E2A3A&currStreakNum=1E2A3A&sideNums=1E2A3A&dates=5C6B80">
-  <img src="https://streak-stats.demolab.com?user=sajidmahmud24k-ai&hide_border=true&background=0B1428&ring=F5C542&fire=FF8A3D&currStreakLabel=F5C542&sideLabels=E9EFF8&currStreakNum=E9EFF8&sideNums=E9EFF8&dates=93A5C4" alt="Contribution streak" width="70%">
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
@@ -102,6 +83,8 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sajidmahmud24k-ai/sajidmahmud24k-ai/output/snake.svg">
   <img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/sajidmahmud24k-ai/output/snake.svg" alt="Contribution snake eating my contribution squares" width="100%">
 </picture>
+
+<sub>The snake eats my contribution squares and redraws itself every day.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/milestones.svg">
@@ -182,25 +165,33 @@
 
 Everything shown here is my own practice work — practice concepts, not client work. Front-end only: no backend, database, login or payment work.
 
+**What I fix:** broken mobile layouts and overlapping text · CSS bugs, wrong colors and broken buttons · pages that break on phones and tablets · broken mobile menus, accordions and FAQ sections.
+
+**What I build:** responsive landing pages for cafés, restaurants and small businesses · small website edits and new sections · simple portfolio pages · coming-soon pages with countdown timers.
+
 ### How it works
 
 1. **Send a screenshot or link** of the page that looks broken (phone + desktop if you can).
 2. **I confirm the exact scope and price first** — no surprises after we start.
-3. **I fix and test** on phone, tablet and desktop sizes.
+3. **I fix and test** on phone, tablet and desktop sizes, and send before/after screenshots.
 4. **You review the result** — revisions are included as listed on each gig.
 
 ### FAQ
 
 **Can you fix only the mobile view?**
+
 Yes — most of my fixes are mobile layout and menu problems. Send a phone screenshot and I will tell you the exact price first.
 
 **What do you need from me to start?**
+
 A screenshot or the page link, plus a short note on what looks wrong. I work with your existing HTML/CSS — no rebuild unless you ask.
 
 **Do you do backend, login or payment work?**
+
 No. I do front-end only: HTML, CSS and JavaScript layout, styling and small interactions.
 
 **How fast is delivery?**
+
 Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — the exact time is confirmed before we start.
 
 <picture>
@@ -212,37 +203,10 @@ Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — th
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/socials.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/socials-light.svg">
-  <img src="assets/socials.svg" alt="Find me everywhere — Fiverr, Upwork, Freelancer, LinkedIn, Contra, YouTube" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer.svg" alt="git push origin main" width="100%">
+  <img src="assets/socials.svg" alt="Find me everywhere — Fiverr, Upwork, Freelancer, LinkedIn, Contra, PeoplePerHour, YouTube" width="100%">
 </picture>
 
 </div>
-
-## What I fix
-
-- Broken mobile layouts, overlapping text, spacing and alignment problems
-- CSS bugs: wrong colors, broken buttons, sections that do not fit the screen
-- Pages that look fine on desktop but break on phones and tablets
-- Broken mobile menus, accordions and FAQ sections
-
-## What I build
-
-- Responsive landing pages for cafés, restaurants and small businesses
-- Small website edits and new sections
-- Simple portfolio pages
-- Coming-soon pages with countdown timers
-
-## How I work
-
-1. Send me your page link and describe the problem.
-2. I reply with the exact fix, price and turnaround before you pay anything.
-3. I fix it on a copy, check phone, tablet and desktop sizes, and send before/after screenshots.
-4. You get clean files and full ownership.
 
 ## Contact
 
@@ -252,8 +216,19 @@ Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — th
 - LinkedIn: https://www.linkedin.com/in/sajid-mahmud-frontend/
 - Contra: https://contra.com/sajidmahmud
 - PeoplePerHour: https://pph.me/sajidmahmud24k
+- YouTube: https://www.youtube.com/@sajidmahmud24k
 - 142 live demos: https://sajidmahmud24k-ai.github.io/portfolio-demos/
 
 Dhaka, Bangladesh (GMT+6). I reply within a few hours.
 
 <sub>The cards on this profile rebuild themselves every morning from my real GitHub numbers — contributions, streaks, languages, followers and stars stay current on their own.</sub>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer.svg" alt="git push origin main" width="100%">
+</picture>
+
+</div>
