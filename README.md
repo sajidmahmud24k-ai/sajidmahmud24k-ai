@@ -51,7 +51,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/donut.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/donut-light.svg">
-  <img src="assets/donut.svg" alt="Languages donut — HTML 59%, JavaScript 29%, CSS 12% code share, learning JavaScript" width="100%">
+  <img src="assets/donut.svg" alt="Languages donut — HTML, JavaScript, CSS and Python code share, learning JavaScript" width="100%">
 </picture>
 
 <picture>
