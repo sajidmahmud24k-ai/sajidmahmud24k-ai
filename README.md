@@ -58,7 +58,7 @@
   <img src="assets/streak.svg" alt="Contribution squares — 311 total, current streak 4, longest 7" width="100%">
 </picture>
 
-### 📊 GitHub activity — updates itself every day
+### GitHub activity — updates itself every day
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sajidmahmud24k-ai&show_icons=true&hide_border=true&bg_color=0B1428&title_color=F5C542&icon_color=F5C542&text_color=E9EFF8&ring_color=F5C542">
@@ -107,7 +107,7 @@
   <img src="assets/film.svg" alt="Demo reel — scrolling screenshots of live demos" width="100%">
 </picture>
 
-### 🎨 Featured work
+### Featured work
 
 <table>
   <tr>
@@ -144,7 +144,7 @@
   <img src="assets/work.svg" alt="Work with me — Fix $15, Landing $20, Portfolio $15" width="100%">
 </picture>
 
-### 💼 Services
+### Services
 
 | Service | From |
 |---|---|
@@ -155,6 +155,12 @@
 | Portfolio page | $15 |
 
 Everything shown here is my own practice work — practice concepts, not client work. Front-end only: no backend, database, login or payment work.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cta.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cta-light.svg">
+  <img src="assets/cta.svg" alt="Available for new projects — message me on Fiverr" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/socials.svg">
