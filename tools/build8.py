@@ -30,7 +30,7 @@ def badge(t, name, label, value, col, glyph, phase):
 </g>
 <rect x="1.5" y="1.5" width="{W-3}" height="{H-3}" rx="15" fill="none" stroke="{gold}" stroke-width="2" stroke-dasharray="120 760" opacity="0.75"><animate attributeName="stroke-dashoffset" values="0;-880" dur="6s" begin="{phase:.1f}s" repeatCount="indefinite"/></rect>
 <g transform="translate(38,34)"><circle r="17" fill="{col}" opacity="0.25"><animate attributeName="r" values="17;23;17" dur="2.6s" begin="{phase:.1f}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0;0.25" dur="2.6s" begin="{phase:.1f}s" repeatCount="indefinite"/></circle>
-<rect x="-16" y="-16" width="32" height="32" rx="9" fill="{col}"/><text y="6" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="#FFFFFF">{esc(glyph)}</text></g>
+<rect x="-16" y="-16" width="32" height="32" rx="9" fill="{col}"/><text y="6" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="#FFFFFF">{esc(glyph)}</text><circle cx="14" cy="-14" r="4.5" fill="#3FB950" stroke="{pill}" stroke-width="1.6"><animate attributeName="opacity" values="1;0.45;1" dur="2.2s" begin="{phase:.1f}s" repeatCount="indefinite"/></circle></g>
 <text x="68" y="41" font-family="{SANS}" font-size="17" font-weight="700" letter-spacing="1.5" fill="{txt}">{esc(label)}</text>
 <rect x="{W-118}" y="14" width="104" height="40" rx="20" fill="{gold}"/>
 <text x="{W-72}" y="40" text-anchor="middle" font-family="{MONO}" font-size="14.5" font-weight="700" fill="#1A1405">{esc(value)}</text>

@@ -23,6 +23,9 @@ def build_streak(t, name):
             if lv>0:
                 shim=f'<animate attributeName="opacity" values="1;0.78;1" dur="4.2s" begin="{b+2+wi*0.06:.2f}s" repeatCount="indefinite"/>'
             s.append(f'<rect x="{gx+wi*cs:.1f}" y="{gy+di*cs:.1f}" width="14" height="14" rx="3" fill="{t["shades"][lv]}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="{b:.2f}s" fill="freeze"/>{shim}</rect>')
+    import datetime as _d2
+    _tdi=(_d2.date.today().weekday()+1)%7; _twi=len(xs)-1
+    s.append(f'<rect x="{gx+_twi*cs-2.5:.1f}" y="{gy+_tdi*cs-2.5:.1f}" width="19" height="19" rx="5" fill="none" stroke="{t["gold2"]}" stroke-width="2"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></rect>')
     s.append(f'<text x="{gx+50*cs+7:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Nov 29</text>')
     s.append(f'<text x="{gx+53*cs:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Dec 18</text>')
     for di,lab in [(0,"Sun"),(3,"Wed"),(6,"Sat")]:

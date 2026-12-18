@@ -8,11 +8,12 @@ from build import THEMES, bg, rise, fade, esc, MONO, SANS, OUT, FONT
 CYAN="#22D3EE"; PINK="#F472B6"
 
 def brackets(x,y,w,h,col,s=22):
-    return (f'<g stroke="{col}" stroke-width="2.5" fill="none">'
-            f'<path d="M{x} {y+s} V{y+6} Q{x} {y} {x+6} {y} H{x+s}"/>'
-            f'<path d="M{x+w-s} {y} H{x+w-6} Q{x+w} {y} {x+w} {y+6} V{y+s}"/>'
-            f'<path d="M{x+w} {y+h-s} V{y+h-6} Q{x+w} {y+h} {x+w-6} {y+h} H{x+w-s}"/>'
-            f'<path d="M{x+s} {y+h} H{x+6} Q{x} {y+h} {x} {y+h-6} V{y+h-s}"/></g>')
+    _dash=f'<animate attributeName="stroke-dashoffset" values="0;-120" dur="5s" repeatCount="indefinite"/>' 
+    return (f'<g stroke="{col}" stroke-width="2.5" fill="none" stroke-dasharray="11 7">'
+            f'<path d="M{x} {y+s} V{y+6} Q{x} {y} {x+6} {y} H{x+s}">{_dash}</path>'
+            f'<path d="M{x+w-s} {y} H{x+w-6} Q{x+w} {y} {x+w} {y+6} V{y+s}">{_dash}</path>'
+            f'<path d="M{x+w} {y+h-s} V{y+h-6} Q{x+w} {y+h} {x+w-6} {y+h} H{x+w-s}">{_dash}</path>'
+            f'<path d="M{x+s} {y+h} H{x+6} Q{x} {y+h} {x} {y+h-6} V{y+h-s}">{_dash}</path></g>')
 
 def label_pill(x,y,text,col,t):
     w=18+len(text)*7.6

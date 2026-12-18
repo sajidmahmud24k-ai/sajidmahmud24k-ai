@@ -387,7 +387,7 @@ def build_stats(t, name):
         wdt=bw*val/51.0
         s.append(f'''<g opacity="0">{rise(b,8,0.5)}
 <text x="{x0}" y="{y+4}" font-family="{MONO}" font-size="14.5" fill="{t['text']}">{esc(label)}</text>
-<text x="{x0+bw}" y="{y+4}" text-anchor="end" font-family="{MONO}" font-size="14.5" font-weight="700" fill="{t['gold']}">{val}</text>
+<text x="{x0+bw}" y="{y+4}" text-anchor="end" font-family="{MONO}" font-size="14.5" font-weight="700" fill="{t['gold']}">{val} · {round(val/total*100)}%</text>
 <rect x="{x0}" y="{y+12}" width="{bw}" height="14" rx="7" fill="{t['bar_track']}"/>
 <rect x="{x0}" y="{y+12}" width="0" height="14" rx="7" fill="{col}"><animate attributeName="width" values="0;{wdt:.0f}" dur="1.1s" begin="{b+0.15:.2f}s" fill="freeze"/></rect></g>''')
     s.append(f'<g clip-path="url(#catclip)"><rect x="{x0-160}" y="{y0-10}" width="140" height="290" fill="url(#catshine)" transform="skewX(-12)"><animate attributeName="x" values="{x0-160};{x0+bw+40}" dur="7s" begin="2.8s" repeatCount="indefinite"/></rect></g>')
@@ -443,6 +443,7 @@ def build_milestones(t, name):
         for q in range(5):
             fill = "url(#goldg)" if q < lvl else t["bar_track"]
             segs += f'<rect x="{cx-52+q*22}" y="296" width="17" height="9" rx="4.5" fill="{fill}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="{1.1+k*0.22+q*0.12:.2f}s" fill="freeze"/></rect>'
+        segs += f'<defs><clipPath id="lvlclip{k}"><rect x="{cx-52}" y="296" width="{lvl*22-5}" height="9" rx="4.5"/></clipPath></defs><g clip-path="url(#lvlclip{k})"><rect x="{cx-80}" y="296" width="26" height="9" fill="#FFFFFF" opacity="0.35" transform="skewX(-16)"><animate attributeName="x" values="{cx-80};{cx+60}" dur="3.4s" begin="{2.2+k*0.5:.1f}s" repeatCount="indefinite"/></rect></g>'
         s.append(f'''<g opacity="0">{rise(0.7+k*0.22,10,0.5)}
 <text x="{cx}" y="238" text-anchor="middle" font-family="{MONO}" font-size="27" font-weight="700" fill="url(#goldg)">{num}</text>
 <rect x="{cx-22}" y="246" width="0" height="2.5" rx="1.25" fill="url(#goldg)"><animate attributeName="width" values="0;44" dur="0.9s" begin="{0.9+k*0.22:.2f}s" fill="freeze"/></rect>
@@ -528,7 +529,7 @@ def build_footer(t, name):
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(f'''<defs><clipPath id="fclip1"><rect x="36" y="38" width="0" height="28"><animate attributeName="width" values="0;300" dur="1.1s" begin="0.3s" fill="freeze"/></rect></clipPath>
 <clipPath id="fclip2"><rect x="36" y="74" width="0" height="24"><animate attributeName="width" values="0;900" dur="1.8s" begin="1.5s" fill="freeze"/></rect></clipPath></defs>
-<g clip-path="url(#fclip1)"><text x="36" y="58" font-family="{MONO}" font-size="19" fill="{t['text']}">$ git push origin main</text></g>
+<g clip-path="url(#fclip1)"><text x="36" y="58" font-family="{MONO}" font-size="19" fill="{t['text']}">$ git push origin main</text></g><rect x="302" y="42" width="10" height="20" fill="{t['gold']}" opacity="0"><animate attributeName="opacity" values="0;0;1;0;1;0" keyTimes="0;0.08;0.1;0.55;0.6;1" dur="2.2s" repeatCount="indefinite"/></rect>
 <rect x="36" y="42" width="10" height="20" fill="{t['gold']}"><animate attributeName="x" values="36;326" dur="1.1s" begin="0.3s" fill="freeze"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;0.9;1" dur="1.4s" begin="0.3s" fill="freeze"/></rect>
 <g clip-path="url(#fclip2)"><text x="36" y="92" font-family="{MONO}" font-size="15" fill="{t['muted']}">Writing objects: 100% — thanks for stopping by. Let's build something clean &amp; fast.</text></g>
 <rect x="36" y="76" width="9" height="18" fill="{t['gold']}"><animate attributeName="x" values="36;896" dur="1.8s" begin="1.5s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="0.9s" begin="3.4s" repeatCount="indefinite"/></rect>''')

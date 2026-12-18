@@ -44,7 +44,8 @@ def build_film(t, name):
 {holes}
 <defs><clipPath id="filmclip"><rect x="24" y="{y-26}" width="{W-48}" height="{fh+52}" rx="14"/></clipPath></defs>
 <g clip-path="url(#filmclip)"><g><animateTransform attributeName="transform" type="translate" values="0 0;-{seg} 0" dur="46s" repeatCount="indefinite"/>{row(30)}{row(30+seg)}</g></g></g>''')
-    s.append(f'<g opacity="0">{rise(1.0,8,0.5)}<text x="48" y="{H-16}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">real screenshots from my demos · every one opens live on your phone</text></g>')
+    s.append(f'''<g opacity="0">{rise(1.0,8,0.5)}<text x="48" y="{H-16}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">real screenshots from my demos · every one opens live on your phone</text></g>
+<g opacity="0">{rise(1.2,8,0.5)}<circle cx="1132" cy="{H-26}" r="15" fill="none" stroke="{t['gold']}" stroke-width="2"><animate attributeName="r" values="15;22" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="1132" cy="{H-26}" r="14" fill="url(#goldg)"/><path d="M1128 {H-32} l9 6 l-9 6 z" fill="#1A1405"/></g>''')
     s.append('</svg>')
     open(os.path.join(OUT,name),"w").write("".join(s))
 
