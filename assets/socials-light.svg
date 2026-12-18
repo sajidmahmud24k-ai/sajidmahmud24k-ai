@@ -23,38 +23,44 @@
 <path d="M1186 250 V268 Q1186 276 1178 276 H1160"/><path d="M40 276 H22 Q14 276 14 268 V250"/>
 </g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#B8860B"/><text x="56" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#B8860B">find me  everywhere</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.35s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.35s" fill="freeze"/>
 <rect x="36" y="74" width="360" height="78" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="50" y="88" width="50" height="50" rx="12" fill="#1dbf73"/>
-<text x="75" y="121" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">F</text>
+<g transform="translate(75,113)"><g><animateTransform attributeName="transform" type="scale" values="1;1.09;1" dur="2.6s" begin="1.35s" repeatCount="indefinite"/>
+<rect x="-25" y="-25" width="50" height="50" rx="12" fill="#1dbf73"/>
+<text x="0" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">F</text></g></g>
 <text x="116" y="110" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A3A">Fiverr</text>
 <text x="116" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5C6B80">sajidmahmud24k</text>
 <rect x="362" y="86" width="10" height="10" rx="2.5" fill="#B8860B"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="1.35s" repeatCount="indefinite"/></rect></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.49s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.49s" fill="freeze"/>
 <rect x="420" y="74" width="360" height="78" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="434" y="88" width="50" height="50" rx="12" fill="#14a800"/>
-<text x="459" y="121" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">U</text>
+<g transform="translate(459,113)"><g><animateTransform attributeName="transform" type="scale" values="1;1.09;1" dur="2.6s" begin="1.49s" repeatCount="indefinite"/>
+<rect x="-25" y="-25" width="50" height="50" rx="12" fill="#14a800"/>
+<text x="0" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">U</text></g></g>
 <text x="500" y="110" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A3A">Upwork</text>
 <text x="500" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5C6B80">hire me</text>
 <rect x="746" y="86" width="10" height="10" rx="2.5" fill="#B8860B"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="1.49s" repeatCount="indefinite"/></rect></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.63s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.63s" fill="freeze"/>
 <rect x="804" y="74" width="360" height="78" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="818" y="88" width="50" height="50" rx="12" fill="#29b2fe"/>
-<text x="843" y="121" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">Fr</text>
+<g transform="translate(843,113)"><g><animateTransform attributeName="transform" type="scale" values="1;1.09;1" dur="2.6s" begin="1.63s" repeatCount="indefinite"/>
+<rect x="-25" y="-25" width="50" height="50" rx="12" fill="#29b2fe"/>
+<text x="0" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">Fr</text></g></g>
 <text x="884" y="110" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A3A">Freelancer</text>
 <text x="884" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5C6B80">sajidmahmud24k</text>
 <rect x="1130" y="86" width="10" height="10" rx="2.5" fill="#B8860B"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="1.63s" repeatCount="indefinite"/></rect></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.77s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.77s" fill="freeze"/>
 <rect x="36" y="176" width="360" height="78" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="50" y="190" width="50" height="50" rx="12" fill="#0a66c2"/>
-<text x="75" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">in</text>
+<g transform="translate(75,215)"><g><animateTransform attributeName="transform" type="scale" values="1;1.09;1" dur="2.6s" begin="1.77s" repeatCount="indefinite"/>
+<rect x="-25" y="-25" width="50" height="50" rx="12" fill="#0a66c2"/>
+<text x="0" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">in</text></g></g>
 <text x="116" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A3A">LinkedIn</text>
 <text x="116" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5C6B80">sajid-mahmud-frontend</text>
 <rect x="362" y="188" width="10" height="10" rx="2.5" fill="#B8860B"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="1.77s" repeatCount="indefinite"/></rect></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.91s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.91s" fill="freeze"/>
 <rect x="420" y="176" width="360" height="78" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="434" y="190" width="50" height="50" rx="12" fill="#F5C542"/>
-<text x="459" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">C</text>
+<g transform="translate(459,215)"><g><animateTransform attributeName="transform" type="scale" values="1;1.09;1" dur="2.6s" begin="1.91s" repeatCount="indefinite"/>
+<rect x="-25" y="-25" width="50" height="50" rx="12" fill="#F5C542"/>
+<text x="0" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">C</text></g></g>
 <text x="500" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A3A">Contra</text>
 <text x="500" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5C6B80">sajidmahmud</text>
 <rect x="746" y="188" width="10" height="10" rx="2.5" fill="#B8860B"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="1.91s" repeatCount="indefinite"/></rect></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.05s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="1.05s" fill="freeze"/>
 <rect x="804" y="176" width="360" height="78" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="818" y="190" width="50" height="50" rx="12" fill="#FF0033"/>
-<text x="843" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">▶</text>
+<g transform="translate(843,215)"><g><animateTransform attributeName="transform" type="scale" values="1;1.09;1" dur="2.6s" begin="2.05s" repeatCount="indefinite"/>
+<rect x="-25" y="-25" width="50" height="50" rx="12" fill="#FF0033"/>
+<text x="0" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#FFFFFF">▶</text></g></g>
 <text x="884" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A3A">YouTube</text>
 <text x="884" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5C6B80">@sajidmahmud24k</text>
 <rect x="1130" y="188" width="10" height="10" rx="2.5" fill="#B8860B"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="2.05s" repeatCount="indefinite"/></rect></g><defs><clipPath id="socclip"><rect width="1200" height="290" rx="18"/></clipPath></defs><g clip-path="url(#socclip)"><rect x="-180" y="0" width="150" height="290" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="-180;1300" dur="5s" begin="2s" repeatCount="indefinite"/></rect></g></svg>

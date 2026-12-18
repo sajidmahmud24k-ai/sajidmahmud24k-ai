@@ -101,6 +101,12 @@
   <img src="assets/projects.svg" alt="Pinned projects" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/film.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/film-light.svg">
+  <img src="assets/film.svg" alt="Demo reel — scrolling screenshots of live demos" width="100%">
+</picture>
+
 ### 🎨 Featured work
 
 <table>
