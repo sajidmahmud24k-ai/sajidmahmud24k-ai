@@ -421,10 +421,12 @@ def build_projects(t, name):
         wipe=""
         if k==0:
             wipe=f'''<defs><clipPath id="wipeclip"><rect x="{x}" y="{y+30}" width="0" height="132"><animate attributeName="width" values="0;{cw};{cw};0" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/></rect></clipPath></defs>
-<g clip-path="url(#wipeclip)"><rect x="{x}" y="{y+30}" width="{cw}" height="132" fill="#0B1220" opacity="0.38"/>
+<g clip-path="url(#wipeclip)"><rect x="{x}" y="{y+30}" width="{cw}" height="132" fill="#0B1220" opacity="0.45"/>
 <rect x="{x+16}" y="{y+128}" width="74" height="22" rx="11" fill="#000000" opacity="0.55"/>
 <text x="{x+53}" y="{y+143}" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#FFFFFF">BEFORE</text></g>
-<line x1="{x}" y1="{y+30}" x2="{x}" y2="{y+162}" stroke="url(#goldg)" stroke-width="3"><animate attributeName="x1" values="{x};{x+cw};{x+cw};{x}" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="x2" values="{x};{x+cw};{x+cw};{x}" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/></line>
+<rect x="{x-2}" y="{y+30}" width="4" height="132" fill="url(#goldg)"><animate attributeName="x" values="{x-2};{x+cw-2};{x+cw-2};{x-2}" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/></rect>
+<circle cx="{x}" cy="{y+96}" r="11" fill="url(#goldg)" stroke="#1A1405" stroke-width="1.5"><animate attributeName="cx" values="{x};{x+cw};{x+cw};{x}" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/></circle>
+<path d="M{x-4} {y+92} l-4 4 l4 4 M{x+4} {y+92} l4 4 l-4 4" fill="none" stroke="#1A1405" stroke-width="2" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;{cw} 0;{cw} 0;0 0" keyTimes="0;0.42;0.58;1" dur="11s" begin="2.5s" repeatCount="indefinite"/></path>
 <rect x="{x+cw-90}" y="{y+128}" width="74" height="22" rx="11" fill="url(#goldg)"/>
 <text x="{x+cw-53}" y="{y+143}" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#1A1405">AFTER</text>'''
         s.append(f'''<defs><clipPath id="pclip{k}"><rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14"/></clipPath></defs>

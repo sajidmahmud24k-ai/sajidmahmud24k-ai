@@ -33,7 +33,8 @@ def build_streak(t, name):
     rows=[("317","total contributions"),("4","current streak"),("7","longest streak")]
     for k,(num,lab) in enumerate(rows):
         y=128+k*62
-        ring=(f'<circle cx="{px+79}" cy="{y-9}" r="24" fill="none" stroke="url(#goldg)" stroke-width="2.5" stroke-dasharray="60 91"><animate attributeName="stroke-dashoffset" values="0;-151" dur="7s" repeatCount="indefinite"/></circle>') if k==1 else ""
+        ring=(f'<circle cx="{px+79}" cy="{y-9}" r="24" fill="none" stroke="url(#goldg)" stroke-width="3.5" stroke-dasharray="60 91" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-151" dur="5s" repeatCount="indefinite"/></circle>'
+              f'<circle cx="{px+79}" cy="{y-9}" r="29" fill="none" stroke="{t["orange"]}" stroke-width="1.6" stroke-dasharray="4 10" opacity="0.7"><animate attributeName="stroke-dashoffset" values="0;182" dur="9s" repeatCount="indefinite"/></circle>') if k==1 else ""
         s.append(f'''<g opacity="0">{rise(0.8+k*0.25,10,0.5)}
 {ring}
 <text x="{px+79}" y="{y}" text-anchor="middle" font-family="{MONO}" font-size="27" font-weight="700" fill="url(#goldg)">{num}</text>
