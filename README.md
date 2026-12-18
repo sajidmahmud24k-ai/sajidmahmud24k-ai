@@ -83,39 +83,39 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img src="assets/stats.svg" alt="What I have built — 142 demos by type: landing pages, components, page designs, shops, portfolios" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=15">
+  <img src="assets/stats.svg?v=15" alt="What I have built — 142 demos by type: landing pages, components, page designs, shops, portfolios" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/donut.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/donut-light.svg">
-  <img src="assets/donut.svg" alt="Languages donut — HTML, JavaScript, CSS and Python code share, learning JavaScript" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/donut.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/donut-light.svg?v=15">
+  <img src="assets/donut.svg?v=15" alt="Languages donut — HTML, JavaScript, CSS and Python code share, learning JavaScript" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/certified.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/certified-light.svg">
-  <img src="assets/certified.svg" alt="Certified — Grameenphone Academy Certificate of Excellence, Digital Drawing with Photoshop, June 2026" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/certified.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/certified-light.svg?v=15">
+  <img src="assets/certified.svg?v=15" alt="Certified — Grameenphone Academy Certificate of Excellence, Digital Drawing with Photoshop, June 2026" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
-  <img src="assets/streak.svg" alt="Contribution squares — total contributions, current streak and longest streak" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg?v=15">
+  <img src="assets/streak.svg?v=15" alt="Contribution squares — total contributions, current streak and longest streak" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg">
-  <img src="assets/heatmap.svg" alt="Year heatmap — last 12 months of contribution squares" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg?v=15">
+  <img src="assets/heatmap.svg?v=15" alt="Year heatmap — last 12 months of contribution squares" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img src="assets/activity.svg" alt="Contribution activity — last 28 days" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=15">
+  <img src="assets/activity.svg?v=15" alt="Contribution activity — last 28 days" width="100%">
 </picture>
 
 <picture>
@@ -127,21 +127,21 @@
 <sub>The snake eats my contribution squares and redraws itself every day.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/milestones.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/milestones-light.svg">
-  <img src="assets/milestones.svg" alt="Milestones — 142 demos, 7 repos, 4 gigs, 46 JS chapters" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/milestones.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/milestones-light.svg?v=15">
+  <img src="assets/milestones.svg?v=15" alt="Milestones — 142 demos, 7 repos, 4 gigs, 46 JS chapters" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
-  <img src="assets/projects.svg" alt="Pinned projects" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg?v=15">
+  <img src="assets/projects.svg?v=15" alt="Pinned projects" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/film.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/film-light.svg">
-  <img src="assets/film.svg" alt="Demo reel — scrolling screenshots of live demos" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/film.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/film-light.svg?v=15">
+  <img src="assets/film.svg?v=15" alt="Demo reel — scrolling screenshots of live demos" width="100%">
 </picture>
 
 ### Featured work — newest first
@@ -188,9 +188,9 @@
 **[→ All 142 live demos](https://github.com/sajidmahmud24k-ai/portfolio-demos)**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg">
-  <img src="assets/work.svg" alt="Work with me — Fix $15, Landing $20, Portfolio $15" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg?v=15">
+  <img src="assets/work.svg?v=15" alt="Work with me — Fix $15, Landing $20, Portfolio $15" width="100%">
 </picture>
 
 ### Services
@@ -241,9 +241,9 @@ Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — th
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/socials.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/socials-light.svg">
-  <img src="assets/socials.svg" alt="Find me everywhere — Fiverr, Upwork, Freelancer, LinkedIn, Contra, PeoplePerHour, YouTube" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/socials.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="assets/socials-light.svg?v=15">
+  <img src="assets/socials.svg?v=15" alt="Find me everywhere — Fiverr, Upwork, Freelancer, LinkedIn, Contra, PeoplePerHour, YouTube" width="100%">
 </picture>
 
 </div>
