@@ -3,34 +3,34 @@
 <stop offset="0" stop-color="#FFF9EC"/><stop offset="0.55" stop-color="#FFF1CF"/><stop offset="1" stop-color="#FFEFC4"/>
 </linearGradient>
 <linearGradient id="goldg" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#E06A12"/><stop offset="0.5" stop-color="#B8860B"/><stop offset="1" stop-color="#D9A41E"/>
+<stop offset="0" stop-color="#B44E08"/><stop offset="0.5" stop-color="#8F6508"/><stop offset="1" stop-color="#D9A41E"/>
 </linearGradient>
-<radialGradient id="aurora1"><stop offset="0" stop-color="#B8860B" stop-opacity="0.15"/><stop offset="1" stop-color="#B8860B" stop-opacity="0"/></radialGradient>
+<radialGradient id="aurora1"><stop offset="0" stop-color="#8F6508" stop-opacity="0.15"/><stop offset="1" stop-color="#8F6508" stop-opacity="0"/></radialGradient>
 <radialGradient id="aurora2"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.09"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
 <clipPath id="cardclip"><rect width="1200" height="310" rx="18"/></clipPath>
 </defs>
 <rect width="1200" height="310" rx="18" fill="url(#bg)"/>
 <g clip-path="url(#cardclip)">
-<ellipse cx="1060" cy="-20" rx="330" ry="200" fill="#B8860B" opacity="0.055"><animate attributeName="cx" values="1060;880;1060" dur="26s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1060" cy="-20" rx="330" ry="200" fill="#8F6508" opacity="0.055"><animate attributeName="cx" values="1060;880;1060" dur="26s" repeatCount="indefinite"/></ellipse>
 <ellipse cx="90" cy="320" rx="300" ry="180" fill="#22D3EE" opacity="0.04"><animate attributeName="cx" values="90;260;90" dur="30s" repeatCount="indefinite"/></ellipse>
-<circle cx="1056" cy="6" r="192" fill="#B8860B" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
-<circle cx="36" cy="310" r="156" fill="#B8860B" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="1056" cy="6" r="192" fill="#8F6508" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="36" cy="310" r="156" fill="#8F6508" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
 <ellipse cx="660" cy="326" rx="280" ry="150" fill="#8B5CF6" opacity="0.035"><animate attributeName="cx" values="660;504;660" dur="34s" repeatCount="indefinite"/></ellipse>
 <rect x="0" y="0" width="1200" height="1.5" fill="#FFFFFF" opacity="0.07"/>
 </g>
 <rect x="1" y="1" width="1198" height="308" rx="18" fill="none" stroke="#E7D29A" stroke-width="1.5"/>
-<rect x="1.5" y="1.5" width="1197" height="307" rx="18" fill="none" stroke="#B8860B" stroke-width="2" stroke-dasharray="150 3200" opacity="0.32"><animate attributeName="stroke-dashoffset" values="0;-3350" dur="18s" repeatCount="indefinite"/></rect>
-<g stroke="#B8860B" stroke-width="2.5" fill="none" opacity="0.85">
+<rect x="1.5" y="1.5" width="1197" height="307" rx="18" fill="none" stroke="#8F6508" stroke-width="2" stroke-dasharray="150 3200" opacity="0.32"><animate attributeName="stroke-dashoffset" values="0;-3350" dur="18s" repeatCount="indefinite"/></rect>
+<g stroke="#8F6508" stroke-width="2.5" fill="none" opacity="0.85">
 <path d="M14 40 V22 Q14 14 22 14 H40"/><path d="M1160 14 H1178 Q1186 14 1186 22 V40"/>
 <path d="M1186 270 V288 Q1186 296 1178 296 H1160"/><path d="M40 296 H22 Q14 296 14 288 V270"/>
-</g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#B8860B"/><text x="56" y="46" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#E06A12">02</text><text x="88" y="46" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" letter-spacing="1.5" fill="#B8860B">stack  ls ~/stack | wc -l  8</text><rect x="36" y="55" width="405" height="2" fill="#E7D29A"/><rect x="36" y="55" width="0" height="2" fill="url(#goldg)"><animate attributeName="width" values="0;405" dur="1.2s" begin="0.65s" fill="freeze"/></rect></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.35s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.35s" fill="freeze"/>
+</g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.6s" begin="0.15s" fill="freeze"/><rect x="36" y="33" width="11" height="11" rx="2.5" fill="#8F6508"/><text x="56" y="46" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#B44E08">03</text><text x="88" y="46" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" letter-spacing="1.5" fill="#8F6508">stack  ls ~/stack | wc -l  8</text><rect x="36" y="55" width="405" height="2" fill="#E7D29A"/><rect x="36" y="55" width="0" height="2" fill="url(#goldg)"><animate attributeName="width" values="0;405" dur="1.2s" begin="0.65s" fill="freeze"/></rect></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.35s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.35s" fill="freeze"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5.0s" begin="0.95s" repeatCount="indefinite"/>
 <rect x="36" y="72" width="262" height="96" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
 <rect x="36" y="72" width="262" height="5" rx="2.5" fill="#E34F26"/>
 <defs><clipPath id="tile0"><rect x="36" y="72" width="262" height="96" rx="14"/></clipPath></defs>
 <g clip-path="url(#tile0)"><rect x="-34" y="72" width="56" height="96" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="-34;328" dur="6.5s" begin="1.95s" repeatCount="indefinite"/></rect></g>
 <circle cx="167.0" cy="112" r="27" fill="#E34F26" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="4.0s" repeatCount="indefinite"/></circle>
-<text x="167.0" y="123" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#E34F26">&lt;/&gt;</text>
+<path d="M150.0 93 h34 l-3 30 l-14 5 l-14 -5 z" fill="#E34F26"/><path d="M167.0 93 h17 l-3 30 l-14 5 z" fill="#F06529"/><text x="167.0" y="121" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">5</text>
 <text x="167.0" y="152" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">HTML5</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.48s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.48s" fill="freeze"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5.3s" begin="1.08s" repeatCount="indefinite"/>
 <rect x="318" y="72" width="262" height="96" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
@@ -38,7 +38,7 @@
 <defs><clipPath id="tile1"><rect x="318" y="72" width="262" height="96" rx="14"/></clipPath></defs>
 <g clip-path="url(#tile1)"><rect x="248" y="72" width="56" height="96" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="248;610" dur="6.5s" begin="2.08s" repeatCount="indefinite"/></rect></g>
 <circle cx="449.0" cy="112" r="27" fill="#1572B6" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="4.2s" repeatCount="indefinite"/></circle>
-<text x="449.0" y="123" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" font-weight="700" fill="#1572B6">#</text>
+<path d="M432.0 93 h34 l-3 30 l-14 5 l-14 -5 z" fill="#1572B6"/><path d="M449.0 93 h17 l-3 30 l-14 5 z" fill="#33A9DC"/><text x="449.0" y="121" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">3</text>
 <text x="449.0" y="152" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">CSS3</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.61s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.61s" fill="freeze"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5.6s" begin="1.21s" repeatCount="indefinite"/>
 <rect x="600" y="72" width="262" height="96" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
@@ -46,39 +46,39 @@
 <defs><clipPath id="tile2"><rect x="600" y="72" width="262" height="96" rx="14"/></clipPath></defs>
 <g clip-path="url(#tile2)"><rect x="530" y="72" width="56" height="96" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="530;892" dur="6.5s" begin="2.21s" repeatCount="indefinite"/></rect></g>
 <circle cx="731.0" cy="112" r="27" fill="#E8C51C" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="4.4s" repeatCount="indefinite"/></circle>
-<text x="731.0" y="123" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#E8C51C">JS</text>
+<rect x="714.0" y="95" width="34" height="34" rx="4" fill="#F7DF1E"/><text x="744.0" y="125" text-anchor="end" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#000000">JS</text>
 <text x="731.0" y="152" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">JavaScript</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.74s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.74s" fill="freeze"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5.9s" begin="1.34s" repeatCount="indefinite"/>
 <rect x="882" y="72" width="262" height="96" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="882" y="72" width="262" height="5" rx="2.5" fill="#2FA8E0"/>
+<rect x="882" y="72" width="262" height="5" rx="2.5" fill="#F05033"/>
 <defs><clipPath id="tile3"><rect x="882" y="72" width="262" height="96" rx="14"/></clipPath></defs>
 <g clip-path="url(#tile3)"><rect x="812" y="72" width="56" height="96" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="812;1174" dur="6.5s" begin="2.34s" repeatCount="indefinite"/></rect></g>
-<circle cx="1013.0" cy="112" r="27" fill="#2FA8E0" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="4.6s" repeatCount="indefinite"/></circle>
-<text x="1013.0" y="123" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#2FA8E0">&lt;&gt;</text>
-<text x="1013.0" y="152" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">VS Code</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.87s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.87s" fill="freeze"/>
+<circle cx="1013.0" cy="112" r="27" fill="#F05033" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="4.6s" repeatCount="indefinite"/></circle>
+<rect x="998.0" y="97" width="30" height="30" rx="5" fill="#F05033" transform="rotate(45 1013.0 112)"/><g stroke="#FFFFFF" stroke-width="2.6" fill="none"><path d="M1007.0 121 V103 M1007.0 110 C1007.0 116 1021.0 114 1021.0 106"/></g><circle cx="1007.0" cy="122" r="3.4" fill="#FFFFFF"/><circle cx="1007.0" cy="102" r="3.4" fill="#FFFFFF"/><circle cx="1021.0" cy="105" r="3.4" fill="#FFFFFF"/>
+<text x="1013.0" y="152" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">Git</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.87s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="0.87s" fill="freeze"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="6.2s" begin="1.47s" repeatCount="indefinite"/>
 <rect x="36" y="188" width="262" height="96" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="36" y="188" width="262" height="5" rx="2.5" fill="#F05033"/>
+<rect x="36" y="188" width="262" height="5" rx="2.5" fill="#8B949E"/>
 <defs><clipPath id="tile4"><rect x="36" y="188" width="262" height="96" rx="14"/></clipPath></defs>
 <g clip-path="url(#tile4)"><rect x="-34" y="188" width="56" height="96" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="-34;328" dur="6.5s" begin="2.47s" repeatCount="indefinite"/></rect></g>
-<circle cx="167.0" cy="228" r="27" fill="#F05033" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="4.8s" repeatCount="indefinite"/></circle>
-<g stroke="#F05033" stroke-width="3.5" fill="none"><circle cx="156.0" cy="240" r="5.5" fill="#F05033"/><circle cx="156.0" cy="215" r="5.5" fill="#F05033"/><circle cx="180.0" cy="215" r="5.5" fill="#F05033"/><path d="M156.0 234 V221 M156.0 221 C156.0 230 180.0 226 180.0 221"/></g>
-<text x="167.0" y="268" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">Git &amp; GitHub</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="1.0s" fill="freeze"/>
+<circle cx="167.0" cy="228" r="27" fill="#8B949E" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="4.8s" repeatCount="indefinite"/></circle>
+<circle cx="167.0" cy="228" r="18" fill="#FFF7E0" stroke="#1E2A3A" stroke-width="2"/><path d="M158.0 219 l-2 -6 l7 3 M176.0 219 l2 -6 l-7 3" fill="none" stroke="#1E2A3A" stroke-width="2.4" stroke-linecap="round"/><circle cx="161.5" cy="227" r="1.8" fill="#1E2A3A"/><circle cx="172.5" cy="227" r="1.8" fill="#1E2A3A"/><path d="M157.0 237 q3 4 6 1 M177.0 237 q-3 4 -6 1 M167.0 240 v-3" fill="none" stroke="#1E2A3A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="167.0" y="268" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">GitHub</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="1.0s" fill="freeze"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="6.5s" begin="1.60s" repeatCount="indefinite"/>
 <rect x="318" y="188" width="262" height="96" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
-<rect x="318" y="188" width="262" height="5" rx="2.5" fill="#3FB950"/>
+<rect x="318" y="188" width="262" height="5" rx="2.5" fill="#2FA8E0"/>
 <defs><clipPath id="tile5"><rect x="318" y="188" width="262" height="96" rx="14"/></clipPath></defs>
 <g clip-path="url(#tile5)"><rect x="248" y="188" width="56" height="96" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="248;610" dur="6.5s" begin="2.60s" repeatCount="indefinite"/></rect></g>
-<circle cx="449.0" cy="228" r="27" fill="#3FB950" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="5.0s" repeatCount="indefinite"/></circle>
-<g fill="none" stroke="#3FB950" stroke-width="3.5"><circle cx="449.0" cy="228" r="15"/><circle cx="449.0" cy="228" r="6" fill="#3FB950"/></g>
-<text x="449.0" y="268" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">Chrome DevTools</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.13s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="1.13s" fill="freeze"/>
+<circle cx="449.0" cy="228" r="27" fill="#2FA8E0" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="5.0s" repeatCount="indefinite"/></circle>
+<path d="M434.0 214 l13 7 v14 l-13 7 z" fill="#007ACC"/><path d="M447.0 221 l14 -9 v32 l-14 -9 z" fill="#1F9CF0"/><path d="M434.0 214 l13 7 v14 l-13 7 z" fill="none" stroke="#0B5FA5" stroke-width="1.6"/>
+<text x="449.0" y="268" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">VS Code</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.13s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="1.13s" fill="freeze"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="6.8s" begin="1.73s" repeatCount="indefinite"/>
 <rect x="600" y="188" width="262" height="96" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
 <rect x="600" y="188" width="262" height="5" rx="2.5" fill="#31A8FF"/>
 <defs><clipPath id="tile6"><rect x="600" y="188" width="262" height="96" rx="14"/></clipPath></defs>
 <g clip-path="url(#tile6)"><rect x="530" y="188" width="56" height="96" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="530;892" dur="6.5s" begin="2.73s" repeatCount="indefinite"/></rect></g>
 <circle cx="731.0" cy="228" r="27" fill="#31A8FF" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="5.2s" repeatCount="indefinite"/></circle>
-<text x="731.0" y="239" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#31A8FF">Ps</text>
+<rect x="714.0" y="211" width="34" height="34" rx="5" fill="#001E36" stroke="#31A8FF" stroke-width="2"/><text x="731.0" y="235" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#31A8FF">Ps</text>
 <text x="731.0" y="268" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">Photoshop</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="1.26s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.55s" begin="1.26s" fill="freeze"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="7.1s" begin="1.86s" repeatCount="indefinite"/>
 <rect x="882" y="188" width="262" height="96" rx="14" fill="#FFFFFF" stroke="#E7D29A"/>
@@ -86,5 +86,5 @@
 <defs><clipPath id="tile7"><rect x="882" y="188" width="262" height="96" rx="14"/></clipPath></defs>
 <g clip-path="url(#tile7)"><rect x="812" y="188" width="56" height="96" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="812;1174" dur="6.5s" begin="2.86s" repeatCount="indefinite"/></rect></g>
 <circle cx="1013.0" cy="228" r="27" fill="#FF8A3D" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="5.4s" repeatCount="indefinite"/></circle>
-<g fill="none" stroke="#FF8A3D" stroke-width="3.5"><rect x="1004.0" y="212" width="18" height="32" rx="4"/><line x1="1010.0" y1="238" x2="1016.0" y2="238"/></g>
+<g fill="none" stroke="#FF8A3D" stroke-width="3"><rect x="993.0" y="215" width="26" height="20" rx="3"/><line x1="999.0" y1="240" x2="1013.0" y2="240"/><rect x="1022.0" y="220" width="12" height="22" rx="3"/><line x1="1026.0" y1="237" x2="1030.0" y2="237"/></g>
 <text x="1013.0" y="268" text-anchor="middle" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E2A3A">Responsive Design</text></g></g></svg>

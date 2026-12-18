@@ -17,12 +17,6 @@
 <img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=Profile%20views&color=F5C542&style=flat-square" alt="Profile views">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg">
-  <img src="assets/marquee.svg" alt="HTML · CSS · JavaScript · Responsive design · Bug fixes" width="100%">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hud.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hud-light.svg">
   <img src="assets/hud.svg" alt="System info HUD — profile, stack stream and principles" width="100%">
@@ -32,6 +26,12 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/about.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
   <img src="assets/about.svg" alt="About — git log" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/aboutme.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/aboutme-light.svg">
+  <img src="assets/aboutme.svg" alt="About me — front-end web designer in Dhaka, 142 live demos" width="100%">
 </picture>
 
 <picture>
@@ -47,15 +47,27 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bubbles.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/bubbles-light.svg">
-  <img src="assets/bubbles.svg" alt="Languages bubble view — HTML 59%, JavaScript 29%, CSS 12%" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/donut.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/donut-light.svg">
+  <img src="assets/donut.svg" alt="Languages donut — HTML 59%, JavaScript 29%, CSS 12% code share, learning JavaScript" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/certified.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/certified-light.svg">
+  <img src="assets/certified.svg" alt="Certified — Grameenphone Academy Certificate of Excellence, Digital Drawing with Photoshop, June 2026" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
   <img src="assets/streak.svg" alt="Contribution squares — 311 total, current streak 4, longest 7" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg">
+  <img src="assets/heatmap.svg" alt="Year heatmap — last 12 months of contribution squares" width="100%">
 </picture>
 
 ### GitHub activity — updates itself every day
@@ -134,6 +146,18 @@
       Tailoring site — home measurement booking, price builder · Dec 14, 2026
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/bmi-calculator/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/bmi-calculator-desktop.png" alt="BMI Calculator" width="100%"></a><br>
+      <b><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/bmi-calculator/">BMI Calculator</a></b><br>
+      Health calculator with instant results · Dec 12, 2026
+    </td>
+    <td align="center" width="50%">
+      <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/gym-desktop.png" alt="PowerFit Gym" width="100%"></a><br>
+      <b><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">PowerFit Gym</a></b><br>
+      Gym landing page with class schedule · Dec 9, 2026
+    </td>
+  </tr>
 </table>
 
 **[→ All 142 live demos](https://github.com/sajidmahmud24k-ai/portfolio-demos)**
@@ -155,6 +179,27 @@
 | Portfolio page | $15 |
 
 Everything shown here is my own practice work — practice concepts, not client work. Front-end only: no backend, database, login or payment work.
+
+### How it works
+
+1. **Send a screenshot or link** of the page that looks broken (phone + desktop if you can).
+2. **I confirm the exact scope and price first** — no surprises after we start.
+3. **I fix and test** on phone, tablet and desktop sizes.
+4. **You review the result** — revisions are included as listed on each gig.
+
+### FAQ
+
+**Can you fix only the mobile view?**
+Yes — most of my fixes are mobile layout and menu problems. Send a phone screenshot and I will tell you the exact price first.
+
+**What do you need from me to start?**
+A screenshot or the page link, plus a short note on what looks wrong. I work with your existing HTML/CSS — no rebuild unless you ask.
+
+**Do you do backend, login or payment work?**
+No. I do front-end only: HTML, CSS and JavaScript layout, styling and small interactions.
+
+**How fast is delivery?**
+Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — the exact time is confirmed before we start.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cta.svg">
