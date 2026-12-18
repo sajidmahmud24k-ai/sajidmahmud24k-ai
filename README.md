@@ -23,6 +23,12 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hud.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hud-light.svg">
+  <img src="assets/hud.svg" alt="System info HUD — profile, stack stream and principles" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
   <img src="assets/about.svg" alt="About — git log" width="100%">
