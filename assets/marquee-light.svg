@@ -1,7 +1,0 @@
-<svg width="1200" height="58" viewBox="0 0 1200 58" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="mqclip"><rect width="1200" height="58" rx="12"/></clipPath></defs>
-<rect width="1200" height="58" rx="12" fill="#FFF7E0" stroke="#E7D29A"/>
-<g clip-path="url(#mqclip)"><g>
-<animateTransform attributeName="transform" type="translate" values="0 0;-1180 0" dur="16s" repeatCount="indefinite"/>
-<text x="10" y="37" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2" fill="#B8860B" textLength="1170" lengthAdjust="spacingAndGlyphs">HTML · CSS · JAVASCRIPT · RESPONSIVE DESIGN · BUG FIXES · LANDING PAGES · PORTFOLIOS · MOBILE MENUS · </text>
-<text x="1190" y="37" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2" fill="#B8860B" textLength="1170" lengthAdjust="spacingAndGlyphs">HTML · CSS · JAVASCRIPT · RESPONSIVE DESIGN · BUG FIXES · LANDING PAGES · PORTFOLIOS · MOBILE MENUS · </text>
-</g></g></svg>
