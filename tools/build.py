@@ -1,0 +1,420 @@
+#!/usr/bin/env python3
+"""Build Sajid Mahmud GitHub profile v3 animated SVG cards (dark + light)."""
+import math, os, random
+# (no PIL needed: portrait grid is precomputed in grid.json)
+
+OUT = os.environ.get("PROFILE_ASSETS", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets"))
+os.makedirs(OUT, exist_ok=True)
+PHOTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo.jpg")
+random.seed(42)
+
+THEMES = {
+ "dark": dict(
+   bg1="#070D1F", bg2="#0D1730", bg3="#0A0F22", panel="#0F1B33", panel2="#0B1428",
+   stroke="#22345E", text="#E9EFF8", muted="#93A5C4", faint="#5E7194",
+   gold="#F5C542", gold2="#FFD970", orange="#FF8A3D", green="#3FB950",
+   shades=["#16233F","#3A2E0D","#6B5310","#9A7616","#C99A1F","#F5C542","#FFE9A8"],
+   chip="#12203F", bar_track="#16233F",
+ ),
+ "light": dict(
+   bg1="#FFF9EC", bg2="#FFF1CF", bg3="#FFEFC4", panel="#FFFFFF", panel2="#FFF7E0",
+   stroke="#E7D29A", text="#1E2A3A", muted="#5C6B80", faint="#93A0B4",
+   gold="#B8860B", gold2="#D9A41E", orange="#E06A12", green="#1A7F37",
+   shades=["#FBF3DC","#F0DFB2","#DDBB5E","#C99A1F","#B8860B","#8F6508","#6B4A06"],
+   chip="#FFF3D6", bar_track="#F3E7C3",
+ ),
+}
+SANS = "Segoe UI, Helvetica Neue, Arial, sans-serif"
+MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+
+def esc(s): return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")
+
+def fade(begin, dur=0.7):
+    return f'<animate attributeName="opacity" values="0;1" dur="{dur}s" begin="{begin}s" fill="freeze"/>'
+
+def rise(begin, dy=14, dur=0.7):
+    return (f'<animate attributeName="opacity" values="0;1" dur="{dur}s" begin="{begin}s" fill="freeze"/>'
+            f'<animateTransform attributeName="transform" type="translate" values="0 {dy};0 0" dur="{dur}s" begin="{begin}s" fill="freeze"/>')
+
+def bg(t, w, h, r=18):
+    return f'''<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="{t['bg1']}"/><stop offset="0.55" stop-color="{t['bg2']}"/><stop offset="1" stop-color="{t['bg3']}"/>
+</linearGradient>
+<linearGradient id="goldg" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="{t['orange']}"/><stop offset="0.5" stop-color="{t['gold']}"/><stop offset="1" stop-color="{t['gold2']}"/>
+</linearGradient>
+<radialGradient id="aurora1"><stop offset="0" stop-color="{t['gold']}" stop-opacity="0.15"/><stop offset="1" stop-color="{t['gold']}" stop-opacity="0"/></radialGradient>
+<radialGradient id="aurora2"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.09"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<clipPath id="cardclip"><rect width="{w}" height="{h}" rx="{r}"/></clipPath>
+</defs>
+<rect width="{w}" height="{h}" rx="{r}" fill="url(#bg)"/>
+<g clip-path="url(#cardclip)">
+<ellipse cx="{w-140}" cy="-20" rx="330" ry="200" fill="{t['gold']}" opacity="0.055"><animate attributeName="cx" values="{w-140};{w-320};{w-140}" dur="26s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="90" cy="{h+10}" rx="300" ry="180" fill="#22D3EE" opacity="0.04"><animate attributeName="cx" values="90;260;90" dur="30s" repeatCount="indefinite"/></ellipse>
+<circle cx="{w*0.88:.0f}" cy="{h*0.02:.0f}" r="{w*0.16:.0f}" fill="{t['gold']}" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="{w*0.03:.0f}" cy="{h*1.0:.0f}" r="{w*0.13:.0f}" fill="{t['gold']}" opacity="0.05"><animate attributeName="opacity" values="0.03;0.07;0.03" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="{r}" fill="none" stroke="{t['stroke']}" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="{r}" fill="none" stroke="{t['gold']}" stroke-width="2" stroke-dasharray="150 3200" opacity="0.32"><animate attributeName="stroke-dashoffset" values="0;-3350" dur="18s" repeatCount="indefinite"/></rect>
+<g stroke="{t['gold']}" stroke-width="2.5" fill="none" opacity="0.85">
+<path d="M14 40 V22 Q14 14 22 14 H40"/><path d="M{w-40} 14 H{w-22} Q{w-14} 14 {w-14} 22 V40"/>
+<path d="M{w-14} {h-40} V{h-22} Q{w-14} {h-14} {w-22} {h-14} H{w-40}"/><path d="M40 {h-14} H22 Q14 {h-14} 14 {h-22} V{h-40}"/>
+</g>'''
+
+def faint_squares(t, w, h, n=46):
+    out=[]
+    for i in range(n):
+        x=random.uniform(10,w-20); y=random.uniform(10,h-20); s=random.choice([5,7,9])
+        o=random.uniform(0.05,0.16); d=random.uniform(2.5,5.5); b=random.uniform(0,4)
+        out.append(f'<rect x="{x:.0f}" y="{y:.0f}" width="{s}" height="{s}" rx="1.5" fill="{t["gold"]}" opacity="{o:.2f}"><animate attributeName="opacity" values="{o:.2f};{o+0.12:.2f};{o:.2f}" dur="{d:.1f}s" begin="{b:.1f}s" repeatCount="indefinite"/></rect>')
+    return "".join(out)
+
+def head(t, x, y, label, begin=0.15):
+    return (f'<g opacity="0">{rise(begin,8,0.6)}'
+            f'<rect x="{x}" y="{y-13}" width="11" height="11" rx="2.5" fill="{t["gold"]}"/>'
+            f'<text x="{x+20}" y="{y}" font-family="{MONO}" font-size="19" font-weight="700" fill="{t["gold"]}">{esc(label)}</text></g>')
+
+# ---------- pixel portrait ----------
+# Precomputed 52x52 luminance grid of Sajid's approved golden photo (grid.json),
+# so the daily auto-update needs no image library.
+import json as _json
+GRID = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "grid.json")))
+
+def pixel_portrait(t, x, y, size, begin0=0.2):
+    shades = ["#F7ECD2","#E8CF96","#D9B45C","#C19434","#A67C1E","#7E5A10","#5C3F08"] if t["bg1"]=="#FFF9EC" else t["shades"]
+    n=len(GRID); cell=size/n; out=[]
+    out.append(f'<rect x="{x-10}" y="{y-10}" width="{size+20}" height="{size+20}" rx="14" fill="{t["panel2"]}" stroke="{t["stroke"]}"/>')
+    for j in range(n):
+        for i in range(n):
+            lvl=GRID[j][i]
+            begin = begin0 + (i+j)*0.016
+            shimmer = ""
+            if lvl>=4:
+                shimmer=f'<animate attributeName="opacity" values="1;0.86;1" dur="5.2s" begin="{begin+1.6+(i+j)*0.045:.2f}s" repeatCount="indefinite"/>'
+            out.append(f'<rect x="{x+i*cell:.1f}" y="{y+j*cell:.1f}" width="{cell-1.4:.1f}" height="{cell-1.4:.1f}" rx="1.6" fill="{shades[lvl]}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.35s" begin="{begin:.2f}s" fill="freeze"/>{shimmer}</rect>')
+    out.append(f'''<defs><clipPath id="portclip"><rect x="{x-10}" y="{y-10}" width="{size+20}" height="{size+20}" rx="14"/></clipPath>
+<linearGradient id="portsweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.08"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#portclip)"><rect x="{x-160}" y="{y-10}" width="140" height="{size+20}" fill="url(#portsweep)" transform="skewX(-12)"><animate attributeName="x" values="{x-160};{x+size+60}" dur="9s" begin="2.5s" repeatCount="indefinite"/></rect></g>
+<rect x="{x-10}" y="{y-10}" width="{size+20}" height="{size+20}" rx="14" fill="none" stroke="{t['gold']}" stroke-width="1.6" opacity="0.5"><animate attributeName="opacity" values="0.3;0.5;0.3" dur="5.5s" repeatCount="indefinite"/></rect>''')
+    return "".join(out)
+
+# ---------- pixel letters ----------
+FONT = {
+ 'S':["01110","10001","10000","01110","00001","10001","01110"],
+ 'A':["01110","10001","10001","11111","10001","10001","10001"],
+ 'J':["00111","00010","00010","00010","00010","10010","01100"],
+ 'I':["01110","00100","00100","00100","00100","00100","01110"],
+ 'D':["11100","10010","10001","10001","10001","10010","11100"],
+ 'M':["10001","11011","10101","10101","10001","10001","10001"],
+ 'H':["10001","10001","10001","11111","10001","10001","10001"],
+ 'U':["10001","10001","10001","10001","10001","10001","01110"],
+ ' ':["00000"]*7,
+}
+def pixel_word(t, word, x, y, cell, begin0, color=None):
+    color = color or t["gold"]
+    out=[]; cx=x
+    for ch in word:
+        glyph=FONT[ch]
+        for j,row in enumerate(glyph):
+            for i,v in enumerate(row):
+                if v=="1":
+                    begin=begin0 + (cx-x)/cell*0.02 + j*0.05
+                    pulse=f'<animate attributeName="opacity" values="1;0.8;1" dur="4.6s" begin="{begin+2.2:.2f}s" repeatCount="indefinite"/>'
+                    alt = t["gold2"] if color==t["gold"] else t["gold"]
+                    wave=f'<animate attributeName="fill" values="{color};{alt};{color}" dur="5.5s" begin="{begin+2.2+((cx-x)/cell+i)*0.09:.2f}s" repeatCount="indefinite"/>'
+                    out.append(f'<rect x="{cx+i*cell:.1f}" y="{y+j*cell:.1f}" width="{cell-2:.1f}" height="{cell-2:.1f}" rx="2" fill="{color}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="{begin:.2f}s" fill="freeze"/>{pulse}{wave}</rect>')
+        cx += 6*cell
+    return "".join(out), cx-x
+
+def chip(t, x, y, text, begin, dot=None):
+    w = 26 + len(text)*8.6
+    d = (f'<circle cx="{x+16}" cy="{y+15}" r="5" fill="none" stroke="{dot}" stroke-width="1.6"><animate attributeName="r" values="5;12" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/></circle>'
+         f'<circle cx="{x+16}" cy="{y+15}" r="5" fill="{dot}"><animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/></circle>') if dot else ""
+    tx = x+30 if dot else x+14
+    return (f'<g opacity="0">{rise(begin,8,0.5)}<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="5s" begin="{begin+0.6:.2f}s" repeatCount="indefinite"/>'
+            f'<rect x="{x}" y="{y}" width="{w:.0f}" height="30" rx="15" fill="{t["chip"]}" stroke="{t["stroke"]}"/>'
+            f'{d}<text x="{tx}" y="{y+20}" font-family="{MONO}" font-size="13.5" fill="{t["text"]}">{esc(text)}</text></g></g>'), w
+
+def build_hero(t, name):
+    W,H=1200,580
+    photo=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo-b64.txt")).read().strip()
+    s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">']
+    s.append(bg(t,W,H))
+    s.append(faint_squares(t,W,H,40))
+    # HUD scanline sweep
+    s.append(f'''<defs><linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="{t['gold']}" stop-opacity="0"/><stop offset="0.5" stop-color="{t['gold']}" stop-opacity="0.10"/><stop offset="1" stop-color="{t['gold']}" stop-opacity="0"/>
+</linearGradient><clipPath id="photoclip"><circle cx="426" cy="442" r="40"/></clipPath></defs>
+<g clip-path="url(#cardclip)"><rect x="0" y="-110" width="{W}" height="110" fill="url(#scan)"><animate attributeName="y" values="-110;{H}" dur="6s" repeatCount="indefinite"/></rect></g>
+<g opacity="0">{rise(0.3,6,0.5)}
+<text x="36" y="34" font-family="{MONO}" font-size="12.5" letter-spacing="2" fill="{t['faint']}">SYS // SAJID.MAHMUD</text>
+<circle cx="998" cy="30" r="4.5" fill="{t['green']}"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="1164" y="34" text-anchor="end" font-family="{MONO}" font-size="12.5" letter-spacing="2" fill="{t['faint']}">DHAKA · GMT+6</text></g>''')
+    s.append(pixel_portrait(t, 46, 62, 380, 0.15))
+    # circular photo with rotating orbit rings over portrait corner
+    cx,cy=426,442
+    s.append(f'''<g opacity="0">{fade(1.9,0.6)}
+<circle cx="{cx}" cy="{cy}" r="58" fill="{t['panel']}" stroke="{t['stroke']}"/>
+<g><animateTransform attributeName="transform" type="rotate" from="360 {cx} {cy}" to="0 {cx} {cy}" dur="26s" repeatCount="indefinite"/>
+<circle cx="{cx}" cy="{cy}" r="52" fill="none" stroke="{t['orange']}" stroke-width="2" stroke-dasharray="4 14"/></g>
+<g><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="16s" repeatCount="indefinite"/>
+<circle cx="{cx}" cy="{cy}" r="46" fill="none" stroke="{t['gold']}" stroke-width="2.5" stroke-dasharray="10 8"/>
+<circle cx="{cx+46}" cy="{cy}" r="5" fill="{t['gold']}"/><circle cx="{cx-23}" cy="{cy+40}" r="4" fill="{t['orange']}"/><circle cx="{cx-23}" cy="{cy-40}" r="4" fill="{t['green']}"/></g>
+<image x="{cx-40}" y="{cy-40}" width="80" height="80" clip-path="url(#photoclip)" href="data:image/jpeg;base64,{photo}" xlink:href="data:image/jpeg;base64,{photo}"/>
+<circle cx="{cx}" cy="{cy}" r="40" fill="none" stroke="{t['gold']}" stroke-width="2"/></g>''')
+    s.append(f'<g opacity="0">{rise(2.0,8,0.5)}<text x="{cx}" y="{cy+80}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{t["muted"]}">142 live demos</text></g>')
+    # name glow + sparkles
+    s.append(f'''<defs><radialGradient id="nameglow"><stop offset="0" stop-color="{t['gold']}" stop-opacity="0.20"/><stop offset="1" stop-color="{t['gold']}" stop-opacity="0"/></radialGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.20"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<clipPath id="nameclip"><rect x="486" y="80" width="680" height="310"/></clipPath></defs>
+<ellipse cx="820" cy="235" rx="380" ry="185" fill="{t['gold']}" opacity="0.07"><animate attributeName="opacity" values="0.05;0.09;0.05" dur="5s" repeatCount="indefinite"/></ellipse>''')
+    spark=[(1146,120,6),(1088,352,6),(1158,250,5)]
+    for k,(sx2,sy2,sr) in enumerate(spark):
+        s.append(f'<path d="M{sx2} {sy2-sr} L{sx2+sr*0.28:.0f} {sy2-sr*0.28:.0f} L{sx2+sr} {sy2} L{sx2+sr*0.28:.0f} {sy2+sr*0.28:.0f} L{sx2} {sy2+sr} L{sx2-sr*0.28:.0f} {sy2+sr*0.28:.0f} L{sx2-sr} {sy2} L{sx2-sr*0.28:.0f} {sy2-sr*0.28:.0f} Z" fill="{t["gold2"]}" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="{2.2+k*0.35:.1f}s" begin="{1.5+k*0.4:.1f}s" repeatCount="indefinite"/></path>')
+    # eyebrow + name
+    s.append(f'<g opacity="0">{rise(0.5,6,0.5)}<rect x="492" y="60" width="26" height="3" fill="{t["gold"]}"/><text x="528" y="68" font-family="{MONO}" font-size="12.5" letter-spacing="3.5" fill="{t["muted"]}">FRONT-END WEB DESIGNER · DHAKA</text></g>')
+    w1,_ = pixel_word(t,"SAJID", 486, 84, 19, 0.7)
+    s.append(w1)
+    w2,_ = pixel_word(t,"MAHMUD", 486, 238, 19, 1.15, color=t["orange"])
+    s.append(w2)
+    s.append(f'<g clip-path="url(#nameclip)"><rect x="380" y="70" width="150" height="330" fill="url(#shine)" transform="skewX(-14)" opacity="0"><animate attributeName="x" values="380;1250" dur="7s" begin="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.94;1" dur="7s" begin="3.5s" repeatCount="indefinite"/></rect></g>')
+    s.append(f'<line x1="492" y1="392" x2="1164" y2="392" stroke="{t["stroke"]}" stroke-width="1.5"/><line x1="492" y1="392" x2="492" y2="392" stroke="{t["gold"]}" stroke-width="2.5"><animate attributeName="x2" values="492;1164" dur="1.6s" begin="2.6s" fill="freeze"/></line>')
+    # typing line with rotating phrases
+    phrases=[("Front-end web designer — HTML · CSS · JavaScript",1084),("Mobile layout & CSS bug fixes",848),("Responsive landing pages & portfolios",944)]
+    cyc=[("1;1;0;0;1","0;0.25;0.33;0.92;1"),("0;0;1;1;0;0","0;0.27;0.35;0.58;0.66;1"),("0;0;1;1;0","0;0.60;0.68;0.92;1")]
+    s.append(f'''<defs><clipPath id="typeclip"><rect x="492" y="404" width="0" height="34"><animate attributeName="width" values="0;640" dur="2.0s" begin="1.9s" fill="freeze"/></rect></clipPath></defs>''')
+    for k,(txt,curx) in enumerate(phrases):
+        vals,kt=cyc[k]
+        clip=' clip-path="url(#typeclip)"' if k==0 else ""
+        s.append(f'''<g opacity="{"1" if k==0 else "0"}"><animate attributeName="opacity" values="{vals}" keyTimes="{kt}" dur="12s" begin="4.2s" repeatCount="indefinite"/>
+<g{clip}><text x="492" y="428" font-family="{MONO}" font-size="20" fill="{t['text']}">{esc(txt)}</text></g>
+<rect x="{curx}" y="408" width="11" height="24" fill="{t['gold']}"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect></g>''')
+    s.append(f'<rect x="492" y="408" width="11" height="24" fill="{t["gold"]}"><animate attributeName="x" values="492;1084" dur="2.0s" begin="1.9s" fill="freeze"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;0.95;1" dur="2.3s" begin="1.9s" fill="freeze"/></rect>')
+    s.append(f'<g opacity="0">{rise(3.2,10,0.6)}<text x="492" y="462" font-family="{SANS}" font-size="17" fill="{t["muted"]}">I fix broken mobile layouts and build responsive landing pages.</text></g>')
+    c1,wc1 = chip(t, 492, 482, "Dhaka, Bangladesh · GMT+6", 3.5)
+    c2,wc2 = chip(t, 492+wc1+12, 482, "Open to work", 3.65, dot=t["green"])
+    s.append(c1); s.append(c2)
+    # quick-stats strip
+    strip=[("142","LIVE DEMOS"),("315","CONTRIBUTIONS"),("307","COMMITS"),("7","REPOS")]
+    sx=492
+    for k,(num,lab) in enumerate(strip):
+        x=sx+k*172
+        s.append(f'''<g opacity="0">{rise(3.9+k*0.15,10,0.5)}
+<line x1="{x}" y1="528" x2="{x}" y2="562" stroke="{t['gold']}" stroke-width="2.5"/>
+<text x="{x+12}" y="546" font-family="{MONO}" font-size="21" font-weight="700" fill="url(#goldg)">{num}</text>
+<text x="{x+12}" y="564" font-family="{MONO}" font-size="10.5" letter-spacing="1.5" fill="{t['muted']}">{lab}</text></g>''')
+    s.append('</svg>')
+    open(os.path.join(OUT,name),"w").write("".join(s))
+
+# ---------- about / git log ----------
+def build_about(t, name):
+    W,H=1200,380
+    rows=[
+      ("7657b1e","(HEAD → main) 142 live practice demos published","Dec 2026"),
+      ("7175478","refreshed every demo screenshot — current live designs","Dec 2026"),
+      ("48543a8","built animated profile cards that build themselves","Dec 2026"),
+      ("js-book","learning JavaScript — জাদুর শহর JS, chapter by chapter","ongoing"),
+      ("init","init: front-end web designer, Dhaka","Mar 2025"),
+    ]
+    s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
+    s.append(head(t,36,46,"about  git log --graph"))
+    y0=86; dy=56
+    total=dy*(len(rows)-1)
+    s.append(f'<line x1="52" y1="{y0}" x2="52" y2="{y0+total}" stroke="{t["gold"]}" stroke-width="2.5" stroke-dasharray="{total}" stroke-dashoffset="{total}"><animate attributeName="stroke-dashoffset" values="{total};0" dur="1.4s" begin="0.4s" fill="freeze"/></line>')
+    s.append(f'<rect x="36" y="{y0-22}" width="1128" height="34" rx="8" fill="{t["gold"]}" opacity="0.05"><animate attributeName="y" values="{y0-22};{y0+total-12};{y0-22}" dur="12s" begin="2.4s" repeatCount="indefinite"/></rect>')
+    for k,(h,msg,when) in enumerate(rows):
+        y=y0+k*dy; b=0.5+k*0.28
+        s.append(f'''<g opacity="0">{rise(b,10,0.55)}
+<rect x="45" y="{y-7}" width="14" height="14" rx="3" fill="{t['gold']}"><animate attributeName="opacity" values="1;0.62;1" dur="3.6s" begin="{b+1.4:.2f}s" repeatCount="indefinite"/></rect>
+<text x="78" y="{y+5}" font-family="{MONO}" font-size="16.5" font-weight="700" fill="{t['gold']}">{h}</text>
+<text x="212" y="{y+5}" font-family="{MONO}" font-size="16.5" fill="{t['text']}">{esc(msg)}</text>
+<text x="1164" y="{y+5}" text-anchor="end" font-family="{MONO}" font-size="14" fill="{t['faint']}">{when}</text></g>''')
+    s.append(f'<rect x="1086" y="{y0+total-14}" width="10" height="20" fill="{t["gold"]}"><animate attributeName="opacity" values="1;0;1" dur="0.9s" begin="2.2s" repeatCount="indefinite"/></rect>')
+    s.append(f'<g opacity="0">{rise(2.2,8,0.5)}<text x="36" y="{H-24}" font-family="{MONO}" font-size="13.5" fill="{t["muted"]}">Every demo is live — open any of them on your phone to check my work.</text></g>')
+    s.append('</svg>')
+    open(os.path.join(OUT,name),"w").write("".join(s))
+
+# ---------- stack ----------
+def build_stack(t, name):
+    W,H=1200,310
+    tiles=[
+      ("code","HTML5","#E34F26"),("hash","CSS3","#1572B6"),("js","JavaScript","#E8C51C"),
+      ("vscode","VS Code","#2FA8E0"),("git","Git & GitHub","#F05033"),("dev","Chrome DevTools","#3FB950"),
+      ("ps","Photoshop","#31A8FF"),("resp","Responsive Design","#FF8A3D"),
+    ]
+    def icon(kind, cx, cy, col):
+        if kind=="code": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="{col}">&lt;/&gt;</text>'
+        if kind=="hash": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="32" font-weight="700" fill="{col}">#</text>'
+        if kind=="js": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="{col}">JS</text>'
+        if kind=="vscode": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="{col}">&lt;&gt;</text>'
+        if kind=="ps": return f'<text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{MONO}" font-size="30" font-weight="700" fill="{col}">Ps</text>'
+        if kind=="git": return (f'<g stroke="{col}" stroke-width="3.5" fill="none"><circle cx="{cx-11}" cy="{cy+12}" r="5.5" fill="{col}"/><circle cx="{cx-11}" cy="{cy-13}" r="5.5" fill="{col}"/><circle cx="{cx+13}" cy="{cy-13}" r="5.5" fill="{col}"/><path d="M{cx-11} {cy+6} V{cy-7} M{cx-11} {cy-7} C{cx-11} {cy+2} {cx+13} {cy-2} {cx+13} {cy-7}"/></g>')
+        if kind=="dev": return (f'<g fill="none" stroke="{col}" stroke-width="3.5"><circle cx="{cx}" cy="{cy}" r="15"/><circle cx="{cx}" cy="{cy}" r="6" fill="{col}"/></g>')
+        return (f'<g fill="none" stroke="{col}" stroke-width="3.5"><rect x="{cx-9}" y="{cy-16}" width="18" height="32" rx="4"/><line x1="{cx-3}" y1="{cy+10}" x2="{cx+3}" y2="{cy+10}"/></g>')
+    s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
+    s.append(head(t,36,46,"stack  ls ~/stack | wc -l  8"))
+    tw,th,gap=262,96,20; x0,y0=36,72
+    for k,(glyph,label,col) in enumerate(tiles):
+        x=x0+(k%4)*(tw+gap); y=y0+(k//4)*(th+gap); b=0.35+k*0.13
+        s.append(f'''<g opacity="0">{rise(b,16,0.55)}
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="{5+k*0.3:.1f}s" begin="{b+0.6:.2f}s" repeatCount="indefinite"/>
+<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="{t['panel']}" stroke="{t['stroke']}"/>
+<rect x="{x}" y="{y}" width="{tw}" height="5" rx="2.5" fill="{col}"/>
+<defs><clipPath id="tile{k}"><rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14"/></clipPath></defs>
+<g clip-path="url(#tile{k})"><rect x="{x-70}" y="{y}" width="56" height="{th}" fill="#FFFFFF" opacity="0.05" transform="skewX(-14)"><animate attributeName="x" values="{x-70};{x+tw+30}" dur="6.5s" begin="{b+1.6:.2f}s" repeatCount="indefinite"/></rect></g>
+<circle cx="{x+tw/2}" cy="{y+40}" r="27" fill="{col}" opacity="0.10"><animate attributeName="r" values="25;29;25" dur="{4+k*0.2:.1f}s" repeatCount="indefinite"/></circle>
+{icon(glyph, x+tw/2, y+40, col)}
+<text x="{x+tw/2}" y="{y+80}" text-anchor="middle" font-family="{SANS}" font-size="16" font-weight="600" fill="{t['text']}">{esc(label)}</text></g></g>''')
+    s.append('</svg>')
+    open(os.path.join(OUT,name),"w").write("".join(s))
+
+# ---------- stats ----------
+def build_stats(t, name):
+    W,H=1200,440
+    s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
+    s.append(head(t,36,46,"stats"))
+    bars=[("142","live demos",142),("7","public repos",7),("4","Fiverr gigs",4),("7","platforms",7),("46","JS chapters",46)]
+    base=330; x0=70; bw=86; gap=44
+    maxsq=10
+    for k,(num,label,val) in enumerate(bars):
+        x=x0+k*(bw+gap); b=0.4+k*0.18
+        nsq=3+round(math.sqrt(val/142)*(maxsq-3))
+        sq=24
+        for q in range(maxsq):
+            yy=base-(q+1)*(sq+3)
+            s.append(f'<rect x="{x+(bw-sq)/2:.0f}" y="{yy}" width="{sq}" height="{sq}" rx="4" fill="{t["bar_track"]}" opacity="0.5"/>')
+        for q in range(nsq):
+            yy=base-(q+1)*(sq+3)
+            lvl=min(6, 2+q//3)
+            s.append(f'<rect x="{x+ (bw-sq)/2:.0f}" y="{yy}" width="{sq}" height="{sq}" rx="3" fill="{t["shades"][lvl]}" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.25s" begin="{b+q*0.09:.2f}s" fill="freeze"/></rect>')
+        steps=[0, round(val*0.35), round(val*0.7), val]
+        cnt=""
+        T=14.0  # count-up repeats forever: counts in 1.5s, holds the real number, then counts again
+        for si,sv in enumerate(steps):
+            last = si==len(steps)-1
+            start = si*0.5
+            end = 13.6 if last else (si+1)*0.5
+            kt = f"0;0.01;{(end-start)/T:.3f};{(end-start+0.2)/T:.3f};1"
+            cnt+=f'<text x="{x+bw/2}" y="{base+34}" text-anchor="middle" font-family="{MONO}" font-size="24" font-weight="700" fill="url(#goldg)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="{kt}" dur="{T}s" begin="{b+nsq*0.09+start:.2f}s" repeatCount="indefinite"/>{sv}</text>'
+        s.append(f'''<g>{cnt}
+<g opacity="0">{rise(b+nsq*0.09,8,0.5)}<text x="{x+bw/2}" y="{base+58}" text-anchor="middle" font-family="{MONO}" font-size="13.5" fill="{t['muted']}">{label}</text></g></g>''')
+    s.append(f'<line x1="50" y1="{base+4}" x2="700" y2="{base+4}" stroke="{t["stroke"]}" stroke-width="2"/>')
+    # right: languages
+    rx=740
+    s.append(f'<g opacity="0">{rise(0.5,8,0.5)}<text x="{rx}" y="96" font-family="{MONO}" font-size="16" font-weight="700" fill="{t["gold"]}">languages</text></g>')
+    langs=[("HTML","#E34F26",0.59),("JavaScript","#E8C51C",0.29),("CSS","#1572B6",0.12)]
+    # squares grid 20x7
+    cells=[]
+    for name_,col,frac in langs: cells += [col]*round(frac*140)
+    random.shuffle(cells)
+    gx,gy,cs= rx, 116, 17
+    for idx,col in enumerate(cells[:140]):
+        cx=gx+(idx%20)*cs; cy=gy+(idx//20)*cs
+        wave=f'<animate attributeName="opacity" values="0.95;0.72;0.95" dur="4.6s" begin="{2.4+idx*0.03:.2f}s" repeatCount="indefinite"/>' if idx%3==0 else ""
+        s.append(f'<rect x="{cx}" y="{cy}" width="13" height="13" rx="3" fill="{col}" opacity="0"><animate attributeName="opacity" values="0;0.95" dur="0.25s" begin="{0.6+idx*0.012:.2f}s" fill="freeze"/>{wave}</rect>')
+    ly=gy+7*cs+34
+    for k,(name_,col,frac) in enumerate(langs):
+        s.append(f'<g opacity="0">{rise(1.8+k*0.2,8,0.5)}<rect x="{rx}" y="{ly+k*30-12}" width="13" height="13" rx="3" fill="{col}"/><text x="{rx+22}" y="{ly+k*30}" font-family="{MONO}" font-size="15.5" fill="{t["text"]}">{name_}</text><text x="{rx+330}" y="{ly+k*30}" text-anchor="end" font-family="{MONO}" font-size="15.5" fill="{t["muted"]}">{round(frac*100)}%</text></g>')
+    s.append(f'<g opacity="0">{rise(2.6,8,0.5)}<text x="{rx}" y="{ly+108}" font-family="{MONO}" font-size="13" fill="{t["faint"]}">share of code in my public repos</text></g>')
+    s.append(f'<defs><clipPath id="barclip"><rect x="50" y="60" width="650" height="280"/></clipPath><linearGradient id="barshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.09"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#barclip)"><rect x="-160" y="60" width="150" height="280" fill="url(#barshine)" transform="skewX(-12)"><animate attributeName="x" values="-160;760" dur="7s" begin="2.8s" repeatCount="indefinite"/></rect></g>')
+    s.append('</svg>')
+    open(os.path.join(OUT,name),"w").write("".join(s))
+
+# ---------- milestones ----------
+def trophy(t, cx, cy, scale, begin):
+    cid=f"cup{cx}"
+    return f'''<g opacity="0">{rise(begin,18,0.6)}
+<g transform="translate({cx},{cy}) scale({scale})">
+<clipPath id="{cid}"><path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z"/></clipPath>
+<path d="M-34 -44 h68 v16 c0 26 -15 42 -34 42 c-19 0 -34 -16 -34 -42 z" fill="url(#goldg)"/>
+<path d="M-34 -38 c-20 -2 -26 20 -6 28" fill="none" stroke="{t['gold']}" stroke-width="6"/>
+<path d="M34 -38 c20 -2 26 20 6 28" fill="none" stroke="{t['gold']}" stroke-width="6"/>
+<rect x="-6" y="14" width="12" height="16" fill="{t['gold']}"/>
+<rect x="-22" y="30" width="44" height="9" rx="3" fill="{t['gold']}"/>
+<path d="M0 -34 l5 10 11 1.6 -8 7.8 1.9 11 -9.9 -5.2 -9.9 5.2 1.9 -11 -8 -7.8 11 -1.6 z" fill="{t['panel2']}"/>
+<g clip-path="url(#{cid})"><rect x="-40" y="-50" width="14" height="92" fill="#FFFFFF" opacity="0.22" transform="rotate(18)"><animateTransform attributeName="transform" type="translate" values="-30 0;90 0" dur="2.6s" begin="{begin+0.8}s" repeatCount="indefinite"/></rect></g>
+</g></g>'''
+
+def build_milestones(t, name):
+    W,H=1200,320
+    items=[("142","Live Demos","all open on your phone"),("7","Public Repos","code you can read"),
+           ("4","Fiverr Gigs","fixes · landing · portfolio"),("46","JS Chapters","learning, chapter by chapter")]
+    s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
+    s.append(head(t,36,46,"milestones"))
+    for k,(num,label,sub) in enumerate(items):
+        cx=180+k*280
+        s.append(f'<circle cx="{cx}" cy="150" r="62" fill="{t["gold"]}" opacity="0.10"><animate attributeName="r" values="58;66;58" dur="5.5s" begin="{k*0.4:.1f}s" repeatCount="indefinite"/></circle>')
+        s.append(trophy(t,cx,150,1.05,0.4+k*0.22))
+        s.append(f'''<g opacity="0">{rise(0.7+k*0.22,10,0.5)}
+<text x="{cx}" y="238" text-anchor="middle" font-family="{MONO}" font-size="27" font-weight="700" fill="url(#goldg)">{num}</text>
+<text x="{cx}" y="264" text-anchor="middle" font-family="{SANS}" font-size="16.5" font-weight="600" fill="{t['text']}">{label}</text>
+<text x="{cx}" y="288" text-anchor="middle" font-family="{MONO}" font-size="12.5" fill="{t['muted']}">{sub}</text></g>''')
+    s.append('</svg>')
+    open(os.path.join(OUT,name),"w").write("".join(s))
+
+# ---------- projects ----------
+def build_projects(t, name):
+    W,H=1200,600
+    thumbs={}
+    for f in ["bug-fix-case-study-desktop","agency-landing-desktop","dark-portfolio-desktop","online-shop-desktop"]:
+        thumbs[f]=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "thumbs", f"{f}.b64")).read().strip()
+    projs=[
+      ("Bug Fix Case Study","Before/after mobile fixes with screenshots","sajidmahmud24k-ai.github.io/portfolio-demos","bug-fix-case-study-desktop","#E34F26"),
+      ("Nova Studio Agency","Agency landing page — responsive sections","sajidmahmud24k-ai.github.io/portfolio-demos","agency-landing-desktop","#E8C51C"),
+      ("Dark Portfolio","Dark portfolio with smooth scrolling sections","sajidmahmud24k-ai.github.io/portfolio-demos","dark-portfolio-desktop","#1572B6"),
+      ("Online Shop","Shop front-end — product cards and cart UI","sajidmahmud24k-ai.github.io/portfolio-demos","online-shop-desktop","#3FB950"),
+    ]
+    s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">', bg(t,W,H)]
+    s.append(head(t,36,46,"projects  featured live demos"))
+    cw,ch,gap=552,238,24; x0,y0=36,72
+    for k,(nm,desc,url,thumb,col) in enumerate(projs):
+        x=x0+(k%2)*(cw+gap); y=y0+(k//2)*(ch+gap); b=0.4+k*0.2
+        s.append(f'''<defs><clipPath id="pclip{k}"><rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14"/></clipPath></defs>
+<g opacity="0">{rise(b,16,0.55)}
+<rect x="{x+3}" y="{y+7}" width="{cw}" height="{ch}" rx="14" fill="#000000" opacity="0.18"/>
+<rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14" fill="{t['panel']}" stroke="{t['stroke']}"/>
+<g clip-path="url(#pclip{k})">
+<image x="{x}" y="{y+30}" width="{cw}" height="132" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{thumbs[thumb]}" xlink:href="data:image/jpeg;base64,{thumbs[thumb]}"><animate attributeName="width" values="{cw};{cw+36};{cw}" dur="15s" begin="{b:.2f}s" repeatCount="indefinite"/><animate attributeName="height" values="132;141;132" dur="15s" begin="{b:.2f}s" repeatCount="indefinite"/><animate attributeName="x" values="{x};{x-18};{x}" dur="15s" begin="{b:.2f}s" repeatCount="indefinite"/><animate attributeName="y" values="{y+30};{y+25};{y+30}" dur="15s" begin="{b:.2f}s" repeatCount="indefinite"/></image>
+<rect x="{x-160}" y="{y+30}" width="130" height="132" fill="#FFFFFF" opacity="0.07" transform="skewX(-14)"><animate attributeName="x" values="{x-160};{x+cw+40}" dur="6.5s" begin="{b+2.2:.2f}s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="{x}" y="{y}" width="{cw}" height="30" rx="14" fill="{t['panel2']}"/>
+<circle cx="{x+20}" cy="{y+15}" r="5" fill="#FF5F57"/><circle cx="{x+38}" cy="{y+15}" r="5" fill="#FEBC2E"/><circle cx="{x+56}" cy="{y+15}" r="5" fill="#28C840"/>
+<text x="{x+74}" y="{y+20}" font-family="{MONO}" font-size="11.5" fill="{t['faint']}">{url}</text>
+<text x="{x+20}" y="{y+192}" font-family="{MONO}" font-size="18" font-weight="700" fill="{t['gold']}">{nm}</text>
+<rect x="{x+cw-86}" y="{y+174}" width="66" height="24" rx="12" fill="{t['green']}" opacity="0.16"/>
+<circle cx="{x+cw-70}" cy="{y+186}" r="4" fill="{t['green']}"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="{x+cw-60}" y="{y+191}" font-family="{MONO}" font-size="12" font-weight="700" fill="{t['green']}">LIVE</text>
+<text x="{x+20}" y="{y+216}" font-family="{SANS}" font-size="14.5" fill="{t['text']}">{esc(desc)}</text>
+<circle cx="{x+26}" cy="{y+228}" r="0" fill="{col}"/>
+<text x="{x+cw-20}" y="{y+216}" text-anchor="end" font-family="{MONO}" font-size="12" fill="{t['muted']}">HTML · CSS · JS</text>
+</g>''')
+    s.append('</svg>')
+    open(os.path.join(OUT,name),"w").write("".join(s))
+
+# ---------- footer ----------
+def build_footer(t, name):
+    W,H=1200,200
+    s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
+    s.append(f'''<defs><clipPath id="fclip1"><rect x="36" y="38" width="0" height="28"><animate attributeName="width" values="0;300" dur="1.1s" begin="0.3s" fill="freeze"/></rect></clipPath>
+<clipPath id="fclip2"><rect x="36" y="74" width="0" height="24"><animate attributeName="width" values="0;900" dur="1.8s" begin="1.5s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#fclip1)"><text x="36" y="58" font-family="{MONO}" font-size="19" fill="{t['text']}">$ git push origin main</text></g>
+<rect x="36" y="42" width="10" height="20" fill="{t['gold']}"><animate attributeName="x" values="36;326" dur="1.1s" begin="0.3s" fill="freeze"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;0.9;1" dur="1.4s" begin="0.3s" fill="freeze"/></rect>
+<g clip-path="url(#fclip2)"><text x="36" y="92" font-family="{MONO}" font-size="15" fill="{t['muted']}">Writing objects: 100% — thanks for stopping by. Let's build something clean &amp; fast.</text></g>
+<rect x="36" y="76" width="9" height="18" fill="{t['gold']}"><animate attributeName="x" values="36;896" dur="1.8s" begin="1.5s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="0.9s" begin="3.4s" repeatCount="indefinite"/></rect>''')
+    for q in range(56):
+        s.append(f'<rect x="{36+q*20}" y="118" width="15" height="15" rx="3.5" fill="{t["shades"][3+q%3]}" opacity="0.35"><animate attributeName="opacity" values="0.35;0.85;0.35" dur="4.2s" begin="{q*0.05:.2f}s" repeatCount="indefinite"/></rect>')
+    s.append(f'<g opacity="0">{rise(0.9,8,0.5)}<text x="36" y="172" font-family="{MONO}" font-size="13.5" fill="{t["faint"]}">Dhaka, Bangladesh (GMT+6) · I reply within a few hours</text></g>')
+    s.append('</svg>')
+    open(os.path.join(OUT,name),"w").write("".join(s))
+
+for theme,t in THEMES.items():
+    suf = "" if theme=="dark" else "-light"
+    build_hero(t, f"hero{suf}.svg")
+    build_about(t, f"about{suf}.svg")
+    build_stack(t, f"stack{suf}.svg")
+    build_stats(t, f"stats{suf}.svg")
+    build_milestones(t, f"milestones{suf}.svg")
+    build_projects(t, f"projects{suf}.svg")
+    build_footer(t, f"footer{suf}.svg")
+print("done", sorted(os.listdir(OUT)))

@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Fetch Sajid's real GitHub numbers and patch the profile card generators.
+
+Sources (all public; a GITHUB_TOKEN, when present, is used for higher rate limits):
+- contributions calendar + total: github.com/users/<u>/contributions fragment
+- commits (last year): github-readme-stats API card (same source the profile shows)
+- languages + public repo count: GitHub REST API
+Writes tools/numbers.json + tools/activity-data.json and patches the numbers in
+build.py / build2.py / activity.py. Demos (142), gigs (4), platforms (7) and
+JS chapters (46) stay manual in numbers.json -- edit them there when they change.
+"""
+import json, os, re, sys, urllib.request
+from datetime import date, timedelta
+
+USER = "sajidmahmud24k-ai"
+TOOLS = os.path.dirname(os.path.abspath(__file__))
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
+
+def fetch(url, accept=None):
+    h = {"User-Agent": "sajid-profile-auto-update"}
+    if accept: h["Accept"] = accept
+    if TOKEN and "api.github.com" in url: h["Authorization"] = f"Bearer {TOKEN}"
+    return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=30).read().decode("utf-8", "replace")
+
+def get_calendar():
+    html = fetch(f"https://github.com/users/{USER}/contributions")
+    days = {}
+    for d, lvl in re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d)"', html):
+        days[d] = int(lvl)
+    if not days:
+        for lvl, d in re.findall(r'data-level="(\d)"[^>]*data-date="(\d{4}-\d{2}-\d{2})"', html):
+            days[d] = int(lvl)
+    m = re.search(r"([\d,]+)\s+contributions", html)
+    total = int(m.group(1).replace(",", "")) if m else None
+    return days, total
+
+def streaks(days):
+    today = date.today()
+    def lvl(d): return days.get(d.isoformat(), 0)
+    cur, d = 0, today
+    if lvl(d) == 0: d -= timedelta(days=1)
+    while lvl(d) > 0:
+        cur += 1; d -= timedelta(days=1)
+    best, run = 0, 0
+    for ds in sorted(days):
+        run = run + 1 if days[ds] > 0 else 0
+        best = max(best, run)
+    return cur, best
+
+def get_commits():
+    svg = fetch(f"https://github-readme-stats.vercel.app/api?username={USER}&show_icons=true")
+    m = re.search(r"Total Commits\s*\(last year\)\s*:\s*([\d,]+)", svg)
+    return int(m.group(1).replace(",", "")) if m else None
+
+def get_languages_and_repos():
+    repos = json.loads(fetch(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner", "application/vnd.github+json"))
+    tot = {}
+    for r in repos:
+        for k, v in json.loads(fetch(r["languages_url"], "application/vnd.github+json")).items():
+            tot[k] = tot.get(k, 0) + v
+    s = sum(tot.values())
+    order = ["HTML", "JavaScript", "CSS"]
+    raw = {k: tot.get(k, 0) / s * 100 for k in order}
+    fl = {k: int(v) for k, v in raw.items()}
+    rest = 100 - sum(fl.values())
+    for k in sorted(order, key=lambda k: -(raw[k] - fl[k]))[:rest]:
+        fl[k] += 1
+    return fl, len(repos)
+
+def patch(path, subs):
+    s = open(path).read()
+    for old, new in subs:
+        if new.split("#")[0].strip() in s:
+            continue  # already patched (idempotent reruns)
+        if not re.search(old, s):
+            raise SystemExit(f"patch target not found in {path}: {old}")
+        s = re.sub(old, new, s, count=1)
+    open(path, "w").write(s)
+
+def main():
+    days, total = get_calendar()
+    cur, best = streaks(days)
+    commits = get_commits()
+    langs, repos = get_languages_and_repos()
+    today = date.today()
+    nums_path = os.path.join(TOOLS, "numbers.json")
+    nums = json.load(open(nums_path)) if os.path.exists(nums_path) else {}
+    nums.update({
+        "contributions": total, "commits": commits, "repos": repos,
+        "current_streak": cur, "longest_streak": best,
+        "languages": langs, "updated": today.isoformat(),
+        "demos": nums.get("demos", 142), "gigs": nums.get("gigs", 4),
+        "platforms": nums.get("platforms", 7), "js_chapters": nums.get("js_chapters", 46),
+    })
+    nums["series28"] = [days.get((today - timedelta(days=27 - i)).isoformat(), 0) for i in range(28)]
+    json.dump(nums, open(nums_path, "w"), indent=1)
+    print("numbers:", nums)
+
+    # activity-data.json in the original format: cells [x, y, level], x=2+week*16, y=2+day*16 (Sun..Sat)
+    first = min(date.fromisoformat(d) for d in days)
+    start_sun = first - timedelta(days=(first.weekday() + 1) % 7)
+    cells, weekly = [], []
+    d = start_sun
+    while d <= today:
+        week_sum = 0
+        for di in range(7):
+            dd = d + timedelta(days=di)
+            lv = days.get(dd.isoformat(), 0)
+            cells.append([2 + ((dd - start_sun).days // 7) * 16, 2 + di * 16, lv])
+            week_sum += lv
+        weekly.append(week_sum)
+        d += timedelta(days=7)
+    json.dump({"weekly": weekly, "cells": cells}, open(os.path.join(TOOLS, "activity-data.json"), "w"))
+
+    demos, gigs, plats, js = nums["demos"], nums["gigs"], nums["platforms"], nums["js_chapters"]
+    h, j, c = langs["HTML"], langs["JavaScript"], langs["CSS"]
+    patch(os.path.join(TOOLS, "build.py"), [
+        (r'strip=\[\("[^"]*","LIVE DEMOS"\),\("[^"]*","CONTRIBUTIONS"\),\("[^"]*","COMMITS"\),\("[^"]*","REPOS"\)\]',
+         f'strip=[("{demos}","LIVE DEMOS"),("{total}","CONTRIBUTIONS"),("{commits}","COMMITS"),("{repos}","REPOS")]'),
+        (r'bars=\[\("[^"]*","live demos",\d+\),\("[^"]*","public repos",\d+\),\("[^"]*","Fiverr gigs",\d+\),\("[^"]*","platforms",\d+\),\("[^"]*","JS chapters",\d+\)\]',
+         f'bars=[("{demos}","live demos",{demos}),("{repos}","public repos",{repos}),("{gigs}","Fiverr gigs",{gigs}),("{plats}","platforms",{plats}),("{js}","JS chapters",{js})]'),
+        (r'langs=\[\("HTML","#E34F26",[\d.]+\)\s*,\("JavaScript","#E8C51C",[\d.]+\)\s*,\("CSS","#1572B6",[\d.]+\)\]',
+         f'langs=[("HTML","#E34F26",{h/100:.2f}),("JavaScript","#E8C51C",{j/100:.2f}),("CSS","#1572B6",{c/100:.2f})]'),
+        (r'items=\[\("[^"]*","Live Demos","all open on your phone"\),\("[^"]*","Public Repos","code you can read"\),\s*\("[^"]*","Fiverr Gigs","fixes · landing · portfolio"\),\("[^"]*","JS Chapters","learning, chapter by chapter"\)\]',
+         f'items=[("{demos}","Live Demos","all open on your phone"),("{repos}","Public Repos","code you can read"),\n           ("{gigs}","Fiverr Gigs","fixes · landing · portfolio"),("{js}","JS Chapters","learning, chapter by chapter")]'),
+    ])
+    first_contrib = min(d for d in days if days[d] > 0)
+    fc = date.fromisoformat(first_contrib)
+    patch(os.path.join(TOOLS, "build2.py"), [
+        (r'rows=\[\("[^"]*","total contributions"\),\("[^"]*","current streak"\),\("[^"]*","longest streak"\)\]',
+         f'rows=[("{total}","total contributions"),("{cur}","current streak"),("{best}","longest streak")]'),
+        (r'\("HTML","[^"]*%",300,205,94', f'("HTML","{h}%",300,205,94'),
+        (r'\("JavaScript","[^"]*%",545,165,66', f'("JavaScript","{j}%",545,165,66'),
+        (r'\("CSS","[^"]*%",690,255,48', f'("CSS","{c}%",690,255,48'),
+    ])
+    # streak date labels: first contribution + today
+    s2 = open(os.path.join(TOOLS, "build2.py")).read()
+    s2 = re.sub(r'(text-anchor="end" font-family="\{MONO\}" font-size="11\.5" fill="\{t\["muted"\]\}">)[A-Z][a-z]{2} \d+(</text>\')',
+                lambda m: m.group(1) + fc.strftime("%b %-d") + m.group(2), s2, count=1)
+    s2 = re.sub(r'(text-anchor="end" font-family="\{MONO\}" font-size="11\.5" fill="\{t\["muted"\]\}">)[A-Z][a-z]{2} \d+(</text>\')',
+                lambda m: m.group(1) + today.strftime("%b %-d") + m.group(2), s2, count=1)
+    open(os.path.join(TOOLS, "build2.py"), "w").write(s2)
+
+    # activity.py: last 28 days ending today
+    labels = []
+    for i in (0, 8, 15, 22, 27):
+        dd = today - timedelta(days=27 - i)
+        labels.append((i, dd.strftime("%b %-d")))
+    patch(os.path.join(TOOLS, "activity.py"), [
+        (r'series=days.*', 'series=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "numbers.json")))["series28"]  # last 28 days ending today'),
+        (r'labels=\[.*\]', f'labels={labels}'),
+    ])
+    print("patched generators for", today.isoformat())
+
+if __name__ == "__main__":
+    main()
