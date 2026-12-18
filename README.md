@@ -54,9 +54,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sajidmahmud24k-ai&bg_color=0B1428&color=E9EFF8&line=F5C542&point=FF8A3D&area=true&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sajidmahmud24k-ai&bg_color=FFF7E0&color=1E2A3A&line=B8860B&point=E06A12&area=true&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sajidmahmud24k-ai&bg_color=0B1428&color=E9EFF8&line=F5C542&point=FF8A3D&area=true&hide_border=true" alt="Contribution activity graph" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+  <img src="assets/activity.svg" alt="Contribution activity — last 28 days" width="100%">
 </picture>
 
 <picture>
