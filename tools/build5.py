@@ -19,7 +19,7 @@ def build_film(t, name):
     W,H=1200,300
     thumbs={f: open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "thumbs", f"{f}.b64")).read().strip() for f,_,_ in ITEMS}
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">', bg(t,W,H)]
-    s.append(head(t,36,46,"demo reel — newest first",num="13"))
+    s.append(head(t,36,46,"demo reel — newest first",num="14"))
     fw,fh,gap=308,150,18; y=78
     seg=len(ITEMS)*(fw+gap)
     def row(xoff):

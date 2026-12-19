@@ -92,7 +92,7 @@ def build_socials(t, name):
       ("Gmail","sajidmahmud24k","#EA4335","@"),
     ]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"find me  everywhere",num="15"))
+    s.append(head(t,36,46,"find me  everywhere",num="16"))
     bw,bh,gap=132,86,10; x0,y0=36,72
     for k,(nm,handle,col,glyph) in enumerate(items):
         x=x0+k*(bw+gap); y=y0; b=0.35+k*0.12

@@ -122,6 +122,28 @@ def main():
     json.dump(nums, open(nums_path, "w"), indent=1)
     print("numbers:", nums)
 
+    # featured repositories for the repositories card (real API data)
+    try:
+        repo_list = json.loads(fetch(f"https://api.github.com/users/{USER}/repos?per_page=100&sort=pushed"))
+        featured = []
+        for want in ["portfolio-demos", "dola-fashion-website", "sajidmahmud24k-ai"]:
+            for rp in repo_list:
+                if rp.get("name") == want:
+                    featured.append({
+                        "name": rp["name"],
+                        "description": rp.get("description") or "",
+                        "language": rp.get("language") or "HTML",
+                        "stars": rp.get("stargazers_count", 0),
+                        "forks": rp.get("forks_count", 0),
+                        "pushed": (rp.get("pushed_at") or "")[:10],
+                    })
+                    break
+        if featured:
+            json.dump(featured, open(os.path.join(TOOLS, "repos.json"), "w"), indent=1)
+            print("repos:", featured)
+    except Exception as e:
+        print("repos fetch failed, keeping previous repos.json:", e)
+
     # activity-data.json in the original format: cells [x, y, level], x=2+week*16, y=2+day*16 (Sun..Sat)
     first = min(date.fromisoformat(d) for d in days)
     start_sun = first - timedelta(days=(first.weekday() + 1) % 7)
