@@ -6,22 +6,14 @@
   <img src="assets/hero.svg" alt="Sajid Mahmud — front-end web designer, Dhaka" width="100%">
 </picture>
 
-[![Fiverr — hire me](assets/badge-fiverr.svg#gh-dark-mode-only)](https://www.fiverr.com/sajidmahmud24k)
-[![Fiverr — hire me](assets/badge-fiverr-light.svg#gh-light-mode-only)](https://www.fiverr.com/sajidmahmud24k)
-[![Upwork — hire me](assets/badge-upwork.svg#gh-dark-mode-only)](https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7)
-[![Upwork — hire me](assets/badge-upwork-light.svg#gh-light-mode-only)](https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7)
-[![Freelancer — hire me](assets/badge-freelancer.svg#gh-dark-mode-only)](https://www.freelancer.com/u/sajidmahmud24k)
-[![Freelancer — hire me](assets/badge-freelancer-light.svg#gh-light-mode-only)](https://www.freelancer.com/u/sajidmahmud24k)
-[![LinkedIn — connect](assets/badge-linkedin.svg#gh-dark-mode-only)](https://www.linkedin.com/in/sajid-mahmud-frontend/)
-[![LinkedIn — connect](assets/badge-linkedin-light.svg#gh-light-mode-only)](https://www.linkedin.com/in/sajid-mahmud-frontend/)
-[![Contra — hire me](assets/badge-contra.svg#gh-dark-mode-only)](https://contra.com/sajidmahmud)
-[![Contra — hire me](assets/badge-contra-light.svg#gh-light-mode-only)](https://contra.com/sajidmahmud)
-[![PeoplePerHour — hire me](assets/badge-peopleperhour.svg#gh-dark-mode-only)](https://pph.me/sajidmahmud24k)
-[![PeoplePerHour — hire me](assets/badge-peopleperhour-light.svg#gh-light-mode-only)](https://pph.me/sajidmahmud24k)
-[![142 live demos](assets/badge-demos.svg#gh-dark-mode-only)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
-[![142 live demos](assets/badge-demos-light.svg#gh-light-mode-only)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
-[![Email Sajid Mahmud — sajidmahmud24k@gmail.com](assets/badge-email.svg#gh-dark-mode-only)](mailto:sajidmahmud24k@gmail.com)
-[![Email Sajid Mahmud — sajidmahmud24k@gmail.com](assets/badge-email-light.svg#gh-light-mode-only)](mailto:sajidmahmud24k@gmail.com)
+<a href="https://www.fiverr.com/sajidmahmud24k"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-fiverr.svg"><source media="(prefers-color-scheme: light)" srcset="assets/badge-fiverr-light.svg"><img src="assets/badge-fiverr.svg" alt="Fiverr — hire me" width="380"></picture></a>
+<a href="https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-upwork.svg"><source media="(prefers-color-scheme: light)" srcset="assets/badge-upwork-light.svg"><img src="assets/badge-upwork.svg" alt="Upwork — hire me" width="380"></picture></a>
+<a href="https://www.freelancer.com/u/sajidmahmud24k"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-freelancer.svg"><source media="(prefers-color-scheme: light)" srcset="assets/badge-freelancer-light.svg"><img src="assets/badge-freelancer.svg" alt="Freelancer — hire me" width="380"></picture></a>
+<a href="https://www.linkedin.com/in/sajid-mahmud-frontend/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin.svg"><source media="(prefers-color-scheme: light)" srcset="assets/badge-linkedin-light.svg"><img src="assets/badge-linkedin.svg" alt="LinkedIn — connect" width="380"></picture></a>
+<a href="https://contra.com/sajidmahmud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-contra.svg"><source media="(prefers-color-scheme: light)" srcset="assets/badge-contra-light.svg"><img src="assets/badge-contra.svg" alt="Contra — hire me" width="380"></picture></a>
+<a href="https://pph.me/sajidmahmud24k"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-peopleperhour.svg"><source media="(prefers-color-scheme: light)" srcset="assets/badge-peopleperhour-light.svg"><img src="assets/badge-peopleperhour.svg" alt="PeoplePerHour — hire me" width="380"></picture></a>
+<a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-demos.svg"><source media="(prefers-color-scheme: light)" srcset="assets/badge-demos-light.svg"><img src="assets/badge-demos.svg" alt="142 live demos" width="380"></picture></a>
+<a href="mailto:sajidmahmud24k@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-email.svg"><source media="(prefers-color-scheme: light)" srcset="assets/badge-email-light.svg"><img src="assets/badge-email.svg" alt="Email Sajid Mahmud — sajidmahmud24k@gmail.com" width="560"></picture></a>
 
 <img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=PROFILE%20VIEWS&color=F5C542&style=for-the-badge" alt="Profile views">
 
@@ -114,9 +106,15 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/film.svg?v=15">
-  <source media="(prefers-color-scheme: light)" srcset="assets/film-light.svg?v=15">
-  <img src="assets/film.svg?v=15" alt="Demo reel — scrolling screenshots of live demos" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/repos.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/repos-light.svg">
+  <img src="assets/repos.svg" alt="Repositories — portfolio-demos, dola-fashion-website and this profile, all public" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/film.svg?v=17">
+  <source media="(prefers-color-scheme: light)" srcset="assets/film-light.svg?v=17">
+  <img src="assets/film.svg?v=17" alt="Demo reel — scrolling screenshots of live demos" width="100%">
 </picture>
 
 ### Featured work — newest first
@@ -163,9 +161,9 @@
 **[→ All 142 live demos](https://github.com/sajidmahmud24k-ai/portfolio-demos)**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work.svg?v=15">
-  <source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg?v=15">
-  <img src="assets/work.svg?v=15" alt="Work with me — Fix $15, Landing $20, Portfolio $15" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work.svg?v=17">
+  <source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg?v=17">
+  <img src="assets/work.svg?v=17" alt="Work with me — Fix $15, Landing $20, Portfolio $15" width="100%">
 </picture>
 
 ### Services
@@ -216,9 +214,9 @@ Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — th
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/socials.svg?v=15">
-  <source media="(prefers-color-scheme: light)" srcset="assets/socials-light.svg?v=15">
-  <img src="assets/socials.svg?v=15" alt="Find me everywhere — Fiverr, Upwork, Freelancer, LinkedIn, Contra, PeoplePerHour, YouTube, Gmail" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/socials.svg?v=17">
+  <source media="(prefers-color-scheme: light)" srcset="assets/socials-light.svg?v=17">
+  <img src="assets/socials.svg?v=17" alt="Find me everywhere — Fiverr, Upwork, Freelancer, LinkedIn, Contra, PeoplePerHour, YouTube, Gmail" width="100%">
 </picture>
 
 </div>
