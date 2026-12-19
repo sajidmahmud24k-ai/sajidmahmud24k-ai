@@ -224,7 +224,6 @@ def main():
         dd = today - timedelta(days=27 - i)
         labels.append((i, dd.strftime("%b %-d")))
     patch(os.path.join(TOOLS, "activity.py"), [
-        (r'series=days.*', 'series=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "numbers.json")))["series28"]  # last 28 days ending today'),
         (r'labels=\[.*\]', f'labels={labels}'),
     ])
     print("patched generators for", today.isoformat())
