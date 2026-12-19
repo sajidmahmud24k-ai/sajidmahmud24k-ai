@@ -33,7 +33,7 @@ def build_streak(t, name):
     # right stats panel
     px=1006
     s.append(f'<rect x="{px}" y="84" width="158" height="196" rx="14" fill="{t["panel"]}" stroke="{t["stroke"]}"/>')
-    rows=[("349","total contributions"),("5","current streak"),("7","longest streak")]
+    rows=[("353","total contributions"),("5","current streak"),("7","longest streak")]
     for k,(num,lab) in enumerate(rows):
         y=128+k*62
         ring=(f'<circle cx="{px+79}" cy="{y-12}" r="20" fill="none" stroke="url(#goldg)" stroke-width="3.5" stroke-dasharray="50 76" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-126" dur="5s" repeatCount="indefinite"/></circle>'
