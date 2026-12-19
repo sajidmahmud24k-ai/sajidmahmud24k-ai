@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets tools/numbers.json tools/activity-data.json tools/repos.json tools/build.py tools/build2.py tools/build7.py tools/activity.py
+          git add assets tools/numbers.json tools/activity-data.json tools/repos.json tools/build.py tools/build2.py tools/build3.py tools/build7.py tools/build8.py tools/activity.py
           if git diff --cached --quiet; then
             echo "numbers unchanged, nothing to commit"
           else
