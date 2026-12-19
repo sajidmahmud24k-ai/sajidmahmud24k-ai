@@ -32,10 +32,10 @@
 <rect x="318" y="90" width="64" height="22" rx="11" fill="none" stroke="#22345E"/>
 <text x="350" y="105" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#93A5C4">Public</text>
 <line x1="58" y1="126" x2="382" y2="126" stroke="#22345E"/>
-<text x="58" y="164" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">142 live practice demos — landing pages,</text><text x="58" y="185" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">shops, portfolios and tools, every one open</text><text x="58" y="206" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">on your phone</text>
+<text x="58" y="164" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">142 live HTML/CSS practice demos —</text><text x="58" y="185" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">responsive landing pages, layout fixes,</text><text x="58" y="206" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">portfolio pages. Practice concepts, not</text>
 <circle cx="65" cy="242" r="6" fill="#E34F26"><animate attributeName="opacity" values="1;0.5;1" dur="2.8s" begin="1.1s" repeatCount="indefinite"/></circle>
 <text x="78" y="247" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#E9EFF8">HTML</text>
-<text x="382" y="247" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7E93B5">updated yesterday</text>
+<text x="382" y="247" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7E93B5">updated 2 days ago</text>
 
 </g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.53s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.53s" fill="freeze"/>
 <rect x="423" y="78" width="368" height="196" rx="14" fill="#000000" opacity="0.18"/>
@@ -46,10 +46,10 @@
 <rect x="702" y="90" width="64" height="22" rx="11" fill="none" stroke="#22345E"/>
 <text x="734" y="105" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#93A5C4">Public</text>
 <line x1="442" y1="126" x2="766" y2="126" stroke="#22345E"/>
-<text x="442" y="164" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">Tailoring website with home measurement</text><text x="442" y="185" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">booking, fabric browsing and an outfit price</text><text x="442" y="206" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">builder</text>
-<circle cx="449" cy="242" r="6" fill="#E34F26"><animate attributeName="opacity" values="1;0.5;1" dur="2.8s" begin="1.3s" repeatCount="indefinite"/></circle>
-<text x="462" y="247" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#E9EFF8">HTML</text>
-<text x="766" y="247" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7E93B5">updated 5 days ago</text>
+<text x="442" y="164" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">Dola Fashion — custom tailoring and home</text><text x="442" y="185" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">measurement website (demo)</text>
+<circle cx="449" cy="242" r="6" fill="#E8C51C"><animate attributeName="opacity" values="1;0.5;1" dur="2.8s" begin="1.3s" repeatCount="indefinite"/></circle>
+<text x="462" y="247" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#E9EFF8">JavaScript</text>
+<text x="766" y="247" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7E93B5">updated 6 days ago</text>
 
 </g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.71s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.71s" fill="freeze"/>
 <rect x="807" y="78" width="368" height="196" rx="14" fill="#000000" opacity="0.18"/>
@@ -60,9 +60,9 @@
 <rect x="1086" y="90" width="64" height="22" rx="11" fill="none" stroke="#22345E"/>
 <text x="1118" y="105" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#93A5C4">Public</text>
 <line x1="826" y1="126" x2="1150" y2="126" stroke="#22345E"/>
-<text x="826" y="164" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">This profile — animated cards that rebuild</text><text x="826" y="185" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">themselves every morning from real GitHub</text><text x="826" y="206" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">numbers</text>
+<text x="826" y="164" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">Sajid Mahmud — Front-End Developer. HTML/CSS</text><text x="826" y="185" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">fixes and responsive landing pages. 142 live</text><text x="826" y="206" font-family="Sora, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#93A5C4">practice demos.</text>
 <circle cx="833" cy="242" r="6" fill="#3572A5"><animate attributeName="opacity" values="1;0.5;1" dur="2.8s" begin="1.5s" repeatCount="indefinite"/></circle>
 <text x="846" y="247" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#E9EFF8">Python</text>
-<text x="1150" y="247" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7E93B5">updated yesterday</text>
-
+<text x="1150" y="247" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7E93B5">updated today</text>
+<text x="954" y="247" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5C4">★ 3   ⑂ 1</text>
 </g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 8;0 0" dur="0.5s" begin="1.4s" fill="freeze"/><text x="52" y="312" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#7E93B5">every repository is public — open the code, check the commits, run the demos</text></g></svg>
