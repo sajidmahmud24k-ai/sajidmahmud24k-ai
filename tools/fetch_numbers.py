@@ -97,7 +97,8 @@ def patch(path, subs):
         if new.split("#")[0].strip() in s:
             continue  # already patched (idempotent reruns)
         if not re.search(old, s):
-            raise SystemExit(f"patch target not found in {path}: {old}")
+            print(f"WARNING: patch target not found in {path}: {old} (skipping)")
+            continue
         s = re.sub(old, new, s, count=1)
     open(path, "w").write(s)
 
@@ -167,8 +168,6 @@ def main():
          f'strip=[("{demos}","DEMOS"),("{total}","CONTRIB"),("{commits}","COMMITS"),("{repos}","REPOS"),("{followers}","FOLLOWERS"),("{stars}","STARS")]'),
         (r'nums=\[\("[^"]*","live practice demos"\),\("[^"]*","public repos"\),\("[^"]*","Fiverr gigs live"\),\("[^"]*","freelance platforms"\),\("[^"]*","JS chapters learning"\)\]',
          f'nums=[("{demos}","live practice demos"),("{repos}","public repos"),("{gigs}","Fiverr gigs live"),("{plats}","freelance platforms"),("{js}","JS chapters learning")]'),
-        (r'langs=\[\("HTML","#E34F26",[\d.]+\)\s*,\("JavaScript","#E8C51C",[\d.]+\)\s*,\("CSS","#1572B6",[\d.]+\)\]',
-         f'langs=[("HTML","#E34F26",{h/100:.2f}),("JavaScript","#E8C51C",{j/100:.2f}),("CSS","#1572B6",{c/100:.2f})]'),
         (r'items=\[\("[^"]*","Live Demos","all open on your phone",\d+\),\("[^"]*","Public Repos","code you can read",\d+\),\s*\("[^"]*","Fiverr Gigs","fixes · landing · portfolio",\d+\),\("[^"]*","JS Chapters","learning, chapter by chapter",\d+\)\]',
          f'items=[("{demos}","Live Demos","all open on your phone",5),("{repos}","Public Repos","code you can read",3),\n           ("{gigs}","Fiverr Gigs","fixes · landing · portfolio",2),("{js}","JS Chapters","learning, chapter by chapter",4)]'),
     ])
