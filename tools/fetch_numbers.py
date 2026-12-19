@@ -102,6 +102,16 @@ def patch(path, subs):
         s = re.sub(old, new, s, count=1)
     open(path, "w").write(s)
 
+def count_demos(fallback):
+    """Count live demos from the portfolio-demos README table (rows with a demo link)."""
+    try:
+        readme = fetch(f"https://raw.githubusercontent.com/{USER}/portfolio-demos/main/README.md")
+        n = sum(1 for line in readme.splitlines() if line.strip().startswith("|") and "github.io" in line)
+        return n if n > 0 else fallback
+    except Exception as e:
+        print("WARNING: demo count failed, keeping", fallback, e)
+        return fallback
+
 def main():
     days, levels, total = get_calendar()
     cur, best = streaks(days)
@@ -116,7 +126,7 @@ def main():
         "current_streak": cur, "longest_streak": best,
         "languages": langs, "updated": today.isoformat(), "series_is_counts": bool(TOKEN),
         "followers": followers, "following": following, "stars": stars,
-        "demos": nums.get("demos", 142), "gigs": nums.get("gigs", 4),
+        "demos": count_demos(nums.get("demos", 142)), "gigs": nums.get("gigs", 4),
         "platforms": nums.get("platforms", 7), "js_chapters": nums.get("js_chapters", 46),
     })
     nums["series28"] = [days.get((today - timedelta(days=27 - i)).isoformat(), 0) for i in range(28)]
@@ -164,6 +174,9 @@ def main():
     demos, gigs, plats, js = nums["demos"], nums["gigs"], nums["platforms"], nums["js_chapters"]
     h, j, c = langs["HTML"], langs["JavaScript"], langs["CSS"]
     patch(os.path.join(TOOLS, "build.py"), [
+        (r'>\d+ live demos<', f'>{demos} live demos<'),
+        (r'\d+ live practice demos published', f'{demos} live practice demos published'),
+        (r'what I have built  ·  \d+ demos by type', f'what I have built  ·  {demos} demos by type'),
         (r'strip=\[\("[^"]*","DEMOS"\),\("[^"]*","CONTRIB"\),\("[^"]*","COMMITS"\),\("[^"]*","REPOS"\),\("[^"]*","FOLLOWERS"\),\("[^"]*","STARS"\)\]',
          f'strip=[("{demos}","DEMOS"),("{total}","CONTRIB"),("{commits}","COMMITS"),("{repos}","REPOS"),("{followers}","FOLLOWERS"),("{stars}","STARS")]'),
         (r'nums=\[\("[^"]*","live practice demos"\),\("[^"]*","public repos"\),\("[^"]*","Fiverr gigs live"\),\("[^"]*","freelance platforms"\),\("[^"]*","JS chapters learning"\)\]',
@@ -190,6 +203,19 @@ def main():
     patch(os.path.join(TOOLS, "build7.py"), [
         (r'DONUT=\[\("HTML","#E34F26",\d+\),\("JavaScript","#E8C51C",\d+\),\("CSS","#1572B6",\d+\),\("Python","#3572A5",\d+\)\]',
          f'DONUT=[("HTML","#E34F26",{h}),("JavaScript","#E8C51C",{j}),("CSS","#1572B6",{c}),("Python","#3572A5",{langs.get("Python",0)})]'),
+    ])
+
+    patch(os.path.join(TOOLS, "build3.py"), [
+        (r'\("Demos","\d+ live practice demos"\)', f'("Demos","{demos} live practice demos")'),
+    ])
+
+    patch(os.path.join(TOOLS, "build7.py"), [
+        (r'"\d+ live practice demos, every one of them open on your phone\."', f'"{demos} live practice demos, every one of them open on your phone."'),
+        (r'\("\d+ live demos",540\)', f'("{demos} live demos",540)'),
+    ])
+
+    patch(os.path.join(TOOLS, "build8.py"), [
+        (r'\("demos","LIVE DEMOS","\d+"', f'("demos","LIVE DEMOS","{demos}"'),
     ])
 
     # activity.py: last 28 days ending today
