@@ -121,27 +121,34 @@
 
 <table>
   <tr>
+    <td align="center" colspan="2">
+      <a href="https://sajidmahmud24k-ai.github.io/neonforge-game-portfolio/"><img src="https://sajidmahmud24k-ai.github.io/neonforge-game-portfolio/assets/keyart.jpg" alt="EMBERFALL — cinematic game announcement site" width="100%"></a><br>
+      <b><a href="https://sajidmahmud24k-ai.github.io/neonforge-game-portfolio/">EMBERFALL — Game Announcement Site</a></b><br>
+      Intro trailer with music · WebGL world tour · heroes &amp; editions · Dec 20, 2026
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/dola-fashion-desktop.png" alt="Dola Fashion" width="100%"></a><br>
+      <b><a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/">Dola Fashion</a></b><br>
+      Tailoring site — home measurement booking, price builder · Dec 14, 2026
+    </td>
     <td align="center" width="50%">
       <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/bug-fix-case-study-desktop.png" alt="Bug Fix Case Study" width="100%"></a><br>
       <b><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/">Bug Fix Case Study</a></b><br>
       Drag the slider — before / after a mobile layout fix · Dec 15, 2026
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/agency-landing/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/agency-landing-desktop.png" alt="Nova Studio Agency" width="100%"></a><br>
       <b><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/agency-landing/">Nova Studio Agency</a></b><br>
       Responsive agency landing page · Dec 15, 2026
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/dhaka-adda-cafe/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/dhaka-adda-cafe-desktop.png" alt="Dhaka Adda Café" width="100%"></a><br>
       <b><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/dhaka-adda-cafe/">Dhaka Adda Café</a></b><br>
       Café landing page with menu and booking · Dec 15, 2026
-    </td>
-    <td align="center" width="50%">
-      <a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/"><img src="https://raw.githubusercontent.com/sajidmahmud24k-ai/portfolio-demos/main/screenshots/dola-fashion-desktop.png" alt="Dola Fashion" width="100%"></a><br>
-      <b><a href="https://sajidmahmud24k-ai.github.io/dola-fashion-website/">Dola Fashion</a></b><br>
-      Tailoring site — home measurement booking, price builder · Dec 14, 2026
     </td>
   </tr>
   <tr>
@@ -158,7 +165,7 @@
   </tr>
 </table>
 
-**[→ All 142 live demos](https://github.com/sajidmahmud24k-ai/portfolio-demos)**
+**[→ All 144 live demos](https://github.com/sajidmahmud24k-ai/portfolio-demos)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work.svg?v=17">
