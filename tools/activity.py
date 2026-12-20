@@ -49,7 +49,7 @@ def build(t, name):
             s.append(f'<circle cx="{x+12}" cy="{y:.0f}" r="3.5" fill="{t["orange"]}" opacity="0">{rise(1.7+i*0.04,0,0.4)}<animate attributeName="r" values="3.5;4.8;3.5" dur="3.4s" begin="{2.2+i*0.09:.2f}s" repeatCount="indefinite"/></circle>')
     s.append(f'<line x1="{x0-14}" y1="{yb+2}" x2="{x0+28*cw}" y2="{yb+2}" stroke="{t["stroke"]}" stroke-width="2"/>')
     # date labels: series ends Dec 18, 2026 (Fri). start = Nov 21
-    labels=[(0, 'Nov 22'), (8, 'Nov 30'), (15, 'Dec 7'), (22, 'Dec 14'), (27, 'Dec 19')]
+    labels=[(0, 'Nov 23'), (8, 'Dec 1'), (15, 'Dec 8'), (22, 'Dec 15'), (27, 'Dec 20')]
     for i,lab in labels:
         s.append(f'<text x="{x0+i*cw+12}" y="{yb+26}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{t["muted"]}">{lab}</text>')
     _note="contributions per day · account since Nov 29, 2026" if IS_COUNTS else "daily activity level from contribution squares · account since Nov 29, 2026"
