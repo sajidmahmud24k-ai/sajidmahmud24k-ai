@@ -1,22 +1,21 @@
 {
- "contributions": 354,
- "commits": 346,
- "repos": 7,
- "current_streak": 5,
+ "contributions": 372,
+ "commits": 363,
+ "repos": 8,
+ "current_streak": 7,
  "longest_streak": 7,
  "languages": {
   "HTML": 58,
-  "JavaScript": 28,
+  "JavaScript": 27,
   "CSS": 12,
-  "Python": 2
+  "Python": 3
  },
- "updated": "2026-12-20",
- "demos": 142,
+ "updated": "2026-12-21",
+ "demos": 144,
  "gigs": 4,
  "platforms": 7,
  "js_chapters": 46,
  "series28": [
-  0,
   0,
   0,
   0,
@@ -43,10 +42,11 @@
   53,
   39,
   10,
-  0
+  16,
+  2
  ],
  "series_is_counts": true,
- "followers": 6,
+ "followers": 7,
  "following": 0,
  "stars": 3
 }

@@ -27,13 +27,13 @@ def build_streak(t, name):
     _tdi=(_d2.date.today().weekday()+1)%7; _twi=len(xs)-1
     s.append(f'<rect x="{gx+_twi*cs-2.5:.1f}" y="{gy+_tdi*cs-2.5:.1f}" width="19" height="19" rx="5" fill="none" stroke="{t["gold2"]}" stroke-width="2"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></rect>')
     s.append(f'<text x="{gx+50*cs+7:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Nov 29</text>')
-    s.append(f'<text x="{gx+53*cs:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Dec 20</text>')
+    s.append(f'<text x="{gx+53*cs:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Dec 21</text>')
     for di,lab in [(0,"Sun"),(3,"Wed"),(6,"Sat")]:
         s.append(f'<text x="{gx-8}" y="{gy+di*cs+12:.0f}" text-anchor="end" font-family="{MONO}" font-size="11" fill="{t["faint"]}">{lab}</text>')
     # right stats panel
     px=1006
     s.append(f'<rect x="{px}" y="84" width="158" height="196" rx="14" fill="{t["panel"]}" stroke="{t["stroke"]}"/>')
-    rows=[("354","total contributions"),("5","current streak"),("7","longest streak")]
+    rows=[("372","total contributions"),("7","current streak"),("7","longest streak")]
     for k,(num,lab) in enumerate(rows):
         y=128+k*62
         ring=(f'<circle cx="{px+79}" cy="{y-12}" r="20" fill="none" stroke="url(#goldg)" stroke-width="3.5" stroke-dasharray="50 76" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-126" dur="5s" repeatCount="indefinite"/></circle>'
@@ -52,7 +52,7 @@ def build_bubbles(t, name):
     s.append(head(t,36,46,"languages  bubble view",num="04"))
     bubbles=[
       ("HTML","58%",300,205,94,"#E34F26",3.2),
-      ("JavaScript","28%",545,165,66,"#E8C51C",2.7),
+      ("JavaScript","27%",545,165,66,"#E8C51C",2.7),
       ("CSS","12%",690,255,48,"#1572B6",3.6),
       ("VS Code","",815,150,36,"#2FA8E0",3.0),
       ("Git","",905,245,32,"#F05033",2.5),

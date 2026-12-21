@@ -1,15 +1,15 @@
 [
  {
   "name": "portfolio-demos",
-  "description": "142 live HTML/CSS practice demos \u2014 responsive landing pages, layout fixes, portfolio pages. Practice concepts, not client work.",
+  "description": "144 live front-end practice demos \u2014 landing pages, portfolios, calculators and UI fixes. HTML, CSS, JavaScript, GitHub Pages.",
   "language": "HTML",
   "stars": 0,
   "forks": 0,
-  "pushed": "2026-12-17"
+  "pushed": "2026-12-20"
  },
  {
   "name": "dola-fashion-website",
-  "description": "Dola Fashion \u2014 custom tailoring and home measurement website (demo)",
+  "description": "Dola Fashion \u2014 tailoring website with home measurement booking, fabric browsing and outfit price builder. HTML, CSS, JavaScript.",
   "language": "JavaScript",
   "stars": 0,
   "forks": 0,
@@ -21,6 +21,6 @@
   "language": "Python",
   "stars": 3,
   "forks": 1,
-  "pushed": "2026-12-20"
+  "pushed": "2026-12-21"
  }
 ]

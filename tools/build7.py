@@ -20,13 +20,13 @@ def build_aboutme(t, name):
       "I build responsive landing pages and portfolio pages with HTML, CSS and JavaScript,",
       "and I fix broken mobile layouts and CSS bugs — checked on phone, tablet and desktop.",
       "I am learning JavaScript from a 46-chapter Bengali book, and I practise in the open:",
-      "142 live practice demos, every one of them open on your phone.",
+      "144 live practice demos, every one of them open on your phone.",
     ]
     s.append(f'<rect x="44" y="82" width="1112" height="30" rx="8" fill="{t["gold"]}" opacity="0.05"><animate attributeName="y" values="82;226;82" dur="11s" begin="2s" repeatCount="indefinite"/></rect>')
     for k,ln in enumerate(lines):
         s.append(f'<g opacity="0">{rise(0.4+k*0.22,10,0.55)}<text x="56" y="{104+k*36}" font-family="{SANS}" font-size="19" fill="{t["text"]}">{esc(ln)}</text></g>')
     s.append(f'<rect x="56" y="112" width="0" height="2.5" rx="1.25" fill="url(#goldg)"><animate attributeName="width" values="0;560" dur="1.4s" begin="1.2s" fill="freeze"/></rect>')
-    facts=[("Dhaka · GMT+6",56),("HTML · CSS · JavaScript",268),("142 live demos",540),("Replies in a few hours",742)]
+    facts=[("Dhaka · GMT+6",56),("HTML · CSS · JavaScript",268),("144 live demos",540),("Replies in a few hours",742)]
     for k,(txt,x) in enumerate(facts):
         w=30+len(txt)*8.8
         s.append(f'<g opacity="0">{rise(1.6+k*0.18,8,0.5)}<rect x="{x}" y="276" width="{w:.0f}" height="32" rx="16" fill="{t["chip"]}" stroke="{t["stroke"]}"/><circle cx="{x+17}" cy="292" r="4" fill="{t["gold"]}"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="{k*0.3:.1f}s" repeatCount="indefinite"/></circle><text x="{x+29}" y="297" font-family="{MONO}" font-size="13.5" fill="{t["text"]}">{esc(txt)}</text></g>')
