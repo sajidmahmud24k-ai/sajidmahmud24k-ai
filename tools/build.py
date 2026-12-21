@@ -276,9 +276,9 @@ def build_hero(t, name):
 <g clip-path="url(#pillclip)"><rect x="380" y="526" width="80" height="48" fill="#FFFFFF" opacity="0.22" transform="skewX(-16)"><animate attributeName="x" values="380;860" dur="5.5s" begin="4.4s" repeatCount="indefinite"/></rect></g>
 <text x="657" y="557" text-anchor="middle" font-family="{SANS}" font-size="18" font-weight="700" fill="#1A1405">Message me on Fiverr</text>
 <rect x="836" y="526" width="252" height="48" rx="24" fill="none" stroke="{t['gold']}" stroke-width="2"/>
-<text x="962" y="557" text-anchor="middle" font-family="{MONO}" font-size="15.5" fill="{t['text']}">145 live demos</text></g>''')
+<text x="962" y="557" text-anchor="middle" font-family="{MONO}" font-size="15.5" fill="{t['text']}">146 live demos</text></g>''')
     # quick-stats strip
-    strip=[("145","DEMOS"),("388","CONTRIB"),("378","COMMITS"),("9","REPOS"),("7","FOLLOWERS"),("3","STARS")]
+    strip=[("146","DEMOS"),("392","CONTRIB"),("378","COMMITS"),("9","REPOS"),("7","FOLLOWERS"),("3","STARS")]
     sx=492
     for k,(num,lab) in enumerate(strip):
         x=sx+k*114
@@ -299,7 +299,7 @@ def build_hero(t, name):
 def build_about(t, name):
     W,H=1200,380
     rows=[
-      ("7657b1e","(HEAD → main) 145 live practice demos published","today"),
+      ("7657b1e","(HEAD → main) 146 live practice demos published","today"),
       ("7175478","refreshed every demo screenshot — current live designs","this week"),
       ("48543a8","built animated profile cards that build themselves","this week"),
       ("js-book","learning JavaScript — জাদুর শহর JS, chapter by chapter","in progress"),
@@ -325,11 +325,11 @@ def build_about(t, name):
 
 # ---------- stack ----------
 def build_stack(t, name):
-    W,H=1200,310
+    W,H=1200,430
     tiles=[
       ("html5","HTML5","#E34F26"),("css3","CSS3","#1572B6"),("js","JavaScript","#E8C51C"),
       ("git","Git","#F05033"),("github","GitHub","#8B949E"),("vscode","VS Code","#2FA8E0"),
-      ("ps","Photoshop","#31A8FF"),("resp","Responsive Design","#FF8A3D"),
+      ("ps","Photoshop","#31A8FF"),("resp","Responsive Design","#FF8A3D"),("bs","Bootstrap","#7952B3"),
     ]
     def icon(kind, cx, cy, col):
         # simple brand-style glyphs drawn as SVG shapes (not letter-only tiles)
@@ -351,15 +351,17 @@ def build_stack(t, name):
         if kind=="vscode": return (f'<path d="M{cx-15} {cy-14} l13 7 v14 l-13 7 z" fill="#007ACC"/>'
             f'<path d="M{cx-2} {cy-7} l14 -9 v32 l-14 -9 z" fill="#1F9CF0"/>'
             f'<path d="M{cx-15} {cy-14} l13 7 v14 l-13 7 z" fill="none" stroke="#0B5FA5" stroke-width="1.6"/>')
+        if kind=="bs": return (f'<rect x="{cx-17}" y="{cy-17}" width="34" height="34" rx="7" fill="#7952B3"/>'
+            f'<text x="{cx}" y="{cy+8}" text-anchor="middle" font-family="{SANS}" font-size="21" font-weight="800" fill="#FFFFFF">B</text>')
         if kind=="ps": return (f'<rect x="{cx-17}" y="{cy-17}" width="34" height="34" rx="5" fill="#001E36" stroke="#31A8FF" stroke-width="2"/>'
             f'<text x="{cx}" y="{cy+7}" text-anchor="middle" font-family="{SANS}" font-size="19" font-weight="700" fill="#31A8FF">Ps</text>')
         return (f'<g fill="none" stroke="{col}" stroke-width="3"><rect x="{cx-20}" y="{cy-13}" width="26" height="20" rx="3"/><line x1="{cx-14}" y1="{cy+12}" x2="{cx}" y2="{cy+12}"/>'
             f'<rect x="{cx+9}" y="{cy-8}" width="12" height="22" rx="3"/><line x1="{cx+13}" y1="{cy+9}" x2="{cx+17}" y2="{cy+9}"/></g>')
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"stack  ls ~/stack | wc -l  8",num="03"))
-    tw,th,gap=262,96,20; x0,y0=36,72
+    s.append(head(t,36,46,"stack  ls ~/stack | wc -l  9",num="03"))
+    tw,th,gap=362,96,20; x0,y0=36,72
     for k,(glyph,label,col) in enumerate(tiles):
-        x=x0+(k%4)*(tw+gap); y=y0+(k//4)*(th+gap); b=0.35+k*0.13
+        x=x0+(k%3)*(tw+gap); y=y0+(k//3)*(th+gap); b=0.35+k*0.13
         s.append(f'''<g opacity="0">{rise(b,16,0.55)}
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="{5+k*0.3:.1f}s" begin="{b+0.6:.2f}s" repeatCount="indefinite"/>
 <rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="{t['panel']}" stroke="{t['stroke']}"/>
@@ -376,7 +378,7 @@ def build_stack(t, name):
 def build_stats(t, name):
     W,H=1200,440
     s=[f'<svg width="{W}" height="{H}" viewBox="0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"what I have built  ·  145 demos by type",num="05"))
+    s.append(head(t,36,46,"what I have built  ·  146 demos by type",num="05"))
     # real category counts from the portfolio-demos README table (142 demos, counted 2026-12-18)
     cats=[("Landing pages",51,"#F5C542"),("Components & interactions",30,"#FF8A3D"),("Page designs & tools",26,"#E34F26"),("Shops & commerce",24,"#3FB950"),("Portfolios & personal",11,"#22D3EE")]
     total=sum(v for _,v,_ in cats)
@@ -395,7 +397,7 @@ def build_stats(t, name):
     # right: the numbers behind the work (small, honest, no repetition of the hero strip)
     rx=756
     s.append(f'<g opacity="0">{rise(0.5,8,0.5)}<text x="{rx}" y="104" font-family="{MONO}" font-size="16" font-weight="700" fill="{t["gold"]}">by the numbers</text></g>')
-    nums=[("145","live practice demos"),("9","public repos"),("4","Fiverr gigs live"),("7","freelance platforms"),("46","JS chapters learning")]
+    nums=[("146","live practice demos"),("9","public repos"),("4","Fiverr gigs live"),("7","freelance platforms"),("46","JS chapters learning")]
     for k,(num,label) in enumerate(nums):
         y=140+k*54; b=0.6+k*0.15
         steps=[0, round(int(num)*0.4), round(int(num)*0.75), int(num)]
@@ -431,7 +433,7 @@ def trophy(t, cx, cy, scale, begin):
 def build_milestones(t, name):
     W,H=1200,364
     # level = my own milestone tiers (not external ranks): demos Lv5, repos Lv3, gigs Lv2, JS Lv4
-    items=[("145","Live Demos","all open on your phone",5),("9","Public Repos","code you can read",3),
+    items=[("146","Live Demos","all open on your phone",5),("9","Public Repos","code you can read",3),
            ("4","Fiverr Gigs","fixes · landing · portfolio",2),("46","JS Chapters","learning, chapter by chapter",4)]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(head(t,36,46,"milestones",num="11"))
