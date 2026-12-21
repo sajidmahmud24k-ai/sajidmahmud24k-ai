@@ -276,9 +276,9 @@ def build_hero(t, name):
 <g clip-path="url(#pillclip)"><rect x="380" y="526" width="80" height="48" fill="#FFFFFF" opacity="0.22" transform="skewX(-16)"><animate attributeName="x" values="380;860" dur="5.5s" begin="4.4s" repeatCount="indefinite"/></rect></g>
 <text x="657" y="557" text-anchor="middle" font-family="{SANS}" font-size="18" font-weight="700" fill="#1A1405">Message me on Fiverr</text>
 <rect x="836" y="526" width="252" height="48" rx="24" fill="none" stroke="{t['gold']}" stroke-width="2"/>
-<text x="962" y="557" text-anchor="middle" font-family="{MONO}" font-size="15.5" fill="{t['text']}">144 live demos</text></g>''')
+<text x="962" y="557" text-anchor="middle" font-family="{MONO}" font-size="15.5" fill="{t['text']}">145 live demos</text></g>''')
     # quick-stats strip
-    strip=[("144","DEMOS"),("372","CONTRIB"),("363","COMMITS"),("8","REPOS"),("7","FOLLOWERS"),("3","STARS")]
+    strip=[("145","DEMOS"),("388","CONTRIB"),("378","COMMITS"),("9","REPOS"),("7","FOLLOWERS"),("3","STARS")]
     sx=492
     for k,(num,lab) in enumerate(strip):
         x=sx+k*114
@@ -299,7 +299,7 @@ def build_hero(t, name):
 def build_about(t, name):
     W,H=1200,380
     rows=[
-      ("7657b1e","(HEAD → main) 144 live practice demos published","today"),
+      ("7657b1e","(HEAD → main) 145 live practice demos published","today"),
       ("7175478","refreshed every demo screenshot — current live designs","this week"),
       ("48543a8","built animated profile cards that build themselves","this week"),
       ("js-book","learning JavaScript — জাদুর শহর JS, chapter by chapter","in progress"),
@@ -376,7 +376,7 @@ def build_stack(t, name):
 def build_stats(t, name):
     W,H=1200,440
     s=[f'<svg width="{W}" height="{H}" viewBox="0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
-    s.append(head(t,36,46,"what I have built  ·  144 demos by type",num="05"))
+    s.append(head(t,36,46,"what I have built  ·  145 demos by type",num="05"))
     # real category counts from the portfolio-demos README table (142 demos, counted 2026-12-18)
     cats=[("Landing pages",51,"#F5C542"),("Components & interactions",30,"#FF8A3D"),("Page designs & tools",26,"#E34F26"),("Shops & commerce",24,"#3FB950"),("Portfolios & personal",11,"#22D3EE")]
     total=sum(v for _,v,_ in cats)
@@ -395,7 +395,7 @@ def build_stats(t, name):
     # right: the numbers behind the work (small, honest, no repetition of the hero strip)
     rx=756
     s.append(f'<g opacity="0">{rise(0.5,8,0.5)}<text x="{rx}" y="104" font-family="{MONO}" font-size="16" font-weight="700" fill="{t["gold"]}">by the numbers</text></g>')
-    nums=[("144","live practice demos"),("8","public repos"),("4","Fiverr gigs live"),("7","freelance platforms"),("46","JS chapters learning")]
+    nums=[("145","live practice demos"),("9","public repos"),("4","Fiverr gigs live"),("7","freelance platforms"),("46","JS chapters learning")]
     for k,(num,label) in enumerate(nums):
         y=140+k*54; b=0.6+k*0.15
         steps=[0, round(int(num)*0.4), round(int(num)*0.75), int(num)]
@@ -431,7 +431,7 @@ def trophy(t, cx, cy, scale, begin):
 def build_milestones(t, name):
     W,H=1200,364
     # level = my own milestone tiers (not external ranks): demos Lv5, repos Lv3, gigs Lv2, JS Lv4
-    items=[("144","Live Demos","all open on your phone",5),("8","Public Repos","code you can read",3),
+    items=[("145","Live Demos","all open on your phone",5),("9","Public Repos","code you can read",3),
            ("4","Fiverr Gigs","fixes · landing · portfolio",2),("46","JS Chapters","learning, chapter by chapter",4)]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(head(t,36,46,"milestones",num="11"))

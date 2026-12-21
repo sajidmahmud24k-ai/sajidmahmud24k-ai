@@ -118,7 +118,7 @@ def build_hud(t, name):
       ("Based","Dhaka, Bangladesh (GMT+6)"),
       ("Stack","HTML5 · CSS3 · JavaScript"),
       ("Tools","VS Code · Git & GitHub · DevTools · Photoshop"),
-      ("Demos","144 live practice demos"),
+      ("Demos","145 live practice demos"),
       ("Platforms","Fiverr · Upwork · Freelancer · Contra · PPH"),
       ("Learning","JavaScript — জাদুর শহর JS, 46 chapters"),
       ("Grid.GitHub","sajidmahmud24k-ai"),

@@ -3,6 +3,8 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import THEMES, bg, rise, MONO, SANS, OUT
+import json
+NUMS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'numbers.json')))
 
 def build_cta(t, name):
     W,H=1200,216
@@ -13,7 +15,7 @@ def build_cta(t, name):
 <text x="92" y="75" font-family="{SANS}" font-size="27" font-weight="800" letter-spacing="0.5" fill="url(#goldg)">Available for new projects</text>
 <text x="92" y="108" font-family="{SANS}" font-size="16.5" fill="{t['muted']}">Send me a screenshot of the problem — I reply with the exact price first.</text>
 <text x="92" y="140" font-family="{MONO}" font-size="13.5" fill="{t['faint']}">Replies within a few hours · Dhaka, Bangladesh (GMT+6)</text>
-<text x="92" y="170" font-family="{MONO}" font-size="13.5" fill="{t['faint']}">142 live demos · 4 Fiverr gigs · 7 platforms</text></g>''')
+<text x="92" y="170" font-family="{MONO}" font-size="13.5" fill="{t['faint']}">{NUMS['demos']} live demos · {NUMS['gigs']} Fiverr gigs · {NUMS['platforms']} platforms</text></g>''')
     bx,by,bw,bh=812,58,330,62
     s.append(f'''<g opacity="0">{rise(0.5,12,0.55)}
 <defs><clipPath id="btnclip"><rect x="{bx}" y="{by}" width="{bw}" height="{bh}" rx="31"/></clipPath></defs>
