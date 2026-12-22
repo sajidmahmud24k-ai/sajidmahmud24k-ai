@@ -278,7 +278,7 @@ def build_hero(t, name):
 <rect x="836" y="526" width="252" height="48" rx="24" fill="none" stroke="{t['gold']}" stroke-width="2"/>
 <text x="962" y="557" text-anchor="middle" font-family="{MONO}" font-size="15.5" fill="{t['text']}">146 live demos</text></g>''')
     # quick-stats strip
-    strip=[("146","DEMOS"),("392","CONTRIB"),("378","COMMITS"),("9","REPOS"),("7","FOLLOWERS"),("3","STARS")]
+    strip=[("146","DEMOS"),("400","CONTRIB"),("390","COMMITS"),("9","REPOS"),("7","FOLLOWERS"),("3","STARS")]
     sx=492
     for k,(num,lab) in enumerate(strip):
         x=sx+k*114
