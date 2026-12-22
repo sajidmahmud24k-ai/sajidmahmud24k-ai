@@ -12,7 +12,7 @@
 <a href="https://www.linkedin.com/in/sajid-mahmud-frontend/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin.svg?v=20"><source media="(prefers-color-scheme: light)" srcset="assets/badge-linkedin-light.svg?v=20"><img src="assets/badge-linkedin.svg?v=20" alt="LinkedIn — connect" width="380"></picture></a>
 <a href="https://contra.com/sajidmahmud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-contra.svg?v=20"><source media="(prefers-color-scheme: light)" srcset="assets/badge-contra-light.svg?v=20"><img src="assets/badge-contra.svg?v=20" alt="Contra — hire me" width="380"></picture></a>
 <a href="https://pph.me/sajidmahmud24k"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-peopleperhour.svg?v=20"><source media="(prefers-color-scheme: light)" srcset="assets/badge-peopleperhour-light.svg?v=20"><img src="assets/badge-peopleperhour.svg?v=20" alt="PeoplePerHour — hire me" width="380"></picture></a>
-<a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-demos.svg?v=20"><source media="(prefers-color-scheme: light)" srcset="assets/badge-demos-light.svg?v=20"><img src="assets/badge-demos.svg?v=20" alt="142 live demos" width="380"></picture></a>
+<a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-demos.svg?v=20"><source media="(prefers-color-scheme: light)" srcset="assets/badge-demos-light.svg?v=20"><img src="assets/badge-demos.svg?v=20" alt="146 live demos" width="380"></picture></a>
 <a href="mailto:sajidmahmud24k@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-email.svg?v=20"><source media="(prefers-color-scheme: light)" srcset="assets/badge-email-light.svg?v=20"><img src="assets/badge-email.svg?v=20" alt="Email Sajid Mahmud — sajidmahmud24k@gmail.com" width="560"></picture></a>
 
 <img src="https://komarev.com/ghpvc/?username=sajidmahmud24k-ai&label=PROFILE%20VIEWS&color=F5C542&style=for-the-badge" alt="Profile views">
@@ -34,13 +34,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/aboutme.svg?v=16">
   <source media="(prefers-color-scheme: light)" srcset="assets/aboutme-light.svg?v=16">
-  <img src="assets/aboutme.svg?v=16" alt="About me — front-end web designer in Dhaka, 142 live demos" width="100%">
+  <img src="assets/aboutme.svg?v=16" alt="About me — front-end web designer in Dhaka, 146 live demos" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack.svg" alt="Stack — HTML5, CSS3, JavaScript and tools" width="100%">
+  <img src="assets/stack.svg" alt="Stack — HTML5, CSS3, JavaScript, Bootstrap and tools" width="100%">
 </picture>
 
 <picture>
@@ -52,7 +52,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg?v=15">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=15">
-  <img src="assets/stats.svg?v=15" alt="What I have built — 142 demos by type: landing pages, components, page designs, shops, portfolios" width="100%">
+  <img src="assets/stats.svg?v=15" alt="What I have built — 146 demos by type: landing pages, components, page designs, shops, portfolios" width="100%">
 </picture>
 
 <picture>
@@ -96,7 +96,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/milestones.svg?v=15">
   <source media="(prefers-color-scheme: light)" srcset="assets/milestones-light.svg?v=15">
-  <img src="assets/milestones.svg?v=15" alt="Milestones — 142 demos, 7 repos, 4 gigs, 46 JS chapters" width="100%">
+  <img src="assets/milestones.svg?v=15" alt="Milestones — 146 demos, 9 repos, 4 gigs, 46 JS chapters" width="100%">
 </picture>
 
 <picture>
@@ -246,7 +246,7 @@ Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — th
 - Contra: https://contra.com/sajidmahmud
 - PeoplePerHour: https://pph.me/sajidmahmud24k
 - YouTube: https://www.youtube.com/@sajidmahmud24k
-- 142 live demos: https://sajidmahmud24k-ai.github.io/portfolio-demos/
+- 146 live demos: https://sajidmahmud24k-ai.github.io/portfolio-demos/
 
 Dhaka, Bangladesh (GMT+6). I reply within a few hours.
 

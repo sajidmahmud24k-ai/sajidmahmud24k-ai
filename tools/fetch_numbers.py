@@ -6,7 +6,8 @@ Sources (all public; a GITHUB_TOKEN, when present, is used for higher rate limit
 - commits (last year): github-readme-stats API card (same source the profile shows)
 - languages + public repo count: GitHub REST API
 Writes tools/numbers.json + tools/activity-data.json and patches the numbers in
-build.py / build2.py / activity.py. Demos (142), gigs (4), platforms (7) and
+build.py / build2.py / activity.py and in README.md alt/contact text. Demos are
+auto-counted from the portfolio-demos README; gigs (4), platforms (7) and
 JS chapters (46) stay manual in numbers.json -- edit them there when they change.
 """
 import json, os, re, sys, urllib.request
@@ -216,6 +217,17 @@ def main():
 
     patch(os.path.join(TOOLS, "build8.py"), [
         (r'\("demos","LIVE DEMOS","\d+"', f'("demos","LIVE DEMOS","{demos}"'),
+    ])
+
+    # README.md: alt texts + contact bullet carry the same numbers
+    patch(os.path.join(os.path.dirname(TOOLS), "README.md"), [
+        (r'alt="\d+ live demos"', f'alt="{demos} live demos"'),
+        (r'Dhaka, \d+ live demos"', f'Dhaka, {demos} live demos"'),
+        (r'What I have built — \d+ demos by type', f'What I have built — {demos} demos by type'),
+        (r'Milestones — \d+ demos, \d+ repos, \d+ gigs, \d+ JS chapters',
+         f'Milestones — {demos} demos, {repos} repos, {gigs} gigs, {js} JS chapters'),
+        (r'- \d+ live demos:', f'- {demos} live demos:'),
+        (r'All \d+ live demos', f'All {demos} live demos'),
     ])
 
     # activity.py: last 28 days ending today
