@@ -1,7 +1,7 @@
 [
  {
   "name": "portfolio-demos",
-  "description": "145 live front-end practice demos \u2014 landing pages, portfolios, calculators and UI fixes. HTML, CSS, JavaScript, GitHub Pages.",
+  "description": "146 live front-end practice demos \u2014 landing pages, portfolios, calculators and UI fixes. HTML, CSS, JavaScript, Bootstrap, GitHub Pages.",
   "language": "HTML",
   "stars": 0,
   "forks": 0,
@@ -21,6 +21,6 @@
   "language": "Python",
   "stars": 3,
   "forks": 1,
-  "pushed": "2026-12-22"
+  "pushed": "2026-12-23"
  }
 ]
