@@ -27,13 +27,13 @@ def build_streak(t, name):
     _tdi=(_d2.date.today().weekday()+1)%7; _twi=len(xs)-1
     s.append(f'<rect x="{gx+_twi*cs-2.5:.1f}" y="{gy+_tdi*cs-2.5:.1f}" width="19" height="19" rx="5" fill="none" stroke="{t["gold2"]}" stroke-width="2"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></rect>')
     s.append(f'<text x="{gx+50*cs+7:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Nov 29</text>')
-    s.append(f'<text x="{gx+53*cs:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Dec 24</text>')
+    s.append(f'<text x="{gx+53*cs:.0f}" y="{gy+7*cs+22:.0f}" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Dec 25</text>')
     for di,lab in [(0,"Sun"),(3,"Wed"),(6,"Sat")]:
         s.append(f'<text x="{gx-8}" y="{gy+di*cs+12:.0f}" text-anchor="end" font-family="{MONO}" font-size="11" fill="{t["faint"]}">{lab}</text>')
     # right stats panel
     px=1006
     s.append(f'<rect x="{px}" y="84" width="158" height="196" rx="14" fill="{t["panel"]}" stroke="{t["stroke"]}"/>')
-    rows=[("411","total contributions"),("9","current streak"),("9","longest streak")]
+    rows=[("411","total contributions"),("0","current streak"),("9","longest streak")]
     for k,(num,lab) in enumerate(rows):
         y=128+k*62
         ring=(f'<circle cx="{px+79}" cy="{y-12}" r="20" fill="none" stroke="url(#goldg)" stroke-width="3.5" stroke-dasharray="50 76" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-126" dur="5s" repeatCount="indefinite"/></circle>'

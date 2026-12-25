@@ -2,7 +2,7 @@
  "contributions": 411,
  "commits": 401,
  "repos": 9,
- "current_streak": 9,
+ "current_streak": 0,
  "longest_streak": 9,
  "languages": {
   "HTML": 59,
@@ -10,13 +10,12 @@
   "CSS": 11,
   "Python": 3
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "demos": 146,
  "gigs": 4,
  "platforms": 7,
  "js_chapters": 46,
  "series28": [
-  0,
   0,
   6,
   0,
@@ -43,10 +42,11 @@
   30,
   1,
   10,
+  0,
   0
  ],
  "series_is_counts": true,
  "followers": 7,
- "following": 6,
+ "following": 8,
  "stars": 3
 }
