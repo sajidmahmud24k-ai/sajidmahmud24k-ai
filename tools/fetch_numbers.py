@@ -68,7 +68,13 @@ def streaks(days):
     return cur, best
 
 def get_commits():
-    svg = fetch(f"https://github-readme-stats.vercel.app/api?username={USER}&show_icons=true")
+    # The readme-stats service can be down (503); that must not kill the
+    # whole daily update -- the caller keeps the previous value instead.
+    try:
+        svg = fetch(f"https://github-readme-stats.vercel.app/api?username={USER}&show_icons=true")
+    except Exception as e:
+        print("WARNING: commits fetch failed, keeping previous value:", e)
+        return None
     m = re.search(r"Total Commits\s*\(last year\)\s*:\s*([\d,]+)", svg)
     return int(m.group(1).replace(",", "")) if m else None
 
@@ -117,6 +123,12 @@ def main():
     days, levels, total = get_calendar()
     cur, best = streaks(days)
     commits = get_commits()
+    _prev_path = os.path.join(TOOLS, "numbers.json")
+    _prev = json.load(open(_prev_path)) if os.path.exists(_prev_path) else {}
+    if commits is None:
+        commits = _prev.get("commits")
+    if total is None:
+        total = _prev.get("contributions")
     langs, repos, repo_list = get_languages_and_repos()
     followers, following, stars = get_social(repo_list)
     today = date.today()

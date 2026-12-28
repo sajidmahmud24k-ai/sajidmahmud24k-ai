@@ -247,6 +247,7 @@ Bug fixes are usually 1 day, landing pages 3 days, portfolio pages 2 days — th
 - PeoplePerHour: https://pph.me/sajidmahmud24k
 - YouTube: https://www.youtube.com/@sajidmahmud24k
 - 146 live demos: https://sajidmahmud24k-ai.github.io/portfolio-demos/
+- Repo guide — which repository is which website: [START-HERE.md](START-HERE.md)
 
 Dhaka, Bangladesh (GMT+6). I reply within a few hours.
 
