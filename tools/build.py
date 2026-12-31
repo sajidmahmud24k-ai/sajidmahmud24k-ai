@@ -278,7 +278,7 @@ def build_hero(t, name):
 <rect x="836" y="526" width="252" height="48" rx="24" fill="none" stroke="{t['gold']}" stroke-width="2"/>
 <text x="962" y="557" text-anchor="middle" font-family="{MONO}" font-size="15.5" fill="{t['text']}">146 live demos</text></g>''')
     # quick-stats strip
-    strip=[("146","DEMOS"),("447","CONTRIB"),("401","COMMITS"),("10","REPOS"),("8","FOLLOWERS"),("3","STARS")]
+    strip=[("146","DEMOS"),("465","CONTRIB"),("401","COMMITS"),("11","REPOS"),("8","FOLLOWERS"),("3","STARS")]
     sx=492
     for k,(num,lab) in enumerate(strip):
         x=sx+k*114
@@ -397,7 +397,7 @@ def build_stats(t, name):
     # right: the numbers behind the work (small, honest, no repetition of the hero strip)
     rx=756
     s.append(f'<g opacity="0">{rise(0.5,8,0.5)}<text x="{rx}" y="104" font-family="{MONO}" font-size="16" font-weight="700" fill="{t["gold"]}">by the numbers</text></g>')
-    nums=[("146","live practice demos"),("10","public repos"),("4","Fiverr gigs live"),("7","freelance platforms"),("46","JS chapters learning")]
+    nums=[("146","live practice demos"),("11","public repos"),("4","Fiverr gigs live"),("7","freelance platforms"),("46","JS chapters learning")]
     for k,(num,label) in enumerate(nums):
         y=140+k*54; b=0.6+k*0.15
         steps=[0, round(int(num)*0.4), round(int(num)*0.75), int(num)]
@@ -433,7 +433,7 @@ def trophy(t, cx, cy, scale, begin):
 def build_milestones(t, name):
     W,H=1200,364
     # level = my own milestone tiers (not external ranks): demos Lv5, repos Lv3, gigs Lv2, JS Lv4
-    items=[("146","Live Demos","all open on your phone",5),("10","Public Repos","code you can read",3),
+    items=[("146","Live Demos","all open on your phone",5),("11","Public Repos","code you can read",3),
            ("4","Fiverr Gigs","fixes · landing · portfolio",2),("46","JS Chapters","learning, chapter by chapter",4)]
     s=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', bg(t,W,H)]
     s.append(head(t,36,46,"milestones",num="11"))
