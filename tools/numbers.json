@@ -10,13 +10,12 @@
   "CSS": 13,
   "Python": 2
  },
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "demos": 146,
  "gigs": 4,
  "platforms": 7,
  "js_chapters": 46,
  "series28": [
-  0,
   0,
   8,
   1,
@@ -43,10 +42,11 @@
   0,
   18,
   0,
+  0,
   0
  ],
  "series_is_counts": true,
  "followers": 9,
- "following": 24,
+ "following": 26,
  "stars": 3
 }
